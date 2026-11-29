@@ -1,137 +1,130 @@
 ---
-title: "Why Funding Bodies Require Reproducibility Plans"
+title: "Why Funders Require Reproducibility Plans — and What They Ask About Reagents"
 slug: "why-funding-bodies-require-reproducibility-plans"
-description: "Discover why funding bodies mandate reproducibility plans for peptide sourcing, ensuring consistent quality and verification throughout research."
-
-
-
-
-
+description: "What NIH and other funders actually require in a rigor and reproducibility plan, the reagent documentation reviewers expect, and the records that keep a multi-year study traceable."
 author: "POC Tech Team"
-updated: "2026-11-17"
+updated: "2026-11-29"
 ---
-This guide examines why funding bodies require reproducibility plans from the perspective of a **china peptide** buyer. For researchers and resellers sourcing **chinese peptides**, the practical questions are the same regardless of compound: who manufactured the vial, what the batch documentation shows, and whether the specification matches the listing. We answer those questions below.
+**Funders require reproducibility plans because a grant is a claim about the future: that the work can be repeated, by someone else, with materials that are what they say they are.** For a study that runs three years, the reagent in month thirty has to be chemically comparable to the reagent in month one. NIH made that expectation explicit in 2015 with NOT-OD-15-103, which added rigor and reproducibility review criteria to applications, and the data-management policy that took effect in January 2023 extended the same logic to the records behind the results.
 
-Funding bodies require reproducibility plans because reviewers need proof that a reagent used in month one of a grant is chemically identical to the reagent used in month twenty-four. That proof depends on lot-specific certificates of analysis, chain-of-custody records, and an agreed verification workflow, not a vendor’s general purity claim. The deliverable procurement teams should produce is a supplier-facing reproducibility appendix: one document naming the reagent, the supplier and contact, expected lot numbers, the COA elements the supplier must provide, numeric acceptance criteria, and the on-receipt verification plan.
+The practical burden falls on the reagent section of the plan. Reviewers do not expect a supplier audit, but they do expect the applicant to name what will be bought, how identity and purity will be verified, and what happens when a lot fails. A plan that says "peptides will be obtained from a reputable supplier" answers none of those questions. A plan that names the certificate fields, the acceptance criteria, and the quarantine step answers all three in a page.
 
-That appendix typically covers:
+## What the Requirement Actually Says
 
-- The reagent name, CAS or sequence identifier, and supplier’s direct manufacturing status
-- Lot number tracking tied to each shipment and each experimental use
-- Required COA elements: HPLC purity, mass spec identity, content assay, and counterion data
-- Acceptance thresholds and a defined quarantine step for lots that fail them
+NOT-OD-15-103, issued in 2015 and effective for applications submitted on or after January 25, 2016, updated NIH's instructions for the Research Strategy section. It asks applicants to address four things: the rigor of the prior research that supports the proposal, the scientific premise of the project, the research design and methods, and the consideration of relevant biological variables such as sex.
 
-## Key Takeaways
+The reagent question sits inside the third item. If the design depends on a peptide's identity and purity, the design section has to say how those properties will be established and maintained. That is not a separate bureaucracy; it is the same requirement that makes a methods section reproducible. A reviewer who cannot tell whether the peptide is the stated sequence has no basis for judging whether the experiment tests what it claims to test.
 
-Reproducibility plans succeed when procurement teams demand lot-specific COAs, mass spec identity confirmation, and documented on-receipt verification instead of accepting a single generic purity claim.
+The data-management policy adds a second layer. Since January 25, 2023, NIH-funded applicants must include a data management and sharing plan that describes the data to be produced, the metadata and standards that will accompany it, the repository where it will be deposited, and the timeline. Reagent records are part of that metadata: a dataset without the lot numbers and certificate identifiers behind it is harder to reuse and harder to defend.
 
-Manufacturer-side analytical documentation may be available depending on the product and batch. It is not guaranteed with every order and is not independent verification by Peptides of China. Buyers may arrange third-party analytical testing when required.
+## What Reviewers Look For in the Reagent Section
 
-## Table of Contents
+Five elements show up repeatedly in successful plans.
 
-- Why Funding Bodies Require Reproducibility Plans From a Reviewer’s Seat
-- The Supplier-Facing Reproducibility Checklist to Attach to Your Proposal
-- What a Reviewer-Grade Certificate of Analysis Actually Needs
-- Turning the Checklist Into a Working Procurement Process
-- How Peptides of China Supports Reproducibility-Plan Requirements
-- What the Checklist Gets Right That Policy Language Doesn’t
-- Get Lot-Specific Documentation Before You Write the Appendix
-- Sources
+**Named material, not a category.** "Synthetic peptide" is a category. A sequence, a modification, and a supplier are a material. The plan should identify the compound at the level a certificate can confirm.
 
-## Why Funding Bodies Require Reproducibility Plans From a Reviewer’s Seat
+| Plan element | Weak phrasing | Reviewer-grade phrasing |
+|---|---|---|
+| Material identity | "research-grade peptide" | "BPC-157 acetate; sequence and lot recorded at receipt" |
+| Verification | "supplier COA on file" | "identity by ESI-MS within 0.1%; purity by RP-HPLC at 214 nm" |
+| Acceptance | "high purity" | "≥98.0% area; no single unspecified impurity above 1.0%" |
+| Traceability | "lots are tracked" | "lot number entered in the notebook and in dataset metadata" |
+| Deviation | not addressed | "quarantine, supplier notice within five working days, replacement or re-test" |
 
-Grant reviewers care about reproducibility because unverified reagents are one of the quieter ways public and institutional funding gets wasted. A study built on a peptide lot that turns out to be [15%](https://www.genscript.com/peptide-news/impact-of-counter-ion-in-peptide-on-studies-in-different-research-fields.html) counterion by weight instead of active compound produces dosing data that nobody can trust, and nobody can replicate. Reviewers know this, so they look for specific, checkable evidence rather than a promise of quality.
+**A stated verification method.** The plan should say whether identity will be confirmed by mass spectrometry, whether purity will be checked by HPLC, and whether the laboratory will rely on the supplier certificate or run an in-house check. Either answer is acceptable; silence is not.
 
-What reviewers typically expect to see in a reproducibility plan includes:
+**Numeric acceptance criteria.** "High purity" is not a criterion. "≥98.0% by RP-HPLC area at 214 nm, with mass within 0.1% of theoretical" is. The numbers can be modest as long as they are stated and applied consistently.
 
-1. **Lot traceability** — a documented path from supplier lot number to the specific vial used in a specific experiment.
-2. **Analytical verification** — both HPLC purity and mass spectrometry identity confirmation, not one or the other.
-3. **Method metadata on the COA** — enough detail about how the numbers were generated that an outside auditor could judge whether the test was rigorous.
-4. **A nonconformance plan** — what happens, procedurally, when a lot fails to meet spec after it arrives.
+**A lot-tracking scheme.** Each shipment needs a lot number that appears in the laboratory notebook and in the dataset metadata. Without that link, a result cannot be traced back to the material that produced it.
 
-The operational payoff for funders is straightforward. Fewer retraction risks tied to reagent quality, easier replication when a study moves to a second site or a second lab tech, and a cleaner paper trail if an auditor ever asks how grant funds were spent on materials. CMC regulatory guidance for peptide substances reflects the same logic that shows up in grant review criteria: documentation of manufacturing process, impurity profile, and batch consistency is what makes a compound’s data defensible later. A reproducibility plan is really just that CMC discipline translated into procurement language.
+**A deviation path.** What happens when a lot fails the criterion? A plan that describes quarantine, supplier notification, and replacement is more credible than one that assumes every lot will pass.
 
-## The Supplier-Facing Reproducibility Checklist to Attach to Your Proposal
+## The Documentation Fields That Satisfy a Reviewer
 
-This is the checklist version procurement officers and lab managers can adapt directly into a grant appendix. It is organized the way a reviewer reads it: who supplies it, what they supply, how you’ll know it’s good, and what it costs.
+| Field | Why a reviewer cares | Where it appears |
+|---|---|---|
+| Compound name, sequence, and modification | Defines the material independent of the supplier's trade name | Certificate, methods section |
+| Lot number and fill date | Links a result to a specific manufactured batch | Certificate, notebook, dataset metadata |
+| Identity method and result | Shows the material is the claimed sequence | Certificate, in-house MS report |
+| Purity method, wavelength, and integration threshold | Makes the purity number comparable across lots | Certificate, method SOP |
+| Assay against a named standard | Converts peak area into mass of peptide | Certificate |
+| Water content and counterion | Explains the difference between fill weight and peptide content | Certificate |
+| Endotoxin result | Relevant for any study where pyrogen load is a variable | Certificate |
+| Storage condition and expiry | Defines the usable window | Certificate, label |
+| Chain of custody | Shows the vial was not substituted in transit | Shipping record, receipt log |
 
-- **Supplier identification.** Name whether the vendor is the manufacturer or a reseller, list a direct point of contact, and state whether the relationship is with the synthesis facility itself or through a validated intermediary.
-- **Lot-level deliverables.** Require a lot-specific COA including the HPLC chromatogram, method metadata, mass spec identity confirmation, absolute content assay (not just chromatographic purity), and a residual counterion report. Ask for vialing and lyophilization notes and storage conditions on the same document.
-- **Acceptance criteria.** Set numeric pass/fail thresholds in advance (for example, minimum 95% HPLC purity plus confirmed MS identity within a defined mass tolerance) and document what triggers a hold or quarantine.
-- **Traceability.** Build a chain-of-custody path linking vendor lot number to project code to freezer location, so any sample can be traced backward at audit time.
-- **On-receipt verification.** Specify which tests get run when the shipment arrives, at minimum an RP-HPLC purity check, with mass spec identity confirmation recommended for any compound going into quantitative work. Note who runs it and the expected turnaround.
-- **Budget and timeline.** Include a per-lot verification cost line and a lead-time buffer in the budget justification, so testing delays don’t become a compliance surprise later.
+The table is deliberately about fields, not about a specific certificate format. Suppliers format certificates differently, and a reviewer will not know the supplier's template. What a reviewer can check is whether the applicant's plan names the fields and whether the attached documentation contains them.
 
-**Pro Tip:** *Write the acceptance criteria into your purchase order, not just your internal SOP. A supplier who agrees to a numeric threshold in writing is far easier to hold accountable than one who only saw it in your lab’s internal documentation.*
+For a worked example of the document itself, the [clinical research documentation checklist](/blog/clinical-research-peptide-documentation-checklist/) lists the records a study should hold, and the [COA authentication guide](/blog/coa-verified-peptides-supplier-how-to-authenticate-research-purity-in-2026/) covers how to tell a lot-specific certificate from a template.
 
-## What a Reviewer-Grade Certificate of Analysis Actually Needs
+## Lot Traceability Across a Multi-Year Award
 
-A certificate of analysis that reads “[98%](https://criticalpoint.therapeuticresearch.com/-/media/Site/CP-Pearls/2025/API-Certs-of-AnalysisMar25.ashx) pure” tells you almost nothing on its own, and a growing body of technical guidance backs that up. HPLC area-percent purity measures the proportion of a compound relative to detected impurities in a chromatogram. It does not measure how much of the vial’s total mass is actual peptide, because it doesn’t account for water content or bound counterions.
+A three-year award will typically consume multiple lots. The traceability problem is not the first lot; it is the fourth, bought eighteen months later from a supplier who has changed fill sites or subcontracted the synthesis.
 
-That distinction matters more than most procurement checklists acknowledge. Analysis on peptide COAs shows that a compound reported at 98.5% purity by RP-HPLC can contain only 70 to 80% peptide by mass once trifluoroacetic acid (TFA) counterions and residual moisture are factored in, with residual TFA commonly running 10 to 40% by mass in basic peptides. A funder-ready COA needs to close that gap.
+Three practices keep the chain intact.
 
-What to require on every COA:
+**Record the lot at the bench, not at the freezer.** The notebook entry for an experiment should carry the lot number of the vial used. A freezer inventory that records lots by box position is not enough once vials are moved.
 
-- **Both purity metrics.** Chromatographic purity (HPLC area %) and a separate content-determination method, so reviewers know what fraction of the vial’s mass is active compound.
-- **Full method metadata.** Column type and dimensions, mobile phase composition, gradient program, detection wavelength, injection mass, and total run time. Without this, nobody can judge whether the purity number reflects a rigorous method or a shortcut.
-- **Mass spec identity confirmation.** ESI-MS or MALDI-TOF data showing observed versus theoretical mass, along with the instrument’s stated mass accuracy. Purity numbers without identity confirmation tell you the compound is clean, not that it’s the right compound.
-- **Salt form and residual counterion data.** TFA percentage or the specified salt form, because [counterion content materially affects usable peptide mass](https://www.biologicsguide.com/peptide-purification-impurity-characterization-guide/) and skips this and your dosing calculations are built on the wrong number.
-- **Lot-specific chromatograms and spectra as PDFs.** Not a generic “typical results” sheet. A reviewer or auditor needs to verify that the attached data actually corresponds to the lot shipped.
+**Keep the certificate with the shipment record.** A certificate stored in a shared drive without the corresponding packing list cannot prove that the lot in the freezer is the lot on the certificate.
 
-Vendor-provided data is also, by definition, lot-specific. A supplier who runs a clean analysis on one lot has demonstrated something true about that lot, not a guarantee about the next one. That’s a normal feature of peptide manufacturing, not a red flag, but it’s the reason on-receipt verification belongs in the plan rather than being treated as redundant with the vendor’s own testing.
+**Re-verify on receipt.** A receipt check of identity and purity, even a limited one, catches the substitution case that documentation alone cannot. The [reagent sourcing and replication note](/blog/why-reagent-sourcing-affects-study-replication/) covers why this matters for replication studies specifically, and the [meta-analysis sourcing note](/blog/why-consistent-sourcing-enables-meta-analysis/) covers the same problem across studies.
 
-## Turning the Checklist Into a Working Procurement Process
+## Analytical Evidence: Instruments, Methods, Criteria
 
-A reproducibility plan only holds up if it survives contact with an actual purchase order and an actual freezer. Here’s how the checklist above maps onto a working procurement workflow.
+A reproducibility plan does not need to reproduce a pharmaceutical quality system, but it should borrow three of its ideas.
 
-1. **Pre-award.** Write vendor evaluation criteria and sample COA requirements into the grant proposal’s appendix before the award is even decided, so reviewers see the plan is already operational rather than aspirational.
-2. **Purchase order terms.** Require lot-specific COAs with every shipment and write a contractual right to request full documentation in case of an audit, not just an informal “COA on request” understanding.
-3. **Receipt actions.** Log the lot number immediately, tie it to the relevant project code, and run the agreed on-receipt verification tests. Record who ran the test, where the results live, and when.
-4. **Nonconformance handling.** If a lot fails its acceptance criteria, quarantine it, retest if appropriate, notify the supplier, and log a corrective action note. This becomes part of your grant reporting record, not just an internal headache.
-5. **Record systems.** Keep vendor COAs, chromatograms, mass spectra, and in-house verification results linked to lot numbers in a LIMS or a structured, timestamped file path. This is what supports one-to-one traceability between a method, a specification, and a batch record when an auditor asks for it two years later.
+**Instrument qualification.** USP &lt;1058&gt; describes analytical instrument qualification in four stages: design qualification, installation qualification, operational qualification, and performance qualification. A laboratory running an HPLC for release testing does not need the full pharmaceutical apparatus, but it does need to know that the instrument's performance was checked on a schedule and that the check is recorded.
 
-**Pro Tip:** *Set up your lot-tracking spreadsheet or LIMS entry before your first shipment arrives, not after. Retrofitting traceability onto materials you’ve already used is far harder than logging it at the point of receipt.*
+**Method validation.** ICH Q2(R2), revised in 2023, sets out the characteristics that demonstrate a method is suitable: specificity, accuracy, precision, linearity, range, detection limit, quantitation limit, and tolerance to deliberate variations in method parameters. A laboratory method for peptide purity does not need to meet every characteristic at pharmaceutical rigor, but specificity and precision are the two that decide whether a purity trend is real.
 
-## How Peptides of China Supports Reproducibility-Plan Requirements
+**Electronic records.** 21 CFR Part 11 defines what makes an electronic record trustworthy: audit trails, access controls, and signed records that cannot be altered without a trace. A laboratory that keeps chromatograms as PDFs with no audit trail is relying on the supplier's data system rather than its own.
 
-Peptides of China coordinates sourcing from established Chinese manufacturing facilities together with international logistics. Products are subject to the manufacturer’s applicable quality-control procedures and specifications. Manufacturer-side analytical documentation may be available depending on the product and batch. Peptides of China is not an independent analytical testing laboratory. That documentation maps directly onto the checklist items above rather than requiring procurement to chase down missing method metadata after the fact.
+**A worked metadata schema.** A minimal record for a peptide lot has eleven fields: compound name, sequence, modification, supplier, lot number, certificate identifier, identity result, purity result, water content, storage condition, and date opened. That schema fits in a spreadsheet and maps cleanly onto a repository's general metadata fields. The value is not the schema itself but the discipline of filling it at receipt, when the certificate is in hand and the vial label is readable.
 
-Two internal resources are built for this purpose:
+**What an incomplete plan costs.** A plan missing the acceptance criteria usually comes back with a reviewer comment asking for them, which costs a resubmission cycle. A plan missing the lot-tracking scheme rarely attracts a comment, because reviewers cannot see a gap they have no reason to look for. The second case is the more expensive one: the study runs, the results are published, and the material provenance is unrecoverable when someone tries to replicate the work.
 
-- The [research peptide quality standards guide](/blog/research-peptide-quality-standards-2026-guide) outlines the analytical expectations procurement can cite directly in a proposal appendix.
-- The [lab protocol standardization guide](/blog/how-peptide-protocols-get-standardized-labs) explains how reagent-level controls connect to broader lab SOPs, useful when a reviewer asks how sourcing ties into experimental protocol.
+The [quality assurance process guide](/blog/peptide-quality-assurance-process-a-researchers-guide-to-sourcing-integrity/) walks through how these pieces fit a sourcing workflow, and the [academic procurement guide](/blog/how-academic-peptide-procurement-works-a-2026-guide/) covers the purchasing side, including the paperwork a university office will ask for.
 
-## What the Checklist Gets Right That Policy Language Doesn’t
+## Data Management and Sharing: The Reagent Metadata
 
-Most reproducibility guidance stays abstract: share your data, describe your methods, preregister your protocol. None of that helps a procurement officer decide whether a specific peptide lot is safe to build a dataset on. The gap in most institutional advice isn’t philosophical, it’s operational. Nobody tells you what to put in the purchase order.
+The NIH data management and sharing plan asks for the metadata that will accompany a dataset. For peptide work, the useful metadata set is small and specific: compound identifier, lot number, certificate identifier, purity result, identity result, storage condition, and the date the vial was opened. That set lets a future user filter results by material and detect a lot effect.
 
-The [foundational literature on biomedical research design](https://mayflowerbio.com/what-is-biomedical-research-foundational-guide) treats experimental controls as the backbone of replicable work, and that principle applies just as much to reagent sourcing as it does to statistical methodology. A control group means nothing if the compound dosed into it isn’t what the label says it is.
+Two practical points are easy to miss.
 
-What gets overrated in this conversation is the assumption that a high HPLC purity number is sufficient proof of quality. It isn’t, on its own, and treating it as the finish line is where a lot of otherwise careful labs get caught out during an audit. What gets underrated is the plain administrative work: logging a lot number the day it arrives, keeping the chromatogram PDF instead of a summary line, and writing acceptance thresholds into the PO instead of a lab notebook. That’s unglamorous work, but it’s the difference between a reproducibility plan that reads well and one that survives a program officer’s actual review.
+**Persistent identifiers.** A Research Resource Identifier, or RRID, gives a reagent a stable identifier that survives supplier website changes. Where an RRID exists, citing it in the methods section and in the dataset metadata costs nothing and improves discoverability.
 
-## Get Lot-Specific Documentation Before You Write the Appendix
+**Repository choice.** The plan should name the repository, not describe one. A generalist repository, an institutional repository, and a domain-specific database all have different metadata requirements, and the reagent fields have to be mapped to whichever one is named.
 
-Building a reproducibility appendix around a supplier who won’t commit to lot-specific documentation in writing puts the whole plan on shaky ground. Products are subject to the manufacturer’s applicable quality-control procedures and specifications. Manufacturer-side analytical documentation may be available depending on the product and batch. Peptides of China is not an independent analytical testing laboratory.
+The [grant reporting note](/blog/how-grant-reporting-addresses-reagent-quality/) covers how reagent quality surfaces in progress reports, which is where a lot failure becomes a timeline problem rather than a documentation problem.
 
-Procurement teams preparing a proposal can review KPV research peptide listings or [Epithalon peptide documentation](/catalog/epithalon), both listed with COA information included, and request a vendor statement or sample lot documentation ahead of submission. If a specific compound isn’t listed yet, reach out directly for a documentation request tied to your project’s reagent list before your deadline forces a rushed decision.
+## Common Failure Modes
 
-## Sources
+Four patterns account for most of the friction between a plan and a reviewer.
 
-Procurement officers can cite these directly when justifying COA and testing requirements to reviewers:
+**The plan describes a supplier, not a material.** A statement that a supplier is "ISO certified" says nothing about the peptide in the vial. Certification of a quality system is not certification of a batch.
 
-- Peptide Purification & Impurity Characterization Guide – BiologicsGuide
+**The acceptance criterion is a word.** "Pharmaceutical grade" and "research grade" are not criteria. Reviewers from outside the field read them as marketing.
+
+**The certificate is not lot-specific.** A generic certificate with no lot number cannot support a traceability claim, and attaching one to a grant application is worse than attaching nothing.
+
+**The deviation path is missing.** A plan that assumes every lot passes is a plan that has not been tested by a real supply chain. The reviewer's question is not whether a lot will fail, but what the laboratory will do when it does.
 
 ## The Author's Take
 
-**Position.** Everything discussed above applies to the broader question of sourcing **china peptides**: the compound's research profile matters, but the manufacturer and the batch documentation decide whether the vial in your hand matches the description on the page.
+**Position.** The reagent section of a reproducibility plan should be written by the person who will open the vials, not by the grants office. The grants office can format it, but only the bench scientist knows which certificate fields the assay actually depends on.
 
-**Reasoning.** For catalog listings, batch specifications, and ordering information, see the [catalog](/catalog/) or [how sourcing works](/how-it-works/).
+**Reasoning.** Reviewers are not checking for a particular supplier or a particular certificate template. They are checking whether the applicant has thought about material identity as a variable. A plan that names the sequence, the verification method, the acceptance number, and the lot-tracking scheme demonstrates that thought in four sentences. A plan that names a supplier's reputation demonstrates the opposite, and it does so in a way that is hard to fix after submission.
 
-**Disclosure.** POC Tech Team is the editorial and technical team of Peptides of China, a supplier of research materials. This is an editorial and sourcing judgement, not medical advice.
+**Disclosure.** Peptides of China sells research peptides. This article describes funder requirements and documentation practice. It is not legal advice, a compliance certification, or an effects claim, and the products referenced are supplied for laboratory research only. Applicants should confirm the current requirements of their specific funder before submitting.
 
-## Related Products
+## Sources
 
-- [BPC-157](/catalog/bpc-157/)
-- [Semaglutide](/catalog/semaglutide/)
-- [Tirzepatide](/catalog/tirzepatide/)
-- [TB-500](/catalog/tb-500/)
+- NIH NOT-OD-15-103: Enhancing Reproducibility through Rigor and Transparency (2015). [grants.nih.gov](https://grants.nih.gov/grants/guide/notice-files/NOT-OD-15-103.html)
+- NIH Rigor and Reproducibility guidance. [grants.nih.gov](https://grants.nih.gov/policy-and-compliance/policy-topics/reproducibility/guidance)
+- NIH Data Management and Sharing Policy (effective January 25, 2023). [sharing.nih.gov](https://sharing.nih.gov/data-management-and-sharing-policy)
+- ARRIVE Guidelines 2.0 for reporting animal research. [arriveguidelines.org](https://arriveguidelines.org/arrive-guidelines)
+- USP &lt;1058&gt; Analytical Instrument Qualification. United States Pharmacopeia. [usp.org/usp-nf](https://www.usp.org/usp-nf)
+- ICH Q2(R2) Validation of Analytical Procedures (2023). [database.ich.org](https://database.ich.org/sites/default/files/ICH_Q2%28R2%29_Guideline_2023_1130.pdf)
+- 21 CFR Part 11 — Electronic Records; Electronic Signatures. [ecfr.gov](https://www.ecfr.gov/current/title-21/chapter-I/subchapter-A/part-11)
+- ISO/IEC 17025:2017 General requirements for the competence of testing and calibration laboratories. [iso.org](https://www.iso.org/standard/66912.html)
+- ICH Q6B Specifications: Test Procedures and Acceptance Criteria for Biotechnological/Biological Products. [database.ich.org](https://database.ich.org/sites/default/files/Q6B%20Guideline.pdf)
