@@ -77,7 +77,7 @@ There is a second trap: discount thresholds are usually set on total order value
 
 ## Specification Discipline: Paying for Purity You Can Use
 
-Purity specification is a cost driver that research teams control more directly than they realize. The right question is not "what is the highest purity available" but "what is the minimum purity at which this assay produces a interpretable result." A cell-viability screen, a receptor-binding assay, and a stability study have different sensitivities to related impurities. Over-specifying adds cost, extends lead time, and can push a buyer toward a supplier whose method is optimized for a number the assay does not need.
+Purity specification is a cost driver that research teams control more directly than they realize. The right question is not "what is the highest purity available" but "what is the minimum purity at which this assay produces an interpretable result." A cell-viability screen, a receptor-binding assay, and a stability study have different sensitivities to related impurities. Over-specifying adds cost, extends lead time, and can push a buyer toward a supplier whose method is optimized for a number the assay does not need.
 
 A practical specification has four parts: the assay, the acceptance criterion, the method, and the reporting threshold. "Purity ≥98% by RP-HPLC" is incomplete without column, gradient, wavelength, and the threshold above which peaks are integrated. Two methods can produce 98% and 95% for the same lot. The [quality assurance process](/blog/peptide-quality-assurance-process-a-researchers-guide-to-sourcing-integrity/) that governs lot release should define all four, and the purchase order should reference them.
 
