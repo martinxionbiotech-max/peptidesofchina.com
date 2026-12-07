@@ -1,153 +1,166 @@
 ---
-title: "Peptide Molecular Weight Verification: A Practical MS Workflow"
+title: "Peptide Molecular Weight Verification: An MS Workflow"
 slug: "peptide-molecular-weight-verification-steps"
-description: "How to calculate theoretical peptide mass, choose between MALDI-TOF and LC-ESI-MS, and set acceptance criteria that a supplier COA can be audited against."
+description: "How to calculate theoretical peptide mass, choose MALDI-TOF or LC-ESI-MS, and set acceptance criteria that a supplier COA can be audited against."
 author: "POC Tech Team"
-updated: "2026-11-17"
+updated: "2026-12-07"
 ---
+**Verification is a comparison, not a measurement.** You calculate the theoretical mass of the stated sequence, acquire an intact mass on a named instrument, and decide whether the difference falls inside a tolerance you declared before the run — typically ±0.1% on MALDI-TOF or under 5 ppm on a Q-TOF or Orbitrap. A mass spectrum on its own proves that something ionized. Only the comparison proves that the vial contains the peptide on the label.
 
-Verification is a comparison, not a measurement. You calculate the theoretical mass of the stated sequence, acquire an intact mass on a named instrument, and decide whether the difference falls inside a tolerance you declared before the run — typically ±1 Da on MALDI-TOF or under 5 ppm on a Q-TOF or Orbitrap. A mass spectrum on its own proves that something ionized. Only the comparison proves that the vial contains the peptide on the label.
+That distinction matters at the procurement stage, because many certificates of analysis report a number without the context needed to audit it. This guide covers the arithmetic, the platform choice, the sample preparation that decides whether the spectrum is interpretable, and the acceptance criteria worth writing into a purchase specification.
 
-That distinction matters at the procurement stage, because most certificates of analysis report a number without the context needed to audit it. This guide covers the arithmetic, the platform choice, the sample preparation that decides whether the spectrum is interpretable, and the acceptance criteria worth writing into a purchase specification.
-
-## What the comparison actually requires
+## What the comparison requires
 
 Four inputs have to be fixed before any instrument time is booked:
 
-1. **The sequence**, in single-letter code, including any non-standard residues and terminal modifications.
+1. **The sequence**, in single-letter code, including non-standard residues and terminal modifications.
 2. **The mass mode** — monoisotopic or average — stated explicitly for both the theoretical and observed values.
-3. **The instrument class**, because tolerance is a property of the platform, not of the peptide.
-4. **The acceptance window**, chosen before seeing the result so the result cannot choose the window.
+3. **The charge state and adducts** assumed in the assignment, because a peak at m/z 1,160 can be a singly charged 1,159 Da peptide or a doubly charged 2,318 Da peptide.
+4. **The tolerance**, in daltons or parts per million, with the instrument and calibration standard named.
 
-Most disputes about a "failed" mass check trace back to one of these inputs being unstated. A vendor reports 2,411.7 Da, the buyer calculates 2,410.9 Da, and both are correct — one used average mass on a low-resolution reading, the other used monoisotopic mass on a high-resolution calculation. The apparent 0.8 Da discrepancy is an artifact of mixed conventions, not a synthesis failure.
+A certificate that gives only "MW: 2411.7" has supplied a number that could be average mass, monoisotopic mass, or the mass of the previous lot. It cannot be audited without the other three inputs.
 
-For a broader treatment of how identity and purity evidence fit together, see the [HPLC versus LC-MS comparison](/blog/hplc-vs-lc-ms-peptides) and the guide to [reading a peptide COA](/blog/how-to-read-a-peptide-coa-a-researchers-guide-to-hplc-and-ms-reports).
+The four inputs are not optional metadata. A single residue change moves mass by 1–129 Da; a misassigned charge state doubles or halves the apparent mass; a sodium adduct adds 21.98194 Da; and a tolerance of 5 ppm at 4,800 Da allows only 0.024 Da of error. Each one changes the pass or fail answer.
 
 ## Mass arithmetic: monoisotopic, average, and the terminal water
 
-A peptide's mass is the sum of its residue masses plus one water molecule, because each condensation removes H₂O and the intact chain retains the termini:
+A peptide is a chain of amino acid residues linked by peptide bonds. The mass of the free peptide is the sum of the residue masses plus one water molecule, because each peptide bond removes water during synthesis and the terminal groups restore it.
 
-**M = Σ(residue masses) + 18.01528 Da** (average) or **+ 18.01056 Da** (monoisotopic)
+**Monoisotopic mass** uses the mass of the most abundant isotope of each element: carbon-12 at exactly 12.000000, hydrogen-1 at 1.007825, nitrogen-14 at 14.003074, oxygen-16 at 15.994915, and sulfur-32 at 31.972071. **Average mass** uses the natural-abundance weighted average of the isotopes. The two values are close for small peptides and diverge as the molecule grows.
 
-The difference between those two water values — 0.0047 Da — is trivial on its own. The difference between average and monoisotopic *residue* masses is not. Carbon alone contributes about 0.0107 Da per atom when averaged over natural isotope abundance, and a 2,000 Da peptide contains roughly 90 carbon atoms. The gap accumulates at about 0.5 Da per 1,000 Da of peptide mass, which is why it becomes visible on any instrument with better than 500 ppm accuracy.
+A worked example with alanine is enough to show the arithmetic. The alanine residue mass is 71.03711 Da. Three residues give 213.11133 Da. Adding water at 18.01056 Da gives a monoisotopic mass of 231.12189 Da. The average mass, using an alanine residue of 71.0788 Da, is 231.25168 Da. The difference is 0.13 Da, or about 0.056%. At 4,800 Da, the same proportional difference is more than 2.5 Da, which is larger than many instrument tolerances.
 
-A worked example makes the scale concrete. Take the sequence ACDEF. The monoisotopic residue masses sum to 565.18424 Da; adding monoisotopic water at 18.01056 Da gives 583.19480 Da. The average residue masses sum to 565.59830 Da; adding average water at 18.01528 Da gives 583.61358 Da. The 0.419 Da gap is 719 ppm. On a MALDI instrument with ±1 Da tolerance it is invisible; on an Orbitrap it is a catastrophic mismatch if the two numbers are compared in the wrong modes. This is the single most common false failure in peptide mass verification, and it costs buyers batches that were manufactured correctly.
+| Term | Monoisotopic (Da) | Average (Da) | Note |
+| --- | ---: | ---: | --- |
+| Alanine residue | 71.03711 | 71.0788 | One residue in the chain |
+| Water | 18.01056 | 18.01528 | Added for the free acid |
+| Ala-Ala-Ala | 231.12189 | 231.25168 | Three residues plus water |
+| N-terminal acetylation | +42.01057 | +42.0367 | Common modification |
+| C-terminal amidation | −0.98402 | −0.9847 | Replaces OH with NH2 |
+| Met oxidation | +15.99491 | +15.9994 | Sulfoxide formation |
+| Deamidation | +0.98402 | +0.9847 | Asn or Gln to Asp or Glu |
 
-Two practical rules follow. First, use monoisotopic mass for anything compared against high-resolution MS data. Second, use average mass for bench weighing and for stoichiometry, where isotopic fine structure is irrelevant. Never mix the two inside one comparison.
+The practical rule is to use monoisotopic mass for peptides below roughly 5 kDa when the instrument resolves the isotope envelope, and average mass when it does not. For a large or heavily modified peptide, the isotope envelope merges and the average mass becomes the more stable assignment. The certificate should say which one it used.
 
 ## Choosing the platform: MALDI-TOF, LC-ESI, or MS/MS
 
-MALDI-TOF is the fast path. Laser desorption from a crystalline matrix produces mostly singly charged ions, so the spectrum shows one dominant [M+H]⁺ peak per species and needs little interpretation. It tolerates moderate contamination and consumes femtomole to picomole amounts.
+The platform determines what the number means and how much confidence to place in it.
 
-LC-ESI-MS is the accurate path. Electrospray produces a charge-state envelope, and deconvolution of that envelope yields a neutral mass with accuracy that single-charge MALDI rarely matches. The trade-off is sensitivity to salts, ion-pairing agents, and co-eluting contaminants.
+MALDI-TOF is fast, tolerant of salts and buffers, and well suited to a quick intact-mass check. A matrix absorbs laser energy and transfers it to the analyte, producing mostly singly charged ions. The typical accuracy is ±0.1% of the mass, which is about ±1.4 Da at 1,400 Da and ±4.8 Da at 4,800 Da. That is enough to distinguish a peptide from a truncation of several residues, but not enough to confirm a single deamidation.
 
-| Parameter | MALDI-TOF | LC-ESI Q-TOF | LC-ESI Orbitrap |
+LC-ESI-MS couples a liquid chromatograph to an electrospray source. The peptide elutes from a column, is ionized into multiple charge states, and is measured with a mass analyzer. A Q-TOF or Orbitrap typically reaches 5 ppm or better, which is about ±0.024 Da at 4,800 Da. The chromatographic step adds a purity dimension: the mass spectrum is acquired on a peak, not on a mixture.
+
+Tandem mass spectrometry adds sequence information. The precursor ion is fragmented, and the fragment masses are compared with the expected series. This is the method that distinguishes a scrambled sequence from the correct one, locates a modification, and confirms a disulfide pairing.
+
+| Platform | Typical accuracy | What it answers | What it misses |
 | --- | --- | --- | --- |
-| Dominant charge state | Singly charged [M+H]⁺ | Multiply charged, z = 2–6 | Multiply charged, z = 2–6 |
-| Typical mass accuracy | ±0.1–1 Da external; 10–20 ppm internal | 3–5 ppm | 2–5 ppm |
-| Resolution | 10,000–20,000 | 20,000–40,000 | 70,000+ at m/z 200 |
-| Salt tolerance | Moderate | Low | Low |
-| Sample load | 0.5–1 µL of a 1 mg/mL solution | 1–5 µL of 0.1–0.5 mg/mL | 1–5 µL of 0.1–0.5 mg/mL |
-| Run time per sample | 5–15 min | 20–60 min with gradient | 20–60 min with gradient |
-| Best use | Rapid identity check, batch triage | Modification mapping, accurate intact mass | Trace variants, isotope-resolved work |
+| MALDI-TOF | ±0.1% (1,000 ppm) | Intact mass, rough purity | Sequence, isoforms, low-abundance impurities |
+| ESI-QTOF | 5 ppm or better | Intact mass with chromatographic context | Sequence without fragmentation |
+| Orbitrap | 3–5 ppm | High-resolution intact mass, isotope fine structure | Sequence without MS/MS |
+| LC-MS/MS | Fragment-level | Sequence, modification site, disulfide pairing | Quantitation without standards |
 
-For a 2,000 Da peptide, 5 ppm is 0.01 Da. That precision is what allows you to distinguish deamidation (+0.984 Da) from a missed proton or a calibration drift. MALDI at ±1 Da cannot make that call, and no amount of peak picking will fix it.
+The choice should follow the question. A routine release test for a well-characterized peptide can use MALDI-TOF plus HPLC. A first-lot qualification, a modified peptide, or a disputed batch deserves LC-MS/MS.
 
 ## Sample preparation decides the spectrum
 
-Ion suppression and adduct formation are preparation problems, not instrument problems. Three contaminants account for most poor spectra:
+A mass spectrometer measures ions, not powder. Sample preparation determines whether the ions represent the peptide or the buffer.
 
-- **Alkali salts.** Sodium and potassium dominate the spectrum when desalting is incomplete. Relative to [M+H]⁺, the sodium adduct appears at +21.9819 Da and the potassium adduct at +37.9559 Da.
-- **TFA.** Trifluoroacetic acid is excellent for reversed-phase chromatography and hostile to electrospray. Keep it at or below 0.05% for ESI, or remove it before injection.
-- **Detergents and chaotropes.** SDS, Triton, guanidine, and high phosphate concentrations suppress ionization and foul the source.
+For MALDI-TOF, the peptide is mixed with a matrix and dried on a target. Common matrices are α-cyano-4-hydroxycinnamic acid for peptides below about 3 kDa, 2,5-dihydroxybenzoic acid for a broader range, and sinapinic acid for larger proteins. A matrix-to-analyte ratio of roughly 1,000:1 to 10,000:1 is typical. Too little matrix suppresses the signal; too much creates matrix clusters that obscure the low-mass region.
 
-A workable cleanup for a 1 mg/mL stock: bind to a C18 ZipTip or equivalent SPE bed, wash with 0.1% formic acid, elute in 60–80% acetonitrile with 0.1% formic acid, and inject or spot directly. For MALDI, mix 1 µL eluate with 1 µL of 10 mg/mL α-cyano-4-hydroxycinnamic acid in 50% acetonitrile / 0.1% TFA and dry at room temperature. Use DHB for glycopeptides and larger constructs.
+For LC-ESI-MS, the sample is dissolved in a solvent compatible with the column and the source, usually water with acetonitrile and 0.1% formic acid. Trifluoroacetic acid at high concentration suppresses electrospray ionization, so a sample that was purified with TFA may need solvent exchange before infusion. A C18 desalting tip removes salts and buffers that would otherwise form adducts.
 
-Concentration matters more than most protocols admit. Below roughly 0.1 mg/mL, adduct peaks and matrix clusters compete with the analyte signal; above 1 mg/mL, detector saturation and space-charge effects broaden peaks. Aim for the middle of that range. If the peptide will not go into solution cleanly in the first place, work through the [solubility decision framework](/blog/peptide-solubility-troubleshooting) before spending instrument time on a suspension.
+Three preparation failures account for most uninterpretable spectra:
+
+- **Salt adducts.** Sodium and potassium ions replace protons and shift the peak by 21.98194 or 38.96371 Da. A spectrum with a ladder of adducts can be deconvoluted, but a clean spectrum is easier to audit.
+- **Poor solubility.** A peptide that aggregates or precipitates never reaches the detector. The [solubility troubleshooting guide](/blog/peptide-solubility-troubleshooting/) covers the solvent and pH decisions.
+- **Contaminants.** Polymers, detergents, and plasticizers dominate the low-mass region and suppress the peptide signal. A blank injection and a matrix-only spot are cheap controls.
 
 ## Reading the spectrum: charge states, isotopes, and artifacts
 
-In ESI, adjacent charge states are separated in m/z by approximately (M + z)/z². Isotope peaks within one charge state are separated by 1.0034/z, which is why a triply charged peptide shows isotope spacing near 0.334 m/z. Both relationships let you assign charge by inspection before deconvolution software runs.
+The first step in reading a spectrum is to identify the charge state. For a singly charged ion, the m/z spacing between isotope peaks is about 1.0 Da. For a doubly charged ion, the spacing is about 0.5 Da. For a triply charged ion, about 0.33 Da. The spacing is a direct readout of charge, and it is more reliable than guessing from the mass.
 
-The isotope envelope carries its own information. For peptides above roughly 2–2.5 kDa, the monoisotopic peak is no longer the tallest peak in the envelope; the M+1 or M+2 isotope often dominates. Software that assumes the tallest peak is monoisotopic will return a mass that is 1–2 Da too high. Force the deconvolution to use the calculated monoisotopic peak position, or fit the whole envelope rather than picking a single peak.
+The second step is to deconvolute the multiple charge states into a single mass. Software does this routinely, but the assignment should be checked against the expected mass and the isotope pattern. A deconvoluted mass that is 22 Da above the theoretical value is probably a sodium adduct; one that is 80 Da above may be a phosphate; one that is 114 Da above may be a TFA adduct.
 
-Common shifts, and what to do first:
+The third step is to inspect the baseline. A clean spectrum has a flat baseline and a signal-to-noise ratio high enough to distinguish the isotope envelope. A spectrum with a rising baseline, a broad hump, or a cluster of peaks at low mass is telling you that the sample contains something else.
 
-| Observed shift | Likely cause | First action |
-| --- | --- | --- |
-| +15.9949 Da | Methionine or tryptophan oxidation | Re-prepare from a fresh aliquot; check storage history |
-| +21.9819 Da vs [M+H]⁺ | Sodium adduct | Repeat desalting; avoid glass and phosphate buffers |
-| +37.9559 Da vs [M+H]⁺ | Potassium adduct | Same as sodium; check salt grade and labware |
-| +0.9840 Da | Deamidation (Asn to Asp) | Resolve on high-resolution MS; check buffer pH and age |
-| −0.9840 Da | C-terminal amidation | Confirm against the synthesis specification |
-| −17.0265 Da | N-terminal pyroglutamate | Expected for N-terminal Gln at acidic pH |
-| +42.0106 Da | N-acetylation | Confirm whether the modification was ordered |
-| +57.0215 Da | Carbamidomethylation | Reduced and alkylated sample, not a native artifact |
-| >100 Da deficit | Truncation or wrong sequence | Escalate to peptide mapping |
+- **Sodium adduct:** +21.98194 Da per sodium, visible as a ladder spaced by 22 Da.
+- **Potassium adduct:** +38.96371 Da per potassium, visible as a ladder spaced by 39 Da.
+- **TFA adduct:** about +113.995 Da, a peak 114 Da above the target.
+- **Met oxidation:** +15.99491 Da, a peak 16 Da above the target.
+- **Deamidation:** +0.98402 Da, a peak about 1 Da above the target.
+- **Disulfide formation:** −2.01565 Da, a peak 2 Da below the reduced mass.
 
-A deficit larger than 100 Da is not an adduct. It is a different molecule, and no amount of cleanup will close the gap.
+A peak that matches none of these may be a truncation, a deletion, or a different peptide. The next step is MS/MS, not a bigger tolerance.
 
 ## Acceptance criteria and ppm arithmetic
 
-Mass accuracy in ppm is:
+A tolerance is a decision rule, and it should be written before the data arrive. The two common expressions are relative mass accuracy and parts per million.
 
-**ppm = (observed − theoretical) / theoretical × 10⁶**
+**Relative accuracy** is the absolute difference divided by the theoretical mass, expressed as a percentage. A 1.4 Da difference at 1,400 Da is 0.1%. **Parts per million** is the same difference multiplied by one million: 1,000 ppm. A 5 ppm tolerance at 4,800 Da is 0.024 Da.
 
-At 2,000 Da, 1 Da equals 500 ppm and 0.01 Da equals 5 ppm. Write the window into the specification as both an absolute and a relative figure, because neither alone is sufficient across a catalog: a 1 Da window is loose at 1 kDa and impossible at 10 kDa.
+The arithmetic is simple enough to do on a phone:
 
-Reasonable defaults:
+**ppm = (observed − theoretical) / theoretical × 1,000,000**
 
-- MALDI-TOF, external calibration: ±1 Da or ±500 ppm, whichever is tighter.
-- MALDI-TOF, internal calibration: ±0.02 Da or ±20 ppm.
-- Q-TOF: ±5 ppm.
-- Orbitrap: ±5 ppm, with ±3 ppm achievable on clean samples.
+If the theoretical mass is 2,411.70 Da and the observed mass is 2,411.74 Da, the difference is 0.04 Da, or about 16.6 ppm. That passes a 20 ppm specification and fails a 10 ppm specification. The number is meaningless without the rule.
 
-Calibrate with a standard that brackets the expected mass, not one that sits at one end of the range. A three-point calibration spanning 500–3,500 Da is adequate for most catalog peptides; a single-point calibration near the target is not. The [reference standard guide](/blog/types-of-peptide-reference-standards-a-lab-guide) covers how calibrant grade and storage affect that bracket.
+A practical acceptance scheme has three tiers:
 
-If a result falls outside the window, repeat the acquisition before rejecting the batch. The repeat costs an hour; a wrongful rejection costs a relationship. Rejection should follow two independent failures, or one failure plus an orthogonal method that agrees.
+1. **Identity screen:** observed mass within ±0.1% of theoretical. Suitable for MALDI-TOF and routine release.
+2. **Confirmation:** observed mass within 10 ppm of theoretical on LC-ESI. Suitable for a first lot or a modified peptide.
+3. **Structural confirmation:** MS/MS sequence coverage of at least 90% with the expected fragment ions. Suitable for a disputed batch or a new supplier.
+
+The scheme should also state what happens when the result is outside tolerance. A retest on a fresh sample is reasonable; a retest on the same sample is not. If the second result agrees with the first, the batch fails identity and the buyer should not accept a "within instrument error" explanation without a calibration record.
 
 ## When intact mass is not enough
 
-Intact mass confirms composition, not sequence. Two peptides with the same elemental composition — or a target plus a co-eluting truncation that happens to match within tolerance — can pass an intact-mass check. Escalate when the intact result is ambiguous, when the COA claims a modification, or when the observed mass is unexplained by any single shift in the table above.
+Intact mass confirms the composition, not the arrangement. Four problems survive an accurate intact mass:
 
-Peptide mapping is the standard escalation. Digest with trypsin (cleaves C-terminal to Lys and Arg), separate the fragments by reversed-phase LC, and acquire MS/MS. Fragment ion coverage of at least 70% across the sequence is the usual threshold for a confident assignment; below 50%, too much of the molecule is unobserved to rule out substitutions. ExPASy's [FindPept](https://web.expasy.org/findpept/) handles unspecific cleavage and modification mass offsets when the digest does not behave as predicted.
+**Sequence scrambling.** A peptide with the same amino acid composition but a different order has the same mass. Only MS/MS or peptide mapping can distinguish it.
 
-Orthogonal methods add cheap confidence. Tricine-SDS-PAGE resolves peptides in the 1–5 kDa range that glycine gels lose entirely. Capillary electrophoresis gives a quantitative purity figure with better reproducibility than slab gels. Size-exclusion chromatography answers a different question — whether the peptide is monomeric in solution — which intact mass cannot address. If the intact spectrum suggests a deletion rather than a modification, the [synthesis failure guide](/blog/common-peptide-synthesis-failures-a-practical-lab-guide) maps the production causes to the mass evidence you are looking at.
+**Modification position.** A phosphorylated peptide with the phosphate on the wrong residue has the same mass. MS/MS locates the modification.
+
+**Disulfide pairing.** A peptide with two cysteines can form the correct disulfide or a scrambled one. The mass is the same after oxidation; the pairing is not. Enzymatic digestion and MS/MS are the usual confirmation.
+
+**Epimerization.** A single D-amino acid changes the shape and the biological behavior without changing the mass. Chiral analysis or enzymatic digestion is needed.
+
+For a research peptide used in a quantitative assay, these differences can matter more than a 0.1% purity shift. The [COA reading guide](/blog/how-to-read-a-peptide-coa-a-researchers-guide-to-hplc-and-ms-reports/) explains how identity, purity, and content fit together, and the [HPLC versus LC-MS comparison](/blog/hplc-vs-lc-ms-peptides/) explains which method answers which question.
 
 ## Auditing a supplier COA
 
-A mass value is auditable only when the surrounding record is complete. Use this checklist before accepting a lot:
+A supplier certificate should let a reviewer reproduce the comparison. The checklist below turns that into a yes-or-no review.
 
-| Field | Acceptable | Reason |
+| Check | Acceptable evidence | Red flag |
 | --- | --- | --- |
-| Sequence | Full single-letter code | Without it, the theoretical mass cannot be recalculated |
-| Theoretical mass | Numeric value plus mode | "Monoisotopic" or "average" must be explicit |
-| Observed mass | Numeric value plus mode | Compare like with like |
-| Instrument | Manufacturer and model | Tolerance depends on platform class |
-| Accuracy | ppm or Da, stated | A bare number cannot be judged |
-| Chromatogram | Trace attached, not just a percentage | Area percent without a trace is unauditable |
-| Lot linkage | Lot number on the spectrum | Proves the data belongs to this batch |
-| Raw data | Available on request | Screenshots can be edited; raw files less easily |
+| Theoretical mass | Stated with sequence and modifications | No sequence, no mass |
+| Mass mode | Monoisotopic or average, stated | A number with no mode |
+| Observed mass | Numeric value with units | "Consistent with theory" |
+| Tolerance | ppm or % with the instrument named | No tolerance |
+| Spectrum | Raw or annotated spectrum | A table with no spectrum |
+| Calibration | Standard and date | No calibration record |
+| Lot linkage | Same lot on vial, COA, and invoice | Generic COA |
+| Method | Ionization, matrix or solvent, analyzer | "MS" with no detail |
 
-Two red flags deserve a direct question. An observed mass that matches theory to 0.000 Da suggests the number was copied rather than measured. A COA listing "mass spectrometer" with no model suggests the analysis was outsourced without documentation.
+A supplier that provides the first four but not the last four has given a result without a record. For a first order, ask for the raw spectrum and the calibration standard. For a repeat order, a summary may be enough if the method and lot linkage are unchanged.
 
-When comparing a vendor's MALDI result to your own Orbitrap result, convert both to the same mass mode and compare each against its own tolerance. A vendor result at ±1 Da is not evidence of a worse batch than your own at 3 ppm; it is evidence of a different instrument class. The [manufacturer verification protocol](/blog/china-peptide-manufacturer-verification-a-2026-b2b-sourcing-protocol) covers the wider audit, and the [characterization reporting checklist](/blog/peptide-characterization-reporting-checklist) lists the documents worth requesting alongside the COA.
+The [documentation package guide](/blog/peptide-documentation-package/) lists the records that should travel with each lot, the [supplier verification protocol](/blog/china-peptide-manufacturer-verification-a-2026-b2b-sourcing-protocol/) covers the site-level checks behind the certificate, and the [quality testing framework](/peptide-quality-testing/) shows how identity results feed a release decision.
 
 ## The Author's Take
 
-**Position:** The mass mode, not the mass value, is where most sourcing disputes are actually decided. A COA that reports a number without saying whether it is monoisotopic or average is not a weaker document — it is an unauditable one, and it should be treated that way in procurement.
+**Position.** The mass mode, not the mass value, is where most sourcing disputes are decided. A COA that reports a number without saying whether it is monoisotopic or average is not a weaker document — it is an unauditable one, and it should be treated that way in procurement.
 
-**Reasoning:** Intact mass is only meaningful relative to a stated theoretical value at a stated tolerance on a stated platform. Remove any one of those and the number becomes decorative. Buyers who ask for monoisotopic mass, the instrument model, and the ppm figure get a document they can check in ten minutes. Buyers who accept "MW: 2411.7" get a number that could be right, could be average mass, and could belong to the previous lot. The request itself is cheap, and suppliers with real analytical control answer it without friction. Suppliers who cannot answer it have told you something useful.
+**Reasoning.** Intact mass is only meaningful relative to a stated theoretical value at a stated tolerance on a stated platform. Remove any one of those and the number becomes decorative. Buyers who ask for monoisotopic mass, the instrument model, and the ppm figure get a document they can check in ten minutes. Buyers who accept "MW: 2411.7" get a number that could be right, could be average mass, and could belong to the previous lot. The request itself is cheap, and suppliers with real analytical control answer it without friction. Suppliers who cannot answer it have told you something useful.
 
-**Disclosure:** Peptides of China sells research peptides. This article reflects sourcing and documentation judgment, not a claim about any compound's effects. Products are supplied for laboratory research use only and are not for human or veterinary use.
+**Disclosure.** Peptides of China sells research peptides. This article reflects sourcing and documentation judgment, not a claim about any compound's effects. Products are supplied for laboratory research use only, as the [research-use disclaimer](/research-use-disclaimer/) sets out, and are not for human or veterinary use. Analytical results vary by product and batch, and buyers who need independent confirmation should arrange third-party testing after receipt.
 
 ## Sources
 
-- IUPAC. *Definitions of terms relating to mass spectrometry (IUPAC Recommendations 2013).* Pure and Applied Chemistry 85(7): 1515–1609. https://doi.org/10.1351/PAC-REC-06-04-06
-- Aebersold R, Mann M. *Mass spectrometry-based proteomics.* Nature 422: 198–207 (2003). https://pubmed.ncbi.nlm.nih.gov/12634793/
-- Steen H, Mann M. *The ABC's (and XYZ's) of peptide sequencing.* Nature Reviews Molecular Cell Biology 5(9): 699–711 (2004). https://pubmed.ncbi.nlm.nih.gov/15340378/
-- ExPASy PeptideMass — theoretical peptide mass and modification calculator. https://web.expasy.org/peptide_mass/
-- ExPASy FindPept — fragment mass matching with unspecific cleavage and PTM handling. https://web.expasy.org/findpept/
-- Bern M, Caval T, Kil YJ, Tang W, Becker C, Carlson E, Kletter D, Sen KI, et al. *Parsimonious charge deconvolution for native mass spectrometry.* Journal of Proteome Research 17(3): 1216–1226 (2018). https://pubmed.ncbi.nlm.nih.gov/29376659/
-- Marty MT. *A universal score for deconvolution of intact protein and native electrospray mass spectra.* Analytical Chemistry 92(6): 4395–4401 (2020). https://pubmed.ncbi.nlm.nih.gov/32069030/
-- *Applications of tandem mass spectrometry (MS/MS) in protein analysis for biomedical research.* Molecules 27(8): 2411 (2022). https://pubmed.ncbi.nlm.nih.gov/35458608/
+1. United States Pharmacopeia. General Chapter <736>: Mass Spectrometry. https://www.usp.org/usp-nf
+2. United States Pharmacopeia. General Chapter <1058>: Analytical Instrument Qualification. https://www.usp.org/usp-nf
+3. International Council for Harmonisation. ICH Q2(R2): Validation of Analytical Procedures. https://database.ich.org/sites/default/files/ICH_Q2%28R2%29_Guideline_2023_1130.pdf
+4. International Council for Harmonisation. ICH Q6A: Specifications — Test Procedures and Acceptance Criteria for New Drug Substances and New Drug Products. https://database.ich.org/sites/default/files/Q6A%20Guideline.pdf
+5. Swiss Institute of Bioinformatics. Expasy Compute pI/Mw Tool. https://web.expasy.org/compute_pi/
+6. Glish GL, Vachet RW. The basics of mass spectrometry in the twenty-first century. Nature Reviews Drug Discovery. 2003;2:140–150. https://doi.org/10.1038/nrd1011
+7. Domon B, Aebersold R. Mass spectrometry and protein analysis. Science. 2006;312(5771):212–217. https://doi.org/10.1126/science.1124619
+8. U.S. Code of Federal Regulations. 21 CFR 211.194: Laboratory Records. https://www.ecfr.gov/current/title-21/chapter-I/subchapter-C/part-211/subpart-J/section-211.194
+9. United States Pharmacopeia. General Chapter <621>: Chromatography. https://www.usp.org/usp-nf

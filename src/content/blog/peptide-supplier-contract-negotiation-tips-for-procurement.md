@@ -1,146 +1,133 @@
 ---
-title: "Peptide Supplier Contracts: Terms Procurement Should Fix"
+title: "Peptide Supplier Contracts: Clauses That Decide a Dispute"
 slug: "peptide-supplier-contract-negotiation-tips-for-procurement"
-description: "The clauses that decide whether a peptide order is recoverable: specification, sampling, acceptance window, change control, and nonconformance remedies."
+description: "The clauses that decide whether a peptide order is recoverable: specification, inspection window, sampling, change control, delivery terms, and remedies."
 author: "POC Tech Team"
-updated: "2026-11-17"
+updated: "2026-12-07"
 ---
-**A peptide supply contract is only as strong as its specification clause.** Price, lead time, and payment terms get negotiated because they are visible. The clauses that decide whether a failed batch is recoverable — conformity definition, sampling plan, acceptance window, change notification, and remedy — usually get copied from a template written for a different product.
+**A peptide supply contract is only as strong as its specification schedule and its notice procedure.** Price, lead time, and payment terms get negotiated because they are visible. The clauses that decide whether a failed batch is recoverable — conformity definition, inspection window, sampling plan, change notification, and remedy — are usually copied from a template written for a different product.
 
-The consequences are asymmetric. A buyer who overpays by three percent loses three percent. A buyer who cannot reject a batch that fails identity loses the order, the study schedule, and the cost of the independent testing that proved the failure.
+The asymmetry is easy to miss. A buyer who overpays by three percent loses three percent. A buyer who cannot reject a batch that fails identity loses the order, the study schedule, and the cost of the independent testing that proved the failure. The contract does not need to be long. It needs to attach a measurable specification, define how conformity is tested, and give the buyer a procedure when the answer is no.
 
-This article sets out the terms worth fixing before a purchase order is issued, with the convention or statute behind each one. It is commercial drafting guidance for procurement teams, not legal advice; governing law and enforceability vary by jurisdiction, and a contract review should involve counsel in the buyer's jurisdiction.
+This article sets out the terms worth fixing before a purchase order is issued, with the convention or statute behind each one. It is commercial drafting guidance for procurement teams, not legal advice. Governing law and enforceability vary by jurisdiction, and a contract review should involve counsel in the buyer's jurisdiction.
 
-## Start with the Specification, Not the Price
+## Put the specification in a numbered schedule
 
 The specification is the contract's technical center of gravity. Every other clause refers back to it, so an ambiguous specification makes rejection, replacement, and damages arguments unwinnable.
 
 Write the specification as a numbered document with a version, and attach it to the agreement by reference. At minimum it should name the product, the sequence or catalog identifier, the lot size, the purity method with column and gradient, the identity method with mass tolerance, the counterion, the water limit, the fill convention, and the documentation set. The [supplier contract guide](/blog/how-peptide-sourcing-contracts-work-a-procurement-guide/) covers the commercial structure around it.
 
-Two specification habits prevent most disputes.
+A useful test is whether a laboratory that has never spoken to the supplier could test the batch against the schedule and reach the same pass or fail answer. If the schedule says "≥98% HPLC" without a wavelength, column, and gradient, two laboratories can produce different results on the same vial. If it says "≥98.0% area at 220 nm on a C18 column, 4.6 × 250 mm, 5 µm, with the gradient in Annex A," the result is reproducible.
 
-**Name the method, not just the result.** "Purity ≥98.0% by RP-HPLC, C18 4.6 × 250 mm, 5 µm, 214 nm, gradient 5–65% acetonitrile over 30 minutes, reporting threshold 0.05% area" is testable. "Purity ≥98%" is a negotiation.
+| Specification field | What to write | Why it matters |
+| --- | --- | --- |
+| Identity | Sequence, modifications, monoisotopic mass, mass tolerance | Separates the target peptide from truncations and analogues |
+| Purity | Method, column, mobile phase, gradient, wavelength, limit | Makes the percentage comparable across labs |
+| Assay or content | Basis (as-is, anhydrous, peptide base), method | Converts a label mass into peptide mass |
+| Counterion | TFA, acetate, or chloride, with limit | Changes mass, pH, and chromatographic behavior |
+| Water | Karl Fischer limit, typically ≤5–8% | A 2% water shift changes every concentration calculation |
+| Fill | Nominal mass, tolerance, fill record | Turns "10 mg" from a label into a measurement |
+| Documentation | COA, batch record, raw data, method summaries | Makes the release decision reviewable |
+| Microbiology | Endotoxin method and limit, sterility if claimed | Separates two tests that fail independently |
 
-**Separate release tests from informational tests.** A COA can report appearance, water content, and net peptide content as information while only purity and identity are release criteria. Marking which is which stops a marginal water result from being used to reject a batch that meets every release specification.
+The schedule should also state what counts as a deviation. A result of 97.9% against a 98.0% limit is a failure, not a rounding event. A counterion change from trifluoroacetate to acetate is a different product for many assays, even when the sequence is unchanged.
 
-| Clause | What to write | Failure mode if absent |
-|---|---|---|
-| Specification | Versioned annex with methods and acceptance values | Dispute over whether a result passes |
-| Sampling | Plan, sample size, who draws samples | Supplier tests a different vial than the one shipped |
-| Acceptance window | Days from receipt to inspect and notify | Late notice waives the claim |
-| Change control | Notice period and re-qualification triggers | Silent reformulation between orders |
-| Remedy | Replacement, credit, or refund, and timing | Refund conversation with no deadline |
-| Records | Retention period and audit access | No evidence to support a claim |
+## Define conformity and the inspection window
 
-## Conformity, Inspection, and Notice Windows
+Conformity is a legal conclusion built on a technical one. The contract should say which specification version applies, which methods decide each attribute, and what happens when the parties disagree.
 
-Under the UN Convention on Contracts for the International Sale of Goods, which governs many China-to-overseas sales unless excluded, conformity is defined in Article 35: goods must match the quantity, quality, and description in the contract, and be fit for the purpose the seller knew or ought to have known. Article 38 requires the buyer to examine the goods within as short a period as is practicable. Article 39 requires notice of a lack of conformity within a reasonable time, and in any event within two years of delivery unless that period conflicts with a contractual guarantee period.
+Under the United Nations Convention on Contracts for the International Sale of Goods, Article 35 requires goods to conform to the quantity, quality, and description in the contract and to be packaged in the manner required. Article 38 requires the buyer to examine the goods, or have them examined, within as short a period as is practicable. Article 39 requires notice of a lack of conformity within a reasonable time, and Article 40 prevents a seller from relying on the notice rules when it knew or could not have been unaware of the defect and did not disclose it. Article 44 preserves a remedy where the buyer has a reasonable excuse for failing to notify.
 
-Those articles set the floor, not the ceiling. A contract can shorten the inspection window, and many suppliers do — thirty days is common, ten working days is not unusual. Procurement teams should decide deliberately whether that window is realistic for the test they intend to run. An HPLC plus MS panel at a third-party laboratory often takes longer than ten working days from sample submission, and a notice clause that expires before the result arrives is a clause that has already failed.
+The practical translation is a two-tier notice window. Visible discrepancies — wrong vial count, damaged packaging, a label that does not match the invoice — should be notified within 5 to 10 business days of receipt. Latent defects — identity, purity, water, or endotoxin results that require testing — should be notified within 30 days, with a longer window for defects that could not have been discovered by reasonable inspection. The contract should say which tier applies to which test.
 
-Three drafting moves help.
+In the United States, Uniform Commercial Code § 2-513 gives the buyer a right to inspect the goods before payment or acceptance when the goods are tendered or delivered. That right can be waived by agreement, and it is often effectively waived by a payment term that requires full payment before shipment. A buyer who wants an inspection right should either retain a balance payment until receipt or write an explicit acceptance procedure into the contract.
 
-**Start the clock at receipt, not shipment.** The buyer cannot inspect material in transit.
+## Put sampling and acceptance criteria in the contract
 
-**Define "discovery" for latent defects.** Purity and identity can be tested on arrival; a stability failure or a slow aggregation may appear months later. A clause that preserves claims for latent defects discovered within the retest period is worth more than a longer initial window.
+A specification without a sampling plan is a statement about an ideal vial, not about the lot. The contract should state how many vials are drawn, how they are selected, which tests are destructive, and what happens to the retain samples.
 
-**Preserve the mitigation duty.** Article 77 of the convention requires the buyer to take reasonable steps to mitigate loss. Documenting that rejected material was quarantined and not used supports the claim rather than weakening it.
+For attribute sampling, ISO 2859-1 and its U.S. counterpart ANSI/ASQ Z1.4 provide accepted plans. A common starting point for a lot of 501 to 1,200 vials is general inspection level II, sample size code letter J, which calls for 80 units. The standard's tables then supply the acceptance and rejection numbers for the acceptable quality limit chosen in the schedule. At an AQL of 1.0, the plan is usually 2 accept and 3 reject; at 2.5, it is usually 5 accept and 6 reject. The exact numbers should be checked against the current edition and written into the schedule, not left to the inspector.
 
-## Putting Sampling and Acceptance Criteria in the Contract
+For analytical testing, the plan is different. A workable default is to sample three vials per lot, test one for identity and purity, test a second for water and counterion, and retain the third unopened. The [quality testing framework](/peptide-quality-testing/) explains how those results fit into a release decision. If the first result is near a limit, test the retain vial before making a disposition. This is not a statistical guarantee, but it catches the common failure modes: a mislabeled lot, a fill problem, and a moisture excursion.
 
-A specification without a sampling plan is silent on the most common source of disagreement: which vial was tested.
+| Lot size (vials) | Code letter | Sample size | Typical use |
+| --- | --- | ---: | --- |
+| 151–280 | G | 32 | Small pilot lot |
+| 281–500 | H | 50 | Mid-size lot |
+| 501–1,200 | J | 80 | Standard production lot |
+| 1,201–3,200 | K | 125 | Large lot or multi-lot shipment |
 
-Write the sampling plan into the annex. For lot acceptance, a common structure is a general inspection level with an acceptance quality limit; ISO 2859-1 is the reference standard most quality teams use, and an AQL of 1.0 for major defects is a frequent starting point for packaged goods. For high-value peptide lots, sampling is usually 100% of vials at the documentation level and a smaller analytical subset, because destructive testing consumes inventory.
+The table is illustrative and should be checked against the current standard before it is used in a binding schedule. The point is not the specific numbers; it is that the contract names a plan and a decision rule.
 
-Define four things explicitly:
+## Make change control a notification obligation
 
-1. **Sample location.** Samples drawn from the delivered lot, not from a pre-production or retained batch held by the supplier.
-2. **Sample size.** For a 25-vial lot, a √n + 1 convention yields six vials; state whether those are tested or retained.
-3. **Retention.** At least two unopened vials per lot, held for the retest period, available for joint re-test.
-4. **Tie-breaker.** If the supplier's result and the buyer's result disagree, name the laboratory or the method that decides, and who pays.
+The most expensive quality failure is a silent change. A supplier switches synthesis sites, moves to a new purification column, changes the counterion, or substitutes a vial supplier. The product page stays the same. The next batch behaves differently.
 
-The tie-breaker clause is the one buyers most often omit and most often need. A neutral third laboratory, agreed in advance, converts a standoff into a procedure.
+ICH Q7, the Good Manufacturing Practice guide for active pharmaceutical ingredients, requires a formal change control system to evaluate changes that may affect production and control. The contract should turn that internal system into an external obligation: the supplier must notify the buyer in writing at least 30 days before any change to the synthesis site, the purification method, the counterion, the container closure, or the specification. The buyer then decides whether to accept the change, require re-qualification, or terminate the supply.
 
-## Change Control and Silent Reformulation
+A workable re-qualification rule is three consecutive lots tested against the full specification before the change is released for regular orders. For a research peptide, a single lot may be enough for a screening study, but it is not enough to establish that the process change did not alter the impurity profile.
 
-A peptide that passed last quarter can fail this quarter without anyone changing the label. Resin supplier, coupling reagent, cleavage cocktail, purification gradient, and fill line can all change. Some changes are minor; some alter the impurity profile enough to invalidate a study.
+The clause should also cover sub-suppliers. If the supplier buys bulk peptide from a third party and repackages it, the identity of that third party is part of the product definition. A contract that permits undisclosed subcontracting has no change control, because the most important change can happen one tier upstream.
 
-Ask for a change notification clause with three elements: a notice period before implementation, a list of changes that trigger notification, and a re-qualification requirement for changes that affect the release specification.
+## Fix delivery terms and where risk transfers
 
-A practical threshold set looks like this: any change to the synthesis route, the purification method, the counterion, the fill mass, or the manufacturing site requires notice; changes that alter the analytical profile require a side-by-side batch comparison before shipment. ICH Q7 treats change control as a core GMP expectation for API manufacture, which gives the clause a recognized reference point even when the product is a research reagent rather than a drug.
+Delivery terms decide who pays for freight, who clears customs, and who owns the loss when a parcel is damaged or seized. They should be written as Incoterms 2020 rules with a named place, not as loose phrases like "FOB China" or "DDP."
 
-The notice period is negotiable. Sixty to ninety days is long enough for a buyer to qualify the new material or find an alternative, and short enough that a supplier can accept it.
+| Rule | Risk transfers | Freight and insurance | Best use |
+| --- | --- | --- | --- |
+| EXW | At the seller's premises | Buyer arranges both | Buyer has a strong forwarder and export team |
+| FCA | When goods are loaded on the buyer's carrier, or placed at the buyer's disposal | Buyer arranges main carriage | Buyer wants control of the forwarder |
+| CPT | When goods are handed to the first carrier | Seller pays carriage; insurance is buyer's choice | Routine air freight |
+| CIP | When goods are handed to the first carrier | Seller pays carriage and all-risk insurance at 110% of contract value | High-value or temperature-sensitive shipments |
+| DAP | At the named destination, ready for unloading | Seller pays carriage; buyer clears import | Buyer is the importer of record |
+| DDP | At the named destination, import cleared | Seller pays duty and clears import | Seller has a local importer entity |
 
-## Delivery Terms and Where Risk Transfers
+For peptide shipments, CIP is often the cleanest compromise: the seller buys the freight and the insurance, while the buyer retains control of the import declaration. DDP looks convenient, but it can put the seller in the position of importing a research chemical without the right registration. The contract should also require the seller to provide the commercial invoice, packing list, certificate of analysis, and any safety data sheet before dispatch. The [shipping documentation guide](/blog/why-legitimate-documentation-matters-in-peptide-shipping/) lists the fields that customs and receiving teams check first. The [customs clearance guide](/blog/research-peptide-customs-clearance-a-professional-b2b-sourcing-guide-2026/) covers the entry documents that sit behind those terms.
 
-Delivery terms decide who owns the goods when something goes wrong in transit, and they interact with the customs clause that buyers often negotiate separately. Incoterms 2020 is the standard reference.
+Insurance deserves its own sentence. A policy that covers "goods in transit" at a generic value may not respond to a temperature excursion, a customs hold, or a seizure. The buyer should ask for the policy wording, not just the certificate.
 
-| Term | Risk transfers | Freight and insurance | Import clearance |
-|---|---|---|---|
-| FOB | When goods are on board the vessel | Buyer arranges | Buyer |
-| CIF | When goods are on board the vessel | Seller pays freight and minimum cover | Buyer |
-| DAP | At the named place, ready for unloading | Seller arranges | Buyer |
-| DDP | At the named place, import cleared | Seller arranges | Seller |
+## Structure payment around acceptance, not hope
 
-Two points are widely misunderstood. CIF transfers risk at the port of shipment, not at destination, so a buyer who wants protection until delivery should negotiate additional insurance rather than assume the term covers it. DDP places the import burden on the seller, but no supplier can promise that a customs authority will release a shipment; the honest clause describes who bears the cost and delay if clearance fails, not a promise that it will succeed. The [customs sourcing guide](/blog/research-peptide-customs-clearance-a-professional-b2b-sourcing-guide-2026/) covers documentation and the [HS classification note](/blog/hs-code-for-peptides/) explains why tariff codes for peptides need to be checked against the actual product rather than assumed.
+Payment terms are a risk allocation. A 100% advance payment transfers all performance risk to the buyer. A 30% deposit with 70% before shipment is common, but it still pays the balance before the buyer has tested anything. A letter of credit at sight adds a bank's documentary check, but it does not check the chemistry.
 
-Add a title and retention clause as well. Until payment clears, the seller may retain title; the buyer may need a release document to take delivery. Stating both avoids a warehouse standoff.
+A more balanced structure is a deposit, a balance on dispatch against a complete document set, and a retention released after the buyer's receipt inspection. For a first order, a 30/60/10 split is reasonable: 30% deposit, 60% against the shipping documents, 10% after acceptance. For repeat orders, net 30 terms may be justified once the supplier has a documented batch history.
 
-## Payment Structure and Security
+The contract should say what happens if the documents are incomplete. A certificate without a lot number, a packing list without vial weights, or a COA without a method is a documentary failure, and the balance should not be released until it is cured. That is a stronger control than a promise to "provide full documentation."
 
-Payment terms are risk allocation in cash form. Three structures are common in peptide sourcing.
+## Write remedies that a buyer can actually use
 
-**Deposit and balance.** Thirty percent on order, seventy percent against shipping documents. The seller funds part of the production; the buyer retains security until documents are presented.
+A remedy clause should answer four questions: what counts as a failure, who decides, what the supplier must do, and what the buyer can recover.
 
-**Letter of credit at sight.** The bank pays against a document set. It costs a fee and requires precise documents, but it protects both sides when the relationship is new.
+Define failure objectively: any specification parameter outside its limit, confirmed by a laboratory accredited to ISO/IEC 17025 for the method, using a sample drawn from the delivered lot. Give the supplier a right to retest the retain sample, but not a veto. Set a timeline: replacement or refund within 30 days of the confirmed failure, with the supplier bearing the cost of the return and the buyer's reasonable testing cost.
 
-**Milestone payments for custom work.** Deposit, mid-project progress payment, balance against release data. This suits custom synthesis where the batch may take eight to twelve weeks.
+The remedy menu should include replacement, credit, and refund. Replacement is usually the buyer's preference, but it is only useful if the supplier can produce a conforming lot within the study timeline. A credit preserves the relationship but does not solve the experiment. A refund returns the cash but not the time. The contract should let the buyer choose, rather than leaving the choice to the seller.
 
-Whatever the structure, tie each payment to a document rather than a date. A balance due "on completion" is ambiguous; a balance due "against COA, chromatogram, and MS spectrum meeting the specification in Annex A" is testable.
+Liability caps are normal, but they should not swallow the remedy. A cap at 100% of the invoice value is common; a cap at 50% is not a serious commitment. Consequential damages are usually excluded, which is why the specification and the testing cost matter more than the liability clause. If the peptide is custom-synthesized for a regulated program, the buyer should negotiate a higher cap or a specific performance clause.
 
-For repeat orders, negotiate a credit line after three clean batches rather than on the first order. The supplier's willingness to extend terms is a useful signal about its confidence in batch consistency.
+## Audit rights, records, and an exit that works
 
-## Nonconformance Remedies That Actually Work
+A supplier that cannot show records cannot prove conformity. The contract should give the buyer a right to audit the manufacturing site and the quality system, with reasonable notice and confidentiality protection. For a distributor or repackager, the audit right should extend to the sub-supplier that made the bulk material.
 
-A remedy clause should answer four questions in order: what counts as a nonconformity, who decides, what the seller must do, and by when.
+Record retention should be at least three years after the last shipment, and longer if the product supports a regulated study. The records should include the batch record, the analytical raw data, the deviation reports, and the shipping temperature records. The [documentation package guide](/blog/peptide-documentation-package/) lists the fields that should travel with each lot, and the [GMP assessment guide](/blog/how-to-assess-peptide-supplier-gmp-compliance-in-2026/) covers the site evidence behind them.
 
-A workable structure:
-
-- **Notice.** Buyer notifies within the acceptance window with the test report and lot number.
-- **Assessment.** Seller responds within ten business days, either accepting the nonconformity or requesting a joint re-test on retained vials.
-- **Remedy.** Replacement batch, credit note, or refund, at the buyer's election for a release-test failure.
-- **Timing.** Replacement shipped within 30–45 days; refund processed within 30 days of acceptance.
-- **Costs.** Seller covers the buyer's reasonable third-party testing cost when the nonconformity is confirmed.
-
-Liquidated damages for late delivery are a separate clause. A rate of 0.5% of order value per week, capped at 5%, is a common negotiating position; it gives the buyer a remedy without requiring proof of loss. Keep the cap low enough that the supplier will accept it, and make sure the clause does not replace the right to cancel after a long delay.
-
-One caution: a remedy that requires the buyer to return material before a replacement ships can leave a laboratory without inventory for weeks. Negotiate a cross-ship for established customers, or at least a partial shipment of the replacement.
-
-## Audit Rights and Record Retention
-
-Audit rights are the clause buyers use least and value most when a batch fails. Two forms are practical.
-
-**Document audit.** The buyer may request batch records, deviation reports, and change history for the specific lot, with confidential information redacted. This is inexpensive and usually sufficient for a research peptide purchase.
-
-**On-site audit.** Once per twelve months, with 30 days' notice, during a scheduled production window, under a confidentiality agreement. On-site access is worth requesting for a supplier that holds a critical single-source item.
-
-Retention should match the product's useful life. A five-year retention period, or shelf life plus one year, whichever is longer, covers the retest window and any study that used the material. Confirm that records survive a supplier ownership change; a clause that binds successors and assigns is standard in well-drafted agreements and absent from most templates.
-
-The [supplier transparency checklist](/blog/peptide-supply-chain-transparency-buyer-checklist/) lists the documents worth requesting before an audit, and the [lead-time evaluation guide](/blog/how-to-evaluate-peptide-supplier-lead-times-in-2026/) covers the operational metrics that belong in a quarterly review. For internal reporting, the [procurement KPI guide](/blog/procurement-kpis-for-peptide-sourcing-2026-guide/) sets out measures such as on-time-in-full rate and batch acceptance rate.
+The exit clause matters as much as the entry clause. If the supplier changes ownership, loses a site, or fails two consecutive lots, the buyer needs a way to transition to a new source without losing the specification history. A good exit clause requires the supplier to provide the last batch record, the analytical methods, and a reasonable transition period. It also returns or destroys the buyer's confidential specifications.
 
 ## The Author's Take
 
-**Position.** Procurement should spend its negotiating capital on the specification, the notice window, and the remedy clause, and treat the unit price as the last variable. A three percent discount on a batch that cannot be rejected is not a saving.
+**Position.** Procurement should spend its negotiating capital on the specification schedule, the notice window, and the remedy clause, and treat the unit price as the last variable. A three percent discount on a batch that cannot be rejected is not a saving.
 
-**Reasoning.** Peptide supply failures are rarely dramatic. They look like a purity result at 97.4% against a 98.0% specification, a counterion that changed from trifluoroacetate to acetate, or a replacement batch that arrives six weeks after the study was scheduled to start. Each of those is a contract problem before it is a chemistry problem, because the contract either gives the buyer a procedure or leaves them with an argument. The convention and Incoterms references in this article exist to give that procedure a shared vocabulary; they do not replace local counsel.
+**Reasoning.** Peptide supply failures are rarely dramatic. They look like a purity result at 97.4% against a 98.0% specification, a counterion that changed from trifluoroacetate to acetate, or a replacement batch that arrives six weeks after the study was scheduled to start. Each of those is a contract problem before it is a chemistry problem, because the contract either gives the buyer a procedure or leaves them with an argument. The CISG and Incoterms references in this article exist to give that procedure a shared vocabulary; they do not replace local counsel. A buyer who can point to a numbered specification, a 30-day notice, and a named remedy has a position. A buyer who can point only to an email chain has a hope.
 
-**Disclosure.** Peptides of China sells research peptides. This article describes commercial terms and sourcing judgment; it is not legal advice, an effects claim, a dosing guide, or medical advice. Products referenced on this site are supplied for laboratory research use only. Contract terms are agreed case by case, and buyers should have agreements reviewed under their own governing law.
+**Disclosure.** Peptides of China sells research peptides. This article describes commercial terms and sourcing judgment; it is not legal advice, an effects claim, a dosing guide, or medical advice. Products referenced on this site are supplied for laboratory research use only, as the [research-use disclaimer](/research-use-disclaimer/) sets out. Contract terms are agreed case by case, and buyers should have agreements reviewed under their own governing law.
 
 ## Sources
 
-- United Nations Convention on Contracts for the International Sale of Goods (CISG), Articles 25, 35, 38, 39, 74, 77. [uncitral.un.org](https://uncitral.un.org/en/texts/salegoods/conventions/sale_of_goods/cisg)
-- ICC Incoterms 2020 rules. International Chamber of Commerce. [iccwbo.org](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)
-- ICH Q7: Good Manufacturing Practice Guide for Active Pharmaceutical Ingredients. [database.ich.org](https://database.ich.org/sites/default/files/Q7%20Guideline.pdf)
-- ICH Q6B: Specifications — Test Procedures and Acceptance Criteria for Biotechnological/Biological Products. [database.ich.org](https://database.ich.org/sites/default/files/Q6B%20Guideline.pdf)
-- 21 CFR Part 211 — Current Good Manufacturing Practice for Finished Pharmaceuticals. [ecfr.gov](https://www.ecfr.gov/current/title-21/chapter-I/subchapter-C/part-211)
-- WCO Harmonized System Nomenclature, 2022 edition. World Customs Organization. [wcoomd.org](https://www.wcoomd.org/en/topics/nomenclature/instrument-and-tools/hs-nomenclature-2022-edition.aspx)
+1. United Nations Commission on International Trade Law. United Nations Convention on Contracts for the International Sale of Goods (CISG), Articles 35, 38, 39, 40, and 44. https://uncitral.un.org/en/texts/salegoods/conventions/sale_of_goods/cisg
+2. Cornell Law School. Uniform Commercial Code § 2-513: Buyer's Right to Inspection of Goods. https://www.law.cornell.edu/ucc/2/2-513
+3. International Chamber of Commerce. Incoterms 2020. https://iccwbo.org/resources-for-business/incoterms-rules/incoterms-2020/
+4. International Organization for Standardization. ISO 2859-1: Sampling procedures for inspection by attributes — Part 1. https://www.iso.org/standard/1141.html
+5. International Council for Harmonisation. ICH Q7: Good Manufacturing Practice Guide for Active Pharmaceutical Ingredients, Section 12 (Change Control). https://database.ich.org/sites/default/files/Q7%20Guideline.pdf
+6. International Council for Harmonisation. ICH Q6A: Specifications — Test Procedures and Acceptance Criteria for New Drug Substances and New Drug Products. https://database.ich.org/sites/default/files/Q6A%20Guideline.pdf
+7. U.S. Code of Federal Regulations. 21 CFR 211.194: Laboratory Records. https://www.ecfr.gov/current/title-21/chapter-I/subchapter-C/part-211/subpart-J/section-211.194
+8. International Organization for Standardization. ISO/IEC 17025: General Requirements for the Competence of Testing and Calibration Laboratories. https://www.iso.org/standard/66912.html
+9. U.S. Customs and Border Protection. 19 CFR Part 163: Recordkeeping. https://www.ecfr.gov/current/title-19/chapter-I/part-163

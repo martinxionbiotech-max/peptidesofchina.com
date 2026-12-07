@@ -1,146 +1,135 @@
 ---
-title: "How to Read a Peptide COA: A Researcher's Guide to HPLC and MS Reports"
+title: "How to Read a Peptide COA: HPLC and MS Reports"
 slug: "how-to-read-a-peptide-coa-a-researchers-guide-to-hplc-and-ms-reports"
-description: "Read a peptide certificate of analysis in a fixed order: batch linkage, identity by mass, purity by HPLC, content basis, then any sterility or endotoxin claim. Includes worked examples and rejection rules."
+description: "Read a peptide certificate of analysis in a fixed order: batch linkage, identity by mass, purity by HPLC, content basis, then sterility or endotoxin claims."
 author: "POC Tech Team"
-updated: "2026-11-17"
+updated: "2026-12-07"
 ---
-A peptide certificate of analysis is read in a fixed order: batch linkage first, then identity, then purity, then content, then any claim about sterility or endotoxin. Every row should carry a method, a numeric result, units, and a specification. If one of those four is missing, the row is decorative. Most disputes about peptide quality are not disputes about chemistry; they are disputes about which number refers to which vial.
+**A peptide certificate of analysis is read in a fixed order: batch linkage first, then identity, then purity, then content, then any claim about sterility or endotoxin.** Every row should carry a method, a numeric result, units, and a specification. If one of those four is missing, the row is decorative. Most disputes about peptide quality are not disputes about chemistry; they are disputes about which number refers to which vial.
 
-The document itself is usually one page. Reading it well takes about ten minutes and a calculator. This guide walks through the fields, the chromatogram, the mass spectrum, and the arithmetic that connects a purity percentage to the mass of peptide in the tube.
+The document is usually one page. Reading it well takes about ten minutes and a calculator. This guide walks through the fields, the chromatogram, the mass spectrum, and the arithmetic that connects a purity percentage to the mass of peptide in the tube. It is written for research procurement and laboratory review, not for human use.
 
-## The Four Questions a COA Must Answer
+## The four questions a COA must answer
 
 Before reading any result, establish what the document is claiming.
 
 First, is it about the material you received? That requires a lot number on the vial that matches the lot number on the report, plus a product description specific enough to distinguish this peptide from a related one.
 
-Second, what was measured? "Purity" and "assay" are different quantities. Purity describes the proportion of the target peak within the detected material. Assay describes how much of the labelled mass is the target substance. A certificate can report 99.0% purity and 78% assay without contradiction.
+Second, what was measured? Purity and assay are different quantities. Purity describes the proportion of the target peak within the detected material. Assay describes how much of the labeled mass is the target substance. A certificate can report 99.0% purity and 78% assay without contradiction.
 
 Third, how was it measured? The method determines the meaning of the number. An area percentage from a 280 nm run is not comparable to one from a 220 nm run. [HPLC and LC-MS answer different questions](/blog/hplc-vs-lc-ms-peptides/), and neither is a complete identity check on its own.
 
-Fourth, does the result meet a stated limit? A result without an acceptance criterion is an observation, not a release decision.
+Fourth, what is the specification? A result without a limit cannot pass or fail. "Purity: 97.8%" is a measurement. "Purity: ≥95.0% by RP-HPLC at 220 nm" is a specification. The buyer needs both.
 
-A certificate that answers all four is usable. One that answers only the third and fourth is a marketing document with a laboratory header.
-
-## COA Fields, Read in Order
-
-| Field | Why it decides the reading | Common red flag |
-| --- | --- | --- |
-| Product name and sequence | Distinguishes the peptide from analogues and salt variants | Name only, no sequence or molecular formula |
-| Lot or batch number | Ties the report to the physical container | Absent from the vial label |
-| Manufacture date | Establishes the age of the material | Later than the test date |
-| Test date | Establishes when the numbers were generated | More than 24 months before shipping |
-| Issuing laboratory | Identifies who performed the work | Unnamed "QC department" |
-| Method for each row | Determines what the result means | "HPLC" with no column or wavelength |
-| Result with units | Allows comparison with the specification | Unitless percentages |
-| Specification | Defines pass or fail | No limit stated |
-| Analyst or approver | Provides attribution | No signature, no printed name |
-| Retest or expiry date | Sets the usable window | Missing on a lyophilised product |
-
-The dates deserve separate attention. A synthesis date, a purification date, a test date, and a report date should form a plausible sequence: synthesis before purification, purification before testing, testing before issue. When the test date precedes the synthesis date, the report was assembled from another batch or the dates were typed by hand.
-
-## Reading the HPLC Section
-
-An HPLC report has two parts: the chromatogram image and the integration table. Both matter.
-
-On the chromatogram, the x-axis is time in minutes and the y-axis is absorbance in milli-absorbance units. The void volume of a 4.6 × 250 mm column at 1.0 mL/min arrives at roughly 2 to 3 minutes, so peaks before that point are usually solvent-related. The main peak should sit well clear of the injection front, with a baseline that returns to noise between peaks.
-
-The integration table lists retention time, peak area, peak height, area percentage, and sometimes symmetry and resolution. A worked example: a main peak at 12.84 minutes with an area of 8,327 mAU·s, and total integrated area of 8,412 mAU·s, gives 99.0% by area. Three impurity peaks at 0.4%, 0.3%, and 0.3% account for the remainder. If the table lists only the main peak and reports 100%, the chromatogram was not integrated against anything, and the purity figure is meaningless.
-
-Method conditions belong on the report, not in a separate document. Look for column dimensions and particle size, mobile phase composition, gradient program, flow rate, injection volume, detection wavelength, and run time. A typical peptide method uses a C18 column at 4.6 × 250 mm and 5 µm, 0.1% TFA in water and acetonitrile, a 5–65% gradient over 30 minutes, 1.0 mL/min, 20 µL injection, and 220 nm detection.
-
-System suitability data separate a controlled run from a single injection. Six replicate injections of a [reference standard](/blog/types-of-peptide-reference-standards-a-lab-guide/) should give a peak-area RSD of ≤2.0% and a retention-time RSD of ≤1.0%. Resolution between the main peak and the nearest impurity should be at least 1.5, and symmetry should fall between 0.8 and 1.5. When those numbers are absent, the chromatogram is a picture rather than a measurement.
-
-## Reading the Mass Spectrometry Section
-
-Mass spectrometry answers the identity question that HPLC cannot. The report should show either a raw spectrum with charge states annotated or a deconvoluted mass with the software method stated.
-
-For electrospray in positive mode, the observed m/z values follow a simple relationship: m/z = (M + zH) / z, where M is the neutral mass and z is the charge. [The charge-state arithmetic](/blog/peptide-molecular-weight-verification-steps/) is worth practising before reading a report, because the commonest error is treating an m/z value as a molecular weight. For BPC-157 at 1419.5 Da, the 2+ ion appears near m/z 710.8 and the 3+ ion near m/z 474.2. A report that labels a peak at 710.8 as "the molecular weight" has misread its own data; the molecular weight is 1419.5, and 710.8 is a doubly charged ion.
-
-Tolerance should be stated with the result. Unit-resolution instruments commonly accept ±0.5 Da. High-resolution instruments at 60,000 resolution can hold ±5 ppm, which at 1419.5 Da is about ±0.007 Da. MALDI-TOF with a CHCA matrix usually lands within 0.1% of the expected mass. A mass reported as "1419" with no decimal place and no tolerance has thrown away the information needed to judge it.
-
-Adducts are the most common false alarm. Sodium adds 21.98 Da and potassium adds 37.96 Da. A peak at 1441.5 next to a 1419.5 peak is the sodium adduct, not a second peptide. A peak at 1457.5 is the potassium adduct. Suppressing adducts with a small amount of formic acid or ammonium acetate in the mobile phase is normal practice, and their presence is not a defect.
-
-Sequence information sits one level above mass. Tandem MS fragments the peptide along the backbone and produces b and y ion series. For a 15-mer, a partial series covering the termini is often enough to distinguish the target from a scrambled sequence with the same composition. A certificate that reports only a single mass confirms composition, not order.
-
-| Evidence in the report | What it establishes | What it cannot establish | Cross-check |
+| Field | Question it answers | Acceptable evidence | Red flag |
 | --- | --- | --- | --- |
-| HPLC-UV area % at 220 nm | Proportion of detected material in the main peak | Identity; water and salt content | Impurity profile; peak resolution |
-| ESI-MS charge envelope | Molecular mass within a stated tolerance | Purity; isobaric substitution | Theoretical mass calculation |
-| MALDI-TOF mass | Molecular mass, often within 0.1% | Quantitative purity | Consistency with ESI result |
-| MS/MS fragment series | Partial or full sequence coverage | Impurity levels | b/y ion assignment |
-| Karl Fischer water | Water content of the powder | Residual organic solvents | Mass-balance calculation |
-| Ion chromatography | Counterion identity and amount | Peptide content | Salt-form specification |
-| LAL endotoxin | Endotoxin activity in EU/mg | Sterility | USP &lt;71&gt; sterility report |
+| Lot number | Is this report about my vial? | Same lot on vial, COA, and invoice | Generic or missing lot |
+| Product description | Is this the right molecule? | Sequence, salt form, and mass | "Peptide" with no sequence |
+| Identity | Is the structure correct? | Mass result with method and tolerance | A theoretical mass only |
+| Purity | How much of the detected material is target? | Chromatogram, method, area % | A percentage with no method |
+| Assay or content | How much peptide is in the vial? | Basis, method, and result | Purity presented as content |
+| Water | How much of the mass is water? | Karl Fischer result and limit | No water result |
+| Counterion | Which salt form is present? | TFA or acetate, with a limit | Salt form omitted |
+| Microbiology | Are sterility or endotoxin claimed? | Method, limit, numeric result | "Pass" with no method |
 
-## Units, Basis and the Purity-Content Gap
+## Batch linkage before chemistry
 
-This is where most misreadings happen, and it is arithmetic rather than chemistry.
+A perfect chromatogram attached to the wrong lot is worse than a mediocre chromatogram attached to the right one, because it creates false confidence.
 
-Area percent is not mass percent. A 99.0% area purity means that 99.0% of the integrated UV signal at 220 nm came from the main peak. It does not mean the vial is 99.0% peptide. Water, counterion, and residual solvents do not absorb at 220 nm and are excluded from the calculation by construction.
+Start with the identifiers. The lot number on the vial label should match the lot number on the certificate and the lot number on the packing list. The product description should include the sequence or a catalog identifier that resolves to a sequence, the salt form, and the fill mass. If the certificate says "BPC-157 10 mg" and the vial says "BPC-157 acetate 10 mg," the report may still be for the same material, but the buyer should confirm that the tested lot is the shipped lot.
 
-Net peptide content converts the analytical result into a mass. Take a 5 mg fill with 82% peptide content: the vial holds 4.1 mg of peptide. If an assay calls for 2 mg/mL in 2 mL, the requirement is 4.0 mg of peptide, so 4.88 mg of powder is needed, not 4.0 mg.
+The date fields matter as well. A certificate with a manufacturing date but no release date, or a release date that precedes the manufacturing date, is a document-control problem. So is a certificate that reports results for a bulk lot while the vial carries a fill lot number with no cross-reference.
 
-The salt form changes the conversion. An acetate salt carries 5–15% acetate by mass depending on the number of basic residues; a trifluoroacetate salt carries up to about 1% residual TFA after lyophilisation but a different total counterion mass. Peptide content by amino acid analysis accounts for all of it in one number, which is why that method is worth its cost on a large lot. Residual TFA is a separate line item, and [TFA removal](/blog/tfa-removal-peptides/) changes the mass balance without changing the chromatogram.
+The batch record is the next layer. A certificate is a summary of tests; a batch record shows what was made, from which materials, by which process, and with which deviations. The [documentation package guide](/blog/peptide-documentation-package/) explains how the two documents fit together. For a first order, ask for a redacted batch record and check that the lot number in the record matches the certificate. A supplier that cannot produce one has not met the documentation standard, even if the certificate looks complete.
 
-Basis is the other trap. Results reported "as is" include water; results reported "on the anhydrous basis" exclude it. The two are not interchangeable, and a certificate that does not state the basis cannot be compared with a specification written on the other one. A 95% "as is" result can correspond to 99% on an anhydrous basis when water sits at 4%.
+## Identity: mass, sequence, and what intact mass misses
 
-## Batch Linkage and Document Forensics
+Identity testing answers a narrower question than most buyers assume. An intact mass confirms that the molecule has the expected molecular weight. It does not confirm the amino acid sequence, because a scrambled sequence with the same composition has the same mass. It also does not confirm the position of a modification, the disulfide pairing, or the presence of a racemized residue.
 
-A correct-looking certificate for the wrong batch is the failure mode that costs the most and shows the least.
+For a short peptide, intact mass plus chromatographic retention is often enough for routine release. For a modified peptide, a fusion peptide, or a batch with an unexpected impurity, tandem mass spectrometry or peptide mapping is the stronger test. The [molecular weight verification guide](/blog/peptide-molecular-weight-verification-steps/) covers the arithmetic and the platform choice in detail.
 
-Start with identifiers. The lot number should appear on the vial label, the certificate, and the packing list. Format should be consistent; a lot code that changes format between documents suggests a relabelled product. The product description should include the sequence or at least the molecular formula, because "BPC-157 5 mg" does not distinguish an acetate salt from a TFA salt.
+A useful identity row on a COA states the method, the observed mass, the theoretical mass, the mass mode, and the tolerance. "MS: 1419.5" is not an identity result. "ESI-MS: observed 1419.48 Da, theoretical 1419.48 Da, monoisotopic, tolerance ±0.1%" is.
 
-Then look at the file itself. A PDF created three months after the stated test date, or edited a week before shipping, is worth a question. Font changes mid-table, misaligned rows, and a report identifier that appears on another product's certificate are all cheap to check.
+Mass accuracy expectations depend on the platform. A MALDI-TOF instrument is commonly specified at ±0.1% of the mass, which is about ±1.4 Da at 1,400 Da. An ESI-QTOF or Orbitrap is commonly specified at 5 ppm or better, which is about ±0.007 Da at the same mass. A certificate that applies a 5 ppm tolerance to a MALDI result, or a ±0.1% tolerance to an Orbitrap result, has mixed platforms or misunderstood the method.
 
-The chromatogram offers a stronger test. Detector noise is random. Two reports with identical noise patterns, identical minor peak heights, and identical retention times to two decimal places are copies, not independent runs. Real replicate injections vary in the third decimal of retention time and in baseline shape.
+## Purity: area percent and its limits
 
-Finally, ask for the raw data file. Suppliers with an in-house laboratory can usually export a .raw, .d, or CSV file. A supplier that cannot produce raw data for a batch it manufactured has a documentation chain that ends at the PDF. [Peptide documentation packages](/blog/peptide-documentation-package/) vary widely across the market, and the difference is usually visible at this step.
+Purity by area percentage is the most reported and least understood number on a peptide COA. It answers one question: of the UV-absorbing material that eluted from the column and was integrated, what fraction had the retention time of the target? It does not answer whether the target is the right molecule, whether the vial contains water, or whether the peptide mass is correct.
 
-## Reject, Retest or Escalate
+The method details decide whether the number is comparable. A typical reverse-phase method uses a C18 column, 4.6 × 250 mm, 5 µm particles, a mobile phase of water and acetonitrile with 0.1% trifluoroacetic acid, a gradient of roughly 5–65% acetonitrile over 30 minutes, a flow rate of 1.0 mL/min, and detection at 214 or 220 nm. Change the column, the gradient, or the wavelength, and the area percentage can move by a percentage point or more without any change in the product.
 
-Three outcomes, three thresholds.
+System suitability is the check that the method worked before the sample was injected. Common acceptance criteria are a resolution of at least 2.0 between the target and the nearest impurity, a tailing factor of no more than 2.0, and a relative standard deviation of no more than 2.0% across five replicate injections. A chromatogram that fails system suitability is not a purity result; it is an instrument problem.
 
-Reject when identity fails. A mass outside the stated tolerance, a missing charge envelope, or a sequence that does not match the label is a stop condition. Do not average a bad mass with a good purity figure.
+| Method | What it answers | What it misses | Typical specification |
+| --- | --- | --- | --- |
+| RP-HPLC, 214–220 nm | Purity by area, impurity profile | Identity, water, counterion | ≥95.0% or ≥98.0% area |
+| LC-ESI-MS | Intact mass, some impurity mass | Sequence order, isoforms | Mass within 5–10 ppm |
+| LC-MS/MS | Sequence and modification sites | Quantitation without standards | Sequence coverage ≥90% |
+| Karl Fischer | Water content | Everything else | ≤5% or ≤8% |
+| Ion chromatography | Counterion identity and amount | Purity, identity | TFA or acetate, stated limit |
 
-Retest when a result is ambiguous. A purity of 97.4% against a 98.0% specification, a water result at 5.4%, or a chromatogram with an unintegrated shoulder all justify a second run before a decision. Retesting means three vials from the lot, the same method, and a second analyst where possible. A single repeat injection on the same vial tests the instrument, not the batch.
+A purity percentage can also be inflated by a narrow integration window. If the method integrates only the main peak and a small window around it, the impurities outside that window are not counted. The chromatogram should show the full run, including the baseline before and after the peak. A COA that shows only a cropped peak image has removed the evidence a reviewer needs.
 
-Escalate when the documentation is inconsistent but the material may be fine. A mismatched lot code, a missing method column, or a report with no signature is a supplier question first. Ask for the batch record, the raw chromatogram, and the certificate for the specific lot. A supplier that answers within a day with files usually has a real quality system; one that answers with a new certificate and no data usually does not.
+## Content: water, counterion, and the mass balance
 
-The [BPC-157 COA walkthrough](/blog/bpc-157-certificate-of-analysis-explained-a-researchers-guide-to-verification-2026/) applies these rules to a single compound, and [why purity and concentration tests are not enough](/blog/why-purity-and-concentration-tests-are-not-enough/) covers the limits of the two numbers buyers rely on most.
+Purity is not content. A vial can contain 98% pure peptide and still deliver far less than the label mass once water and counterion are counted. This is the calculation most buyers skip.
 
-## A Document Review Checklist
+The mass balance is:
 
-| Step | Document element | Pass condition |
+**Peptide mass = fill mass × (1 − water fraction) × (1 − counterion fraction) × purity fraction**
+
+Each term needs a method. Water is measured by Karl Fischer titration, which is specific for water, or by loss on drying, which measures all volatile material. Counterion is measured by ion chromatography, titration, or elemental analysis. Purity comes from the chromatogram.
+
+A worked example makes the gap visible:
+
+| Step | Calculation | Result |
 | --- | --- | --- |
-| 1 | Vial label versus certificate lot | Identical string, same format |
-| 2 | Product description and sequence | Matches the ordered salt form and sequence |
-| 3 | Date sequence | Synthesis ≤ purification ≤ test ≤ issue |
-| 4 | Identity row | Mass within stated tolerance, charge states annotated |
-| 5 | Purity row | Method, wavelength, and gradient stated; area ≥98.0% |
-| 6 | Chromatogram | Baseline resolved; impurity peaks integrated and listed |
-| 7 | Water and counterion | Within the salt-form specification |
-| 8 | Content basis | "As is" or anhydrous stated explicitly |
-| 9 | Endotoxin or sterility | Raw report present if the claim is made |
-| 10 | Raw data availability | Chromatogram and spectrum files offered on request |
+| Label fill | Given | 10.00 mg |
+| Water at 6.0% | 10.00 × 0.94 | 9.40 mg dry solids |
+| TFA at 15.0% of dry solids | 9.40 × 0.85 | 7.99 mg peptide plus impurities |
+| Purity at 97.0% | 7.99 × 0.97 | 7.75 mg peptide |
+
+If the label says "10 mg peptide," the vial is short by about 22.5%. If the label says "10 mg gross peptide salt," the same numbers are consistent. The difference is not a fraud finding; it is a labeling-convention problem, and it changes every concentration calculation in the study.
+
+This is why the COA should state the basis for the assay: as-is, anhydrous, or peptide base. An assay of 97.0% on an anhydrous basis and an assay of 77.5% on an as-is basis can describe the same vial. Without the basis, the number is ambiguous.
+
+## Microbiology: sterility and endotoxin are separate claims
+
+A sterility result and an endotoxin result answer different questions. Sterility testing asks whether viable organisms are present. Endotoxin testing asks whether lipopolysaccharide is present, including from organisms that were killed. A batch can be sterile and still carry endotoxin.
+
+If the COA claims sterility, the row should name the method, the sample size, the incubation conditions, and the result. If it claims endotoxin, the row should name the assay format, the limit, the numeric result, and the spike recovery at the reported dilution. "Sterile: yes" and "Endotoxin: pass" are conclusions, not data. The [endotoxin testing guide](/blog/endotoxin-testing-peptide-manufacturing/) explains the assay formats and the interference controls.
+
+For a research peptide that is not labeled sterile, the absence of a sterility claim is not a failure. It is a scope statement. The buyer should not infer sterility from a 0.22 µm filtration step, and should not infer low endotoxin from a sterility test. Each claim needs its own evidence.
+
+## Rejection rules and what to ask for next
+
+A rejection decision should be written before the results arrive. The rule can be simple: any result outside the specification is a failure; a result inside the specification but within the method's uncertainty is a retest; a missing method or missing lot linkage is a documentation failure.
+
+Three questions are worth asking before accepting a marginal result:
+
+1. **What is the uncertainty of the method?** A purity result of 97.9% against a 98.0% limit may be inside the method's repeatability, but that does not make it a pass. The specification is the specification.
+2. **Was the sample drawn from the shipped lot?** A bulk certificate and a fill-lot certificate are different documents. The vial in the buyer's hand needs the fill-lot result.
+3. **What does the raw data show?** The chromatogram, the integration parameters, the mass spectrum, and the system suitability table are the evidence behind the summary. A supplier that will not share them is asking the buyer to trust a conclusion.
+
+The [COA verification guide](/blog/coa-verified-peptides-supplier-how-to-authenticate-research-purity-in-2026/) covers the supplier-side document set, and the [quality testing framework](/peptide-quality-testing/) shows how identity, purity, content, and microbiology fit into a release decision.
 
 ## The Author's Take
 
-**Position.** Read the batch linkage before the chemistry. A perfect chromatogram attached to the wrong lot is worse than a mediocre chromatogram attached to the right one, because it creates false confidence.
+**Position.** Read the batch linkage before the chemistry, and read the content calculation before the purity percentage. A perfect chromatogram attached to the wrong lot is worse than a mediocre chromatogram attached to the right one, because it creates false confidence.
 
-**Reasoning.** The analytical methods used on peptide certificates are mature and well documented. What fails in practice is the chain between the instrument and the vial: relabelled lots, copied reports, missing method columns, and unit errors that survive because nobody multiplies the numbers out. A buyer who checks ten fields and does one calculation catches most of it in ten minutes. The remaining risk needs a laboratory, and that is a budget decision rather than a reading skill.
+**Reasoning.** The analytical methods used on peptide certificates are mature and well documented. What fails in practice is the chain between the instrument and the vial: relabeled lots, copied reports, missing method columns, and unit errors that survive because nobody multiplies the numbers out. A buyer who checks ten fields and does one calculation catches most of it in ten minutes. The remaining risk needs a laboratory, and that is a budget decision rather than a reading skill. The mass-balance calculation is the single highest-yield check, because it converts a document review into a statement about how much peptide is actually in the vial.
 
-**Disclosure.** Peptides of China sells research peptides. This article is sourcing judgment, not an effects claim, and every compound discussed is for research use only.
+**Disclosure.** Peptides of China sells research peptides. This article is a sourcing and documentation judgment, not an effects claim, and every compound discussed is for research use only. Analytical results vary by product, method, and batch; buyers who need independent confirmation should arrange third-party testing after receipt.
 
 ## Sources
 
-1. ICH Q2(R2), Validation of Analytical Procedures (2023). https://database.ich.org/sites/default/files/ICH_Q2%28R2%29_Guideline_2023_1130.pdf
-2. FDA, Bioanalytical Method Validation: Guidance for Industry (2018). https://www.fda.gov/regulatory-information/search-fda-guidance-documents/bioanalytical-method-validation-guidance-industry
-3. FDA, Analytical Procedures and Methods Validation for Drugs and Biologics (2015). https://www.fda.gov/regulatory-information/search-fda-guidance-documents/analytical-procedures-and-methods-validation-drugs-and-biologics
-4. USP &lt;1058&gt;, Analytical Instrument Qualification. https://doi.org/10.31003/uspnf_m1124_10101_01
-5. USP &lt;1225&gt;, Validation of Compendial Procedures. https://doi.org/10.31003/uspnf_m99945_40101_01
-6. CLSI, Method Evaluation and Validation standards, including EP05 precision studies. https://clsi.org/standards/products/method-evaluation/
-7. D'Hondt M, et al. Related impurities in peptide medicines. Journal of Pharmaceutical and Biomedical Analysis. 2014;101:2–30. https://doi.org/10.1016/j.jpba.2014.06.012
-8. Fosgerau K, Hoffmann T. Peptide therapeutics: current status and future directions. Drug Discovery Today. 2015;20(1):122–128. https://doi.org/10.1016/j.drudis.2014.10.003
-9. El-Faham A, Albericio F. Peptide coupling reagents, more than a letter soup. Chemical Reviews. 2011;111(11):6557–6602. https://doi.org/10.1021/cr100048w
+1. United States Pharmacopeia. General Chapter <621>: Chromatography. https://www.usp.org/usp-nf
+2. United States Pharmacopeia. General Chapter <1058>: Analytical Instrument Qualification. https://www.usp.org/usp-nf
+3. United States Pharmacopeia. General Chapter <731>: Loss on Drying. https://www.usp.org/usp-nf
+4. United States Pharmacopeia. General Chapter <921>: Water Determination. https://www.usp.org/usp-nf
+5. United States Pharmacopeia. General Chapter <1225>: Validation of Compendial Procedures. https://www.usp.org/usp-nf
+6. International Council for Harmonisation. ICH Q2(R2): Validation of Analytical Procedures. https://database.ich.org/sites/default/files/ICH_Q2%28R2%29_Guideline_2023_1130.pdf
+7. International Council for Harmonisation. ICH Q6A: Specifications — Test Procedures and Acceptance Criteria for New Drug Substances and New Drug Products. https://database.ich.org/sites/default/files/Q6A%20Guideline.pdf
+8. U.S. Food and Drug Administration. Analytical Procedures and Methods Validation for Drugs and Biologics: Guidance for Industry. 2015. https://www.fda.gov/regulatory-information/search-fda-guidance-documents/analytical-procedures-and-methods-validation-drugs-and-biologics
+9. U.S. Code of Federal Regulations. 21 CFR 211.194: Laboratory Records. https://www.ecfr.gov/current/title-21/chapter-I/subchapter-C/part-211/subpart-J/section-211.194
+10. International Council for Harmonisation. ICH Q3A(R2): Impurities in New Drug Substances. https://database.ich.org/sites/default/files/Q3A%28R2%29%20Guideline.pdf
