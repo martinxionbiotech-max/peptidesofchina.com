@@ -26,21 +26,21 @@ For a laboratory buyer, that history has a practical implication. When a protoco
 
 ## The molecule: sequence, mass, and stability
 
-BPC-157 is a synthetic 15-residue peptide with the sequence Gly-Glu-Pro-Pro-Pro-Gly-Lys-Pro-Ala-Asp-Asp-Ala-Gly-Leu-Val, often written GEPPPGKPADDAGLV. Its molecular formula is C62H98N16O22 and its monoisotopic mass is approximately 1,419.5 Da. Those three facts are the first identity checkpoint, because a certificate that reports a different mass is describing a different molecule, whatever the label says.
+BPC-157 is a synthetic 15-residue peptide with the sequence Gly-Glu-Pro-Pro-Pro-Gly-Lys-Pro-Ala-Asp-Asp-Ala-Gly-Leu-Val, often written GEPPPGKPADDAGLV. Its molecular formula is C62H98N16O22, with an average mass of approximately 1,419.5 Da and a monoisotopic mass near 1,418.7 Da. Those three facts are the first identity checkpoint, because a certificate that reports a different mass is describing a different molecule, whatever the label says.
 
 The sequence has no tryptophan or tyrosine. That single fact changes the analytical method: ultraviolet quantification at 280 nm, the default for many proteins, has almost no signal from this peptide. A method that reports absorbance at 280 nm is either measuring something else or reporting noise. The practical choices are 214 or 220 nm for the peptide backbone, or a colorimetric assay with a validated standard curve.
 
-The peptide contains one cysteine residue. A free thiol can oxidize to a disulfide-linked dimer, and the dimer has twice the mass of the monomer. A certificate that reports only "purity 99%" may have integrated the dimer as a separate peak, or may have missed it if the chromatography was run under non-reducing conditions without a suitable gradient. The impurity profile, not just the headline percentage, is the relevant record. The [molecular weight verification workflow](/blog/peptide-molecular-weight-verification-steps/) shows how to reconcile the certificate mass with the sequence, and [why a purity percentage is not a content measurement](/blog/why-purity-and-concentration-tests-are-not-enough/) explains the difference between area percent and peptide mass.
+The sequence also contains no cysteine, methionine, tryptophan, or tyrosine. That removes several common degradation routes — disulfide formation, methionine oxidation, and aromatic photodegradation — but it does not make the peptide inert. The main identity risks are deletion and truncation sequences from incomplete coupling, counterion variation, water content, and aggregation. A certificate that reports only "purity 99%" may have integrated a co-eluting truncation as part of the main peak. The impurity profile, not just the headline percentage, is the relevant record. The [molecular weight verification workflow](/blog/peptide-molecular-weight-verification-steps/) shows how to reconcile the certificate mass with the sequence, and [why a purity percentage is not a content measurement](/blog/why-purity-and-concentration-tests-are-not-enough/) explains the difference between area percent and peptide mass.
 
-BPC-157 is also described as acid-stable in the gastric environment, which is one reason it attracted research interest. Stability in acid is not the same as stability in every buffer. pH, ionic strength, temperature, and the presence of oxygen all affect the rate of oxidation and aggregation, and those variables belong in the handling record rather than in a mechanism claim.
+BPC-157 is also described as acid-stable in the gastric environment, which is one reason it attracted research interest. Stability in acid is not the same as stability in every buffer. pH, ionic strength, temperature, and handling all affect the rate of aggregation and hydrolysis, and those variables belong in the handling record rather than in a mechanism claim.
 
 | Attribute | Value or method | Why it matters for a mechanism study |
 | --- | --- | --- |
 | Sequence | GEPPPGKPADDAGLV; 15 residues | A deletion or substitution changes the material |
 | Formula | C62H98N16O22 | Reconciles with the mass and the sequence |
-| Monoisotopic mass | ~1,419.5 Da | First identity check against the certificate |
+| Average mass | ~1,419.5 Da (monoisotopic ~1,418.7 Da) | First identity check against the certificate |
 | Aromatic residues | None (no Trp, no Tyr) | A280 is not a valid quantification channel |
-| Cysteine content | One free cysteine | Oxidation and dimerization are possible |
+| Labile residues | None (no Cys, Met, Trp, or Tyr) | Fewer oxidation routes; A280 is not usable |
 | Typical purity method | RP-HPLC at 214 or 220 nm | Reports area percentage, not mass fraction |
 | Identity method | LC-MS or MALDI-TOF, with MS/MS for sequence | Mass alone does not prove residue order |
 
@@ -64,7 +64,7 @@ The procurement consequence is straightforward. If a study is designed around a 
 
 BPC-157 is derived from a gastric protein, and the literature includes reports on gut-brain signaling, dopaminergic and serotonergic systems, and systemic distribution. These are among the most speculative parts of the literature. The models are often rodent, the routes and doses vary, and the measured endpoints are indirect.
 
-A mechanism claim that depends on distribution is especially sensitive to material quality. If a study reports a systemic effect after a particular route, the result depends on the amount of intact peptide that reached the sampling site, which in turn depends on stability, aggregation, and the presence of impurities. A batch with a high proportion of oxidized or truncated material is not the same test article, even if the label and the purity percentage are unchanged.
+A mechanism claim that depends on distribution is especially sensitive to material quality. If a study reports a systemic effect after a particular route, the result depends on the amount of intact peptide that reached the sampling site, which in turn depends on stability, aggregation, and the presence of impurities. A batch with a high proportion of truncated or aggregated material is not the same test article, even if the label and the purity percentage are unchanged.
 
 This is also where language discipline matters. A research summary can say that a pathway was measured in a model. It cannot say that the peptide treats a condition, prevents disease, or is suitable for human use. The site's research-use framework is not a disclaimer bolted onto the end; it defines the boundary of what the content can claim.
 
@@ -80,9 +80,9 @@ Third, the concentration and route in an animal model are not a human protocol. 
 
 ## Why batch identity changes the result
 
-Two vials can both be labeled BPC-157 and differ in ways that matter to an assay. The differences include deletion sequences from incomplete coupling, oxidation of the free cysteine, residual trifluoroacetic acid or acetate, water content, and fill mass. Each one changes the amount of intact peptide or the behavior of the sample in solution.
+Two vials can both be labeled BPC-157 and differ in ways that matter to an assay. The differences include deletion sequences from incomplete coupling, residual trifluoroacetic acid or acetate, water content, and fill mass. Each one changes the amount of intact peptide or the behavior of the sample in solution.
 
-A deletion sequence that is one residue short can have a mass difference of roughly 57 to 186 Da, depending on the residue, and may elute close to the target on a shallow gradient. A co-eluting impurity can be integrated as part of the main peak, inflating the reported purity. An oxidized species adds approximately 16 Da and may be missed if the method does not resolve it. These are not hypothetical; they are the standard failure modes of peptide synthesis and purification.
+A deletion sequence that is one residue short can have a mass difference of roughly 57 to 186 Da, depending on the residue, and may elute close to the target on a shallow gradient. A co-eluting impurity can be integrated as part of the main peak, inflating the reported purity. A formylated truncation adds approximately 28 Da, and an acetylated truncation adds approximately 42 Da; either can be missed if the method does not resolve it. These are not hypothetical; they are the standard failure modes of peptide synthesis and purification.
 
 The practical answer is a batch record that lets an independent reviewer reconstruct what was measured. At minimum, the record should link the vial label, the certificate, and the analytical files to the same lot. The [peptide documentation package](/blog/peptide-documentation-package/) sets out the fields, and the [COA authentication guide](/blog/coa-verified-peptides-supplier-how-to-authenticate-research-purity-in-2026/) explains how to spot a certificate that has been reused across lots.
 
@@ -92,11 +92,11 @@ A mechanism study does not need every test in the catalog, but it needs enough t
 
 | Check | Acceptance target | Record to request |
 | --- | --- | --- |
-| Identity by mass | Within ±0.1% or 5 ppm of 1,419.5 Da | Deconvoluted mass spectrum with charge states |
+| Identity by mass | Within ±0.1% or 5 ppm of the theoretical mass in the stated mode (average ~1,419.5 Da; monoisotopic ~1,418.7 Da) | Deconvoluted mass spectrum with charge states |
 | Sequence by MS/MS | At least 90% backbone coverage | Annotated b/y ion map |
 | Purity by RP-HPLC | ≥95% area at 214 or 220 nm; ≥98% for stricter work | Full chromatogram with gradient and wavelength |
 | Impurity profile | Individual peaks above 0.05% reported | Peak table with retention times |
-| Cysteine oxidation | Stated result or a method that resolves the oxidized form | Reduced versus non-reduced comparison |
+| Peptide content | Net peptide content by amino acid analysis or nitrogen determination | AAA report with % w/w |
 | Water content | ≤5% w/w, method stated | Karl Fischer result |
 | Counterion | TFA or acetate, with a limit | Ion chromatography or titration |
 | Endotoxin | Numeric EU/mg result against a stated limit | LAL or rFC report with spike recovery |
@@ -110,7 +110,7 @@ For a broader view of how these tests fit into supplier qualification, the [labo
 
 **Position.** The mechanism literature is worth reading, but it is not a purchasing specification. A buyer should choose BPC-157 on identity, purity, and batch records first, then design the study around a material that can be characterized. A supplier that cannot produce a mass spectrum and a chromatogram for the quoted lot is not a supplier for a mechanism study.
 
-**Reasoning.** The published observations are model-specific and mostly preclinical. The variables that decide whether a study replicates are often analytical: whether the vial contains the stated sequence, whether the cysteine is oxidized, whether the counterion and water content are controlled, and whether the certificate belongs to the shipped lot. Those variables are checkable before the first experiment. Starting with a mechanism claim and working backward to a supplier reverses the order of evidence.
+**Reasoning.** The published observations are model-specific and mostly preclinical. The variables that decide whether a study replicates are often analytical: whether the vial contains the stated sequence, whether the impurity profile contains a truncation that co-elutes with the target, whether the counterion and water content are controlled, and whether the certificate belongs to the shipped lot. Those variables are checkable before the first experiment. Starting with a mechanism claim and working backward to a supplier reverses the order of evidence.
 
 **Disclosure.** Peptides of China sells research peptides. This article describes analytical and procurement judgment; it is not an effects claim, a human-use protocol, or medical advice. BPC-157 is supplied for laboratory research use only. Analytical documentation varies by product and batch, and buyers who need independent verification should arrange third-party testing after receipt.
 
