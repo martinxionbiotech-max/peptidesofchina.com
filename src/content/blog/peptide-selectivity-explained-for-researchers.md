@@ -1,171 +1,130 @@
 ---
-title: "Peptide Selectivity Explained For Researchers"
+title: "Peptide Selectivity: How to Measure It and Read the Number"
 slug: "peptide-selectivity-explained-for-researchers"
-description: "Discover what is peptide selectivity explained. Understand its role in targeted therapies and learn how to quantify it for your research."
-
-
-
-
-
+description: "How peptide selectivity is quantified with Kd, Ki, and IC50, which assay formats support a selectivity claim, and how sample quality changes the result."
 author: "POC Tech Team"
-updated: "2026-11-17"
+updated: "2026-12-08"
 ---
-This guide examines peptide selectivity explained for researchers from the perspective of a **china peptide** buyer. For researchers and resellers sourcing **chinese peptides**, the practical questions are the same regardless of compound: who manufactured the vial, what the batch documentation shows, and whether the specification matches the listing. We answer those questions below.
+**Peptide selectivity is a ratio measured under defined assay conditions, not a fixed property of a molecule.** A compound that is 100-fold selective in one receptor panel can look 10-fold selective in another, because the ratio depends on the radioligand, the receptor density, the incubation time, and the detection method. The number is useful only when the method behind it is stated.
 
-Peptide selectivity is defined as the preferential binding of a peptide to a specific receptor subtype over structurally related alternatives, producing targeted biological effects while minimizing off-target interactions. This property sits at the core of both experimental biochemistry and therapeutic peptide engineering. Researchers working with G protein-coupled receptors (GPCRs), ion channels, or enzyme active sites depend on selectivity to isolate receptor-specific signals from background noise. The affinity ratio, calculated as the dissociation constant (Kd) of the primary receptor divided by the Kd of an off-target receptor, is the standard quantitative expression of what is peptide selectivity explained in practical terms.
+For a research buyer, selectivity matters in two ways. It affects how a peptide is positioned in a study, and it affects whether a batch is suitable for a binding assay at all. A peptide with the right sequence but the wrong salt form, purity, or aggregation state can produce a selectivity result that belongs to the sample, not to the molecule.
 
-## What is peptide selectivity and how is it quantified?
+## What selectivity means numerically
 
-Selectivity is measured numerically using the affinity ratio. A [100-fold selectivity value](https://www.pepperpedia.net/wiki/specificity-in-binding) means the peptide binds its intended receptor 100 times more strongly than a related off-target receptor. That ratio gives researchers a concrete, reproducible benchmark for comparing peptide candidates across experiments.
+The simplest definition is a ratio of affinities. If a peptide binds the primary receptor with a dissociation constant (Kd) of 1 nM and an off-target receptor with a Kd of 100 nM, the selectivity ratio is 100-fold. The ratio can also be calculated from inhibition constants (Ki) or half-maximal inhibitory concentrations (IC50), but those values are not interchangeable without the correction described below.
 
-Quantification relies on several complementary methods:
+A ratio is only as good as its denominator. A peptide that binds nothing at either receptor has no meaningful selectivity. A peptide that binds both receptors weakly can have a large ratio and still be a poor tool. The absolute affinity, the assay signal, and the confidence interval all belong next to the ratio.
 
-- **Radioligand displacement assays:** A labeled reference ligand competes with the test peptide at a defined receptor. The resulting inhibition constant (Ki) feeds directly into affinity ratio calculations.
-- **Surface plasmon resonance (SPR):** Measures real-time binding kinetics, yielding both association and dissociation rate constants. The ratio of these rates produces the Kd without requiring radioactive tracers.
-- **Fluorescence polarization:** A faster, plate-based alternative suited to high-throughput screening of peptide libraries against receptor panels.
-- **Receptor panel screening:** Competitive binding assays run across a broad set of receptor subtypes simultaneously, generating a full selectivity profile rather than a single ratio.
+| Metric | What it describes | Common use | Caveat |
+| --- | --- | --- | --- |
+| Kd | Equilibrium dissociation constant for a labeled ligand | Binding affinity | Depends on the labeled ligand and the receptor preparation |
+| Ki | Inhibition constant corrected for ligand concentration | Comparing competitors | Requires the Cheng-Prusoff correction |
+| IC50 | Concentration producing 50% inhibition | Screening and ranking | Depends on assay conditions and ligand concentration |
+| Selectivity ratio | Kd or Ki of off-target divided by primary | Comparing compounds | Meaningless if either value is poorly determined |
+| Fold window | Ratio between the two values | Reporting | A point estimate, not a confidence interval |
 
-The table below illustrates how affinity ratio values translate into practical selectivity classifications used in pharmacological profiling.
+## Binding affinity, IC50, and the Cheng-Prusoff correction
 
-Affinity ratio (Kd off-target / Kd primary)
-Selectivity classification
-Typical research use
+In a competitive binding experiment, the test peptide competes with a fixed concentration of a labeled ligand. The concentration that displaces 50% of the label is the IC50. The IC50 is not the Ki; it shifts with the concentration of the labeled ligand and its affinity for the receptor.
 
-Less than 10-fold
-Non-selective
-Broad-spectrum tool compounds
+The Cheng-Prusoff relationship corrects for that shift:
 
-10–100-fold
-Moderate selectivity
-Lead optimization candidates
+**Ki = IC50 / (1 + [L] / Kd)**
 
-100–1,000-fold
-High selectivity
-Receptor-specific mechanistic studies
+Here [L] is the concentration of the free labeled ligand and Kd is its dissociation constant at the receptor. If the labeled ligand is present at a concentration equal to its Kd, the denominator is 2, and the Ki is half the IC50. If the ligand is present at 10 times its Kd, the denominator is 11, and the IC50 overstates the Ki by more than tenfold.
 
-Greater than 1,000-fold
-Ultra-high selectivity
-Clinical candidate profiling
+That arithmetic is not a technicality. A selectivity ratio calculated from uncorrected IC50 values can be wrong by an order of magnitude when the two assays use different ligand concentrations. A paper or certificate that reports "100-fold selectivity" without stating [L] and Kd has not given the reader enough information to reproduce the number.
 
-Receptor panel data matters because a peptide can appear highly selective in a single-receptor assay yet show meaningful off-target activity when tested against a full family of related subtypes. Pharmacological profiling across panels catches those interactions early, before they confound downstream experiments or safety evaluations.
+## Assay formats and what each one measures
 
-## What molecular mechanisms drive peptide selectivity?
+Selectivity can be measured by binding, kinetics, or function. Each format answers a different question, and the numbers are not directly comparable across formats.
 
-Peptides achieve selectivity through a fundamentally different binding geometry than small molecules. [Peptides engage larger binding interfaces](https://www.pepperpedia.net/wiki/peptides-vs-small-molecules) on protein surfaces, which lets them contact multiple receptor-specific residues simultaneously. Small molecules typically occupy a single binding pocket, making it harder to discriminate between closely related receptor subtypes with conserved active sites.
+**Radioligand binding** measures the displacement of a labeled reference ligand from a receptor preparation. It reports equilibrium affinity and is the traditional basis for Ki values. The method requires a receptor source, a suitable radioligand, and a separation step that removes unbound label without disturbing the equilibrium.
 
-Several structural factors govern how well a peptide discriminates between receptor subtypes:
+**Surface plasmon resonance (SPR)** measures association and dissociation in real time. It reports kinetic rate constants (kon and koff) and a Kd derived from their ratio. SPR is label-free and useful for comparing binding kinetics, but the immobilized receptor may behave differently from a receptor in a membrane.
 
-- **Sequence specificity:** Each amino acid side chain contributes to shape complementarity with the receptor surface. A single residue substitution can shift selectivity by an order of magnitude.
-- **Conformational rigidity:** Flexible linear peptides sample many conformations, some of which fit off-target receptors. Cyclic or stapled peptides lock the peptide into its bioactive conformation, reducing off-target binding and improving affinity ratios.
-- **Orthosteric vs. allosteric binding:** Orthosteric ligands compete directly with endogenous ligands at the primary binding site. Allosteric peptides bind a distinct site, often achieving greater subtype selectivity because allosteric pockets are structurally less conserved across receptor families.
-- **Chemical modifications:** N-methylation, D-amino acid substitution, and PEGylation alter backbone geometry and charge distribution. These modifications tune receptor contact points without changing the core sequence, offering a precise way to shift selectivity profiles.
+**Fluorescence polarization** measures the change in rotational motion when a fluorescent tracer binds a receptor. It is plate-based and suitable for screening, but the tracer chemistry can affect the apparent affinity.
 
-**Pro Tip:** *When designing a cyclic peptide for selectivity, vary the ring size and the position of the cyclization bond before committing to a single scaffold. Small changes in ring geometry can produce large differences in receptor subtype discrimination.*
+**Cell-based functional assays** measure a downstream response such as calcium flux, cAMP, or reporter expression. They report potency (EC50) and efficacy, not binding affinity. A functional assay can reveal biased agonism or allosteric behavior that a binding assay misses.
 
-Therapeutic peptide engineering now targets [antibody-like selectivity](https://www.mdpi.com/1999-4923/18/5/537) with single-digit picomolar affinities while keeping molecular size small enough for tissue penetration. That combination, high selectivity plus favorable pharmacokinetics, is what separates modern therapeutic peptides from earlier generations of less specific compounds.
+| Format | What is measured | Strength | Limitation |
+| --- | --- | --- | --- |
+| Radioligand binding | Displacement of a labeled ligand | Direct affinity; established Ki calculation | Radioactive waste; separation step |
+| SPR | Association and dissociation kinetics | Label-free; kinetic detail | Immobilization can alter receptor conformation |
+| Fluorescence polarization | Tracer binding | Homogeneous; high throughput | Tracer size and chemistry can bias results |
+| Cell-based functional | Downstream response | Captures signaling and bias | Receptor density and cell background vary |
+| Receptor panel | Binding across many targets | Broad selectivity profile | Cost; panel composition varies by provider |
 
-## How does peptide selectivity affect research and therapeutic outcomes?
+## Receptor panel design and the off-target list
 
-Selectivity determines whether an experiment produces interpretable data. High selectivity reduces confounding signals, allowing researchers to attribute observed biological effects to a specific receptor subtype rather than to a mixture of receptor activations. This is especially critical in GPCR families, where receptor subtypes share high structural similarity and overlapping expression patterns.
+A selectivity claim is only as informative as the panel behind it. A 10-receptor panel can miss an important off-target; a 168-receptor panel can generate a lot of data without a clear decision rule. The right panel depends on the receptor family and the study question.
 
-The practical consequences of selectivity in research and drug development follow a clear sequence:
+For a GPCR peptide, the panel should include the primary receptor, the closest paralogues, and any receptor known to share the peptide's binding motif. For a peptide intended as a tool compound, a broader panel is useful at the discovery stage; for a release test, a smaller panel with validated controls is more practical.
 
-1. **Mechanistic clarity:** A selective peptide tool compound lets researchers assign a phenotype to one receptor subtype. Without that selectivity, the same phenotype could arise from activation of two or three related subtypes, making causal attribution impossible.
-2. **Reduced off-target toxicity:** Peptides with superior selectivity versus small molecules avoid systemic effects like hepatotoxicity and nephrotoxicity that arise from binding to unintended targets in metabolic organs.
-3. **Improved therapeutic index:** A higher affinity ratio between the target receptor and off-target receptors widens the dose range between efficacy and toxicity. That wider window is a primary goal in [therapeutic peptide classification](/blog/therapeutic-peptide-classification-a-2026-research-guide) and clinical candidate selection.
-4. **Cleaner safety profiles in combination studies:** When multiple peptides are used in the same experimental system, high individual selectivity prevents cross-receptor interference that would otherwise make dose-response interpretation unreliable.
-5. **Faster lead optimization:** Quantitative selectivity data from early receptor panel screens eliminates low-selectivity candidates before costly in vivo studies, compressing the development timeline.
+Panel results are usually reported as percent inhibition at a single concentration, often 1 or 10 µM. A single-point screen can flag an off-target, but it cannot establish a Ki. Follow-up experiments should run a full concentration-response curve on any target that shows meaningful inhibition. A report that lists "no significant binding" without stating the threshold, the concentration, and the number of replicates is not a selectivity result.
 
-One limitation researchers must account for: high selectivity does not eliminate all adverse effects. Potent activation of the intended target can produce on-target toxicity through exaggerated pharmacological effects. GLP-1 agonists are a well-documented example, where highly selective compounds still cause significant nausea through their intended mechanism of action. Selectivity is necessary but not sufficient for a clean therapeutic profile.
+## Functional selectivity versus binding selectivity
 
-For a detailed look at how researchers quantify these effects experimentally, the [peptide efficacy measurement guide](/blog/peptide-efficacy-measurement-a-researchers-2026-guide) covers affinity and potency ratio methodologies in depth.
+Binding selectivity and functional selectivity are different claims. A peptide can bind two receptors with similar affinity but activate only one, a phenomenon often described as functional selectivity or biased agonism. The reverse is also possible: a peptide can bind weakly but produce a strong response through a highly coupled receptor.
 
-## What are functional selectivity and species differences?
+Functional selectivity is measured with downstream assays, not binding assays. The readout might be calcium mobilization, cAMP accumulation, β-arrestin recruitment, or a reporter gene. Each readout captures a different part of the signaling cascade, and a peptide that is selective in one pathway may not be selective in another.
 
-Binding affinity ratios capture only part of the selectivity picture. Functional selectivity, also called biased agonism, describes a ligand’s ability to [stabilize receptor conformations](https://www.pepperpedia.net/wiki/functional-selectivity) that favor specific downstream signaling pathways over others. A peptide can bind selectively to its target receptor yet activate only a subset of the receptor’s signaling outputs, producing a distinct pharmacological profile compared to a non-biased ligand at the same receptor.
+For procurement, the distinction matters because the sample requirements differ. A binding assay needs a soluble, correctly folded peptide at a known concentration. A cell-based assay adds requirements for endotoxin, sterility, and the absence of cytotoxic impurities. A peptide that passes a binding assay can still fail a cell assay because of a pyrogen or a residual solvent.
 
-This distinction matters because receptors are conformational machines with multiple active states. Each state couples preferentially to different intracellular effectors, such as G proteins versus beta-arrestins. A biased peptide that drives G protein signaling while avoiding beta-arrestin recruitment may produce therapeutic effects with fewer desensitization-related side effects. Distinguishing binding selectivity from functional selectivity is therefore critical for predicting therapeutic outcomes and side effect risks.
+## Sample quality and assay artifacts
 
-Additional nuances that affect selectivity interpretation:
+A selectivity experiment measures the sample as much as the molecule. Four sample variables can change the result.
 
-- **Species differences in receptor sequence:** Peptides highly selective for human receptor subtypes may lose that specificity in rodent models due to sequence divergence at the binding interface. Species differences in receptor expression patterns compound this problem, making direct extrapolation from animal data to human outcomes unreliable.
-- **In vitro vs. in vivo selectivity gaps:** Cell-free binding assays measure affinity under controlled conditions. In vivo, receptor density, membrane composition, and competing endogenous ligands all shift the effective selectivity profile.
-- **Pathway-specific assay requirements:** Measuring functional selectivity requires pathway-specific assays such as cAMP accumulation, beta-arrestin recruitment, or calcium flux, not just binding displacement. Relying solely on binding data misses the signaling dimension entirely.
+**Purity.** A co-eluting impurity with affinity for the off-target receptor can inflate the apparent off-target binding. A purity of 95% by area leaves 5% for other species; at a 10 µM assay concentration, that is 0.5 µM of impurity, which can be enough to produce a signal.
 
-**Pro Tip:** *Always run at least one functional assay alongside binding data when characterizing a new peptide. A peptide with a 500-fold binding selectivity ratio can still show unexpected pathway bias that changes its experimental or therapeutic behavior.*
+**Salt form and counterion.** Trifluoroacetate and acetate salts differ in mass, pH, and solubility. A certificate that reports the peptide mass without the counterion can lead to an incorrect molar concentration, which shifts every potency value.
 
-Translating selectivity data across species and assay formats requires explicit documentation of assay conditions, receptor expression systems, and the signaling endpoints measured. Researchers who treat affinity ratios as the final word on selectivity routinely encounter surprises when moving from cell-based assays to animal models.
+**Aggregation.** A peptide that aggregates in the assay buffer can produce nonspecific binding and a false off-target signal. The [solubility troubleshooting guide](/blog/peptide-solubility-troubleshooting/) covers the buffer and handling checks that reduce this risk.
 
-## Key Takeaways
+**Endotoxin.** A cell-based assay is sensitive to pyrogens. A binding assay is not, but a functional assay can be derailed by an endotoxin response that has nothing to do with the peptide. The [endotoxin testing guide](/blog/endotoxin-testing-peptide-manufacturing/) explains the LAL and rFC formats.
 
-Peptide selectivity is the quantitative, mechanistically grounded property that determines whether a peptide produces clean experimental data and a viable therapeutic profile.
+The analytical package for a selectivity study should therefore include identity by mass, purity by HPLC, counterion and water content, and endotoxin where cells are used. The [HPLC and LC-MS comparison](/blog/hplc-vs-lc-ms-peptides/) explains why a single method is not enough.
 
-| Point | Details |
-| --- | --- |
-| Affinity ratio is the core metric | Divide off-target Kd by primary receptor Kd; values above 100-fold indicate high selectivity. |
-| Structural rigidity improves selectivity | Cyclic and stapled peptides lock bioactive conformations, reducing off-target binding. |
-| Functional selectivity extends beyond binding | Signaling pathway bias must be measured separately from binding affinity ratios. |
-| Species differences complicate translation | Human receptor selectivity data does not automatically transfer to rodent models. |
-| On-target toxicity remains a risk | High selectivity reduces off-target effects but does not prevent exaggerated target-mediated side effects. |
+## A buyer's checklist for a selectivity study
 
-## Why affinity ratios alone will mislead you
+A buyer does not need to run the assay to ask the right questions. The checklist below covers the points that decide whether a selectivity claim is interpretable.
 
-Researchers entering peptide selectivity work for the first time almost always anchor on the affinity ratio. That number is clean, comparable, and easy to report. The problem is that it answers only one question: how much more strongly does this peptide bind receptor A versus receptor B under these specific assay conditions?
+| Item | What to request | Why it matters |
+| --- | --- | --- |
+| Sequence and modification | Full sequence with terminal groups and modified residues | Defines the molecule being tested |
+| Identity | Intact mass within 5 ppm; MS/MS coverage ≥90% | Confirms the sequence, not just the label |
+| Purity | ≥95% area at 214 or 220 nm; peak table | Limits interference from co-eluting species |
+| Counterion and water | Stated identity and limit; Karl Fischer result | Supports correct molar concentration |
+| Endotoxin | Numeric EU/mg result for cell-based work | Avoids a pyrogen-driven false signal |
+| Solubility | Clear solution at the assay concentration | Prevents aggregation artifacts |
+| Assay protocol | Receptor source, radioligand, [L], Kd, temperature, incubation time | Makes the selectivity ratio reproducible |
+| Panel composition | Target list, concentrations, replicate count, threshold | Defines the scope of the claim |
 
-What it does not answer is whether that binding difference survives in a living system, whether the peptide drives the same signaling outputs at both receptors, or whether the rodent model used to validate the compound even expresses the same receptor variant as the human target. I have seen research programs built on 1,000-fold selectivity ratios collapse at the animal model stage because the selectivity was real in the assay and irrelevant in vivo.
+The assay protocol is as important as the peptide. A selectivity ratio without the ligand concentration and the Kd is a number without a denominator. A panel result without the target list is a claim without a scope. A buyer who asks for both is in a better position than one who compares headline ratios from different laboratories.
 
-The more productive framing is to treat the affinity ratio as a necessary filter, not a sufficient one. A low ratio eliminates candidates quickly. A high ratio earns the right to run functional assays, species-matched receptor panels, and eventually in vivo pharmacology. Each step narrows the gap between what the number says and what the biology actually does.
+## Reporting a selectivity result
 
-AI-driven peptide design is starting to change this by predicting functional selectivity profiles alongside binding affinities, but those predictions still require experimental validation. The researchers who get the most out of selectivity data are the ones who treat it as a starting point for a question, not the answer itself. Sourcing peptides with documented batch traceability and independent purity verification is the prerequisite for any of this to work. Selectivity data generated from an impure or misidentified compound is worse than no data at all.
+A selectivity result should be reported with enough detail that another laboratory can repeat it. The minimum set is the receptor source, the labeled ligand and its Kd, the ligand concentration, the incubation time and temperature, the separation method, the nonspecific binding definition, the number of replicates, and the curve-fitting model. A ratio without those fields is a summary, not a result.
 
-> *— Sam Levin*
+Two reporting habits cause most of the confusion. The first is mixing IC50 and Ki in the same table without labeling the column. The second is comparing ratios from different assay formats as if they were the same measurement. A binding ratio and a functional ratio answer different questions; presenting them side by side without a note invites a false comparison.
 
-## Research-grade peptides for selectivity-driven studies
-
-Selectivity research depends on peptide identity and purity being exactly what the certificate of analysis states. Batch-to-batch variability in sequence, purity, or counterion content shifts binding data in ways that look like real selectivity differences but are actually manufacturing artifacts.
-
-Products are subject to the manufacturer’s applicable quality-control procedures and specifications. Manufacturer-side analytical documentation may be available depending on the product and batch. Peptides of China is not an independent analytical testing laboratory. The peptide catalog covers a broad range of receptor-targeting compounds. Learn more: [peptide catalog](/catalog). Learn more: [VIP peptide catalog](/catalog/vip).
-
-## FAQ
-
-### What is the peptide selectivity definition in simple terms?
-
-Peptide selectivity is the degree to which a peptide preferentially binds one receptor subtype over structurally related alternatives. It is expressed quantitatively as an affinity ratio comparing binding strength at the target receptor versus off-target receptors.
-
-### How does peptide selectivity work at the molecular level?
-
-Selectivity arises from shape complementarity and sequence-specific contacts between the peptide and receptor binding interface. Structural modifications like cyclization or stapling lock the peptide into a conformation that fits the target receptor more precisely than related subtypes.
-
-### What affects peptide selectivity in experimental settings?
-
-Assay format, receptor expression system, membrane composition, and competing endogenous ligands all shift measured selectivity. Species differences in receptor sequence also cause selectivity values obtained in rodent models to diverge from human receptor data.
-
-### What is functional selectivity and why does it matter?
-
-Functional selectivity, or biased agonism, describes a peptide’s ability to activate specific downstream signaling pathways at a receptor rather than all pathways equally. A peptide can show high binding selectivity yet produce different therapeutic or side effect profiles depending on which signaling outputs it engages.
-
-### What is the importance of peptide selectivity in drug development?
-
-High selectivity reduces off-target toxicity, widens the therapeutic index, and produces cleaner mechanistic data in receptor studies. Selectivity does not eliminate on-target toxicity, so functional profiling alongside binding data is required for a complete safety assessment.
+The same discipline applies to the sample record. A selectivity study that cannot link the result to a lot number, a certificate, and a storage history is difficult to defend later. The [COA authentication guide](/blog/coa-verified-peptides-supplier-how-to-authenticate-research-purity-in-2026/) covers lot linkage, and the [laboratory verification guide](/blog/peptide-testing-and-analysis-a-professional-guide-to-laboratory-verification/) covers third-party testing. For a first order from a new supplier, the [manufacturer verification protocol](/blog/china-peptide-manufacturer-verification-a-2026-b2b-sourcing-protocol/) sets out the documents to request before the assay.
 
 ## The Author's Take
 
-**Position.** Everything discussed above applies to the broader question of sourcing **china peptides**: the compound's research profile matters, but the manufacturer and the batch documentation decide whether the vial in your hand matches the description on the page.
+**Position.** Treat a selectivity ratio as a result from a specific assay, not as a label on a vial. The useful question is not "is this peptide selective?" but "selective against which panel, at what ligand concentration, and with what confidence interval?" A supplier or laboratory that cannot answer the second question is offering a slogan.
 
-**Reasoning.** For catalog listings, batch specifications, and ordering information, see the [catalog](/catalog/) or [how sourcing works](/how-it-works/).
+**Reasoning.** The arithmetic is unforgiving. An uncorrected IC50 can differ from the Ki by more than tenfold when the labeled ligand is above its Kd. A single-point panel can flag an off-target but cannot establish a ratio. A 95% pure sample can carry enough impurity to produce a false signal at a 10 µM screen. Each of these is a source of error that can be checked before the study starts, and each is cheaper to fix than a failed experiment.
 
-**Disclosure.** POC Tech Team is the editorial and technical team of Peptides of China, a supplier of research materials. This is an editorial and sourcing judgement, not medical advice.
+**Disclosure.** Peptides of China sells research peptides. This article describes assay interpretation and procurement judgment; it is not an effects claim, a human-use protocol, or medical advice. Products are supplied for laboratory research use only. Selectivity data generated by a buyer or a contract laboratory should be interpreted against the assay conditions, not against a marketing claim.
 
 ## Sources
 
-- [www.pepperpedia.net](https://www.pepperpedia.net/wiki/specificity-in-binding)
-- [www.pepperpedia.net](https://www.pepperpedia.net/wiki/peptides-vs-small-molecules)
-- [www.mdpi.com](https://www.mdpi.com/1999-4923/18/5/537)
-- [www.pepperpedia.net](https://www.pepperpedia.net/wiki/functional-selectivity)
-
-## Related Products
-
-- [BPC-157](/catalog/bpc-157/)
-- [Semaglutide](/catalog/semaglutide/)
-- [Tirzepatide](/catalog/tirzepatide/)
-- [TB-500](/catalog/tb-500/)
+1. Cheng Y, Prusoff WH. Relationship between the inhibition constant (Ki) and the concentration of inhibitor which causes 50 per cent inhibition (I50) of an enzymatic reaction. *Biochemical Pharmacology*. 1973;22(23):3099–3108. https://doi.org/10.1016/0006-2952%2873%2990196-2
+2. Functional selectivity of GPCR ligand stereoisomers: new pharmacological opportunities. *Molecular Pharmacology*. 2009;75(1):13–18. https://doi.org/10.1124/mol.108.052944
+3. Understanding ligand binding selectivity in a prototypical GPCR family. *Journal of Chemical Information and Modeling*. 2019;59(6):2830–2836. https://doi.org/10.1021/acs.jcim.9b00298
+4. GPCR-radioligand binding assays. *Methods in Cell Biology*. 2016. https://doi.org/10.1016/bs.mcb.2015.11.004
+5. ICH Q2(R2). Validation of analytical procedures (2023). https://database.ich.org/sites/default/files/ICH_Q2%28R2%29_Guideline_2023_1130.pdf
+6. FDA. Bioanalytical method validation: guidance for industry (2018). https://www.fda.gov/regulatory-information/search-fda-guidance-documents/bioanalytical-method-validation-guidance-industry
+7. USP &lt;1032&gt; Design and development of biological assays. United States Pharmacopeia. https://www.usp.org/usp-nf
+8. D'Hondt M, et al. Related impurities in peptide medicines. *Journal of Pharmaceutical and Biomedical Analysis*. 2014;101:2–30. https://doi.org/10.1016/j.jpba.2014.06.012
