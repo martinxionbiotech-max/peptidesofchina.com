@@ -3,9 +3,8 @@ title: "Peptide Supply Chain Transparency: A Buyer's Audit Checklist"
 slug: "peptide-supply-chain-transparency-buyer-checklist"
 description: "A document-by-document audit checklist for peptide supply chain transparency: legal roles, batch records, analytical scope, receiving checks, and supplier scoring."
 author: "POC Tech Team"
-updated: "2026-11-17"
+updated: "2026-12-10"
 ---
-
 Supply chain transparency in a peptide order means you can name the legal seller, the synthesis site, the fill site, the batch number, and the analytical laboratory that produced each document in the file. It does not mean the supplier publishes a factory video or promises "direct from manufacturer." It means the paper trail closes: the invoice entity, certificate issuer, packing list, and vial label all refer to the same lot, and the batch record explains how that lot was made and released.
 
 This checklist is written for research procurement teams evaluating a new source or re-qualifying an existing one. It treats transparency as an evidence standard, not a relationship claim. Peptides of China coordinates sourcing and supplier communication; it does not manufacture peptides or operate an analytical laboratory. The manufacturer's records and any buyer-commissioned test reports remain separate evidence.
@@ -37,7 +36,7 @@ When the seller is also the manufacturer, the first two rows collapse. When it i
 
 Two mismatches deserve scrutiny. First, the invoice entity differs from the certificate issuer with no explanation. Second, the certificate names a site that does not appear in the seller's business registration or manufacturing license. Either can be legitimate — affiliates, toll manufacturing, or a brand owner's release arrangement — but the explanation should be in writing before payment.
 
-The role question also decides which sourcing model you are actually buying. A reseller that holds stock can ship faster but may not control the batch record; a direct manufacturer can explain the process but may have a higher minimum order. The [direct sourcing versus resellers comparison](/blog/direct-sourcing-vs-peptide-resellers) sets out the trade-off.
+In China, the business registration number is a Unified Social Credit Code of 18 characters. Ask for it on the quotation, not just on a website footer, and check that the invoicing entity matches the code. The role question also decides which sourcing model you are actually buying. A reseller that holds stock can ship faster but may not control the batch record; a direct manufacturer can explain the process but may have a higher minimum order. The [direct sourcing versus resellers comparison](/blog/direct-sourcing-vs-peptide-resellers) sets out the trade-off.
 
 ## The document set that proves chain of custody
 
@@ -81,6 +80,8 @@ A batch record extract that lists only the batch number and the final purity is 
 
 Retention samples are part of the same record. A supplier that keeps two vials per lot for at least 24 months at −20 °C can investigate a complaint against the actual material. A supplier that keeps none can only offer a replacement from a different lot.
 
+The batch record also reveals whether the lot was made in one campaign or assembled from several. A synthesis scale that jumps from 0.1 mmol to 50 mmol between lots is a process change, even if the certificate looks the same. A pooling threshold that moved from 95% to 90% explains a purity drop without any analytical mystery.
+
 ## Order confirmation and invoice red flags
 
 The commercial documents are where tracing usually breaks. Check four things before releasing payment:
@@ -91,6 +92,10 @@ The commercial documents are where tracing usually breaks. Check four things bef
 - **Bank details.** Confirm the account name against the contracting entity. A change of bank details by email is a fraud pattern, not a convenience.
 
 A three-way match before payment — purchase order, proforma invoice, and supplier confirmation — catches most mismatches. The same match should be repeated at receiving against the packing list and vial labels.
+
+The invoice also carries the HS code and country of origin. Those fields are not clerical. A code that does not match the product description creates a classification risk, and an origin statement that conflicts with the supplier's registration creates a verification problem. If the invoice says "made in China" while the certificate names a site in another country, ask which document is wrong before the goods move.
+
+A proforma invoice is not a contract. It is an offer to sell on stated terms. If the specification, lot reservation, or test panel matters to the purchase, those terms belong in the order confirmation or quality agreement, not in an email thread alone.
 
 ## Receiving inspection: a six-point quarantine protocol
 
@@ -104,6 +109,8 @@ Transparency does not end when the parcel arrives. The receiving step produces t
 6. **Retain a sample.** Keep at least one unopened vial at −20 °C for the life of the study, and log the storage location.
 
 For a first order, consider a third-party identity and purity check on one vial. The [laboratory verification guide](/blog/how-to-source-high-quality-peptides-a-2026-laboratory-verification-guide) describes sampling and method selection. The result is useful even when it confirms the certificate, because it establishes a baseline for the next lot.
+
+The temperature logger deserves its own rule. A logger that shows a single excursion is not automatically a rejection, but the supplier should provide stability data covering that temperature and duration. If the data does not cover the excursion, replace the lot rather than assume the cake is intact. A logger that was packed beside the ice, rather than with the vials, measures the shipping configuration, not the product.
 
 ## Scoring a supplier: a weighted audit model
 
@@ -122,7 +129,9 @@ A supplier below 60% is a transactional source, not a qualified one. Between 60%
 
 The [supplier GMP assessment guide](/blog/how-to-assess-peptide-supplier-gmp-compliance-in-2026) covers the quality-system questions behind the 15% category. The [manufacturer verification protocol](/blog/china-peptide-manufacturer-verification-a-2026-b2b-sourcing-protocol) covers site identity and document reconciliation in more detail.
 
-## Three failure scenarios and how to close them
+Scoring is only useful if it is dated and signed. An undated score cannot tell you whether the supplier improved or the reviewer changed standards. Re-score annually, and re-score immediately after a site change, an ownership change, or a lot failure.
+
+## Three failure scenarios and the supplier file
 
 **Scenario 1: the certificate has no lot number.** Ask for a lot-specific certificate and a batch record extract. If the supplier cannot produce either, treat the purity figure as a catalog specification rather than a batch result. Do not accept a "representative certificate" for a regulated or repeat order.
 
@@ -131,8 +140,6 @@ The [supplier GMP assessment guide](/blog/how-to-assess-peptide-supplier-gmp-com
 **Scenario 3: the lot arrives warm.** Download the logger, photograph the vial, and quarantine. Ask the supplier for the stability data supporting the excursion duration and temperature. If the data does not cover the excursion, replace the lot rather than assume the cake is intact.
 
 Each scenario has the same remedy structure: document the gap, request a specific record, set a deadline, and decide before the material enters a study. A supplier that answers with a new certificate but no batch record has not closed the gap.
-
-## What to keep in the supplier file
 
 A practical file for each qualified supplier should contain the business registration, quality agreement or terms, specification version, two consecutive lot certificates, batch record extracts, receiving records, and a dated audit score. Review the file annually and after any change of site, ownership, or specification.
 
@@ -156,3 +163,5 @@ Transparency is a maintenance habit. The first order is the easiest to audit bec
 - World Health Organization. *WHO Good Manufacturing Practices for Pharmaceutical Products: Main Principles.* WHO Technical Report Series 986, Annex 2. https://www.who.int/publications/m/item/trs986-annex2
 - Bruckdorfer T, Marder O, Albericio F. *From production of peptides in milligram amounts for research to multi-tons quantities for drugs of the future.* Current Pharmaceutical Biotechnology 5(1): 29–43 (2004). https://doi.org/10.2174/1389201043489620
 - International Chamber of Commerce. *Incoterms 2020.* https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/
+- International Organization for Standardization. *ISO 2859-1 — Sampling procedures for inspection by attributes.* https://www.iso.org/standard/21732.html
+- U.S. Customs and Border Protection. *19 CFR 141.86 — Contents of invoices and general requirements.* https://www.ecfr.gov/current/title-19/chapter-I/part-141/subpart-F/section-141.86
