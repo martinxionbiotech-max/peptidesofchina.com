@@ -58,6 +58,7 @@ Methodology determines the quality of peptide immunology data. The following app
 3. **TCR repertoire sequencing:** High-throughput TCR sequencing maps the clonal T cell response to specific peptide-MHC complexes, providing functional context for epitope identification.
 4. **Peptide-MHC multimer technologies:** Fluorescently labeled pMHC multimers allow direct enumeration and phenotyping of antigen-specific T cells by flow cytometry or mass cytometry (CyTOF).
 5. **Micropeptide discovery:** Non-canonical open reading frames in lncRNAs and circRNAs encode [micropeptides with immune regulatory](https://www.sciencedirect.com/science/article/abs/pii/S0378111926002271) functions, challenging the classical definition of immunologically relevant peptides and expanding the discovery space considerably.
+
 | Methodology | Application | Key limitation |
 | --- | --- | --- |
 | LC-MS immunopeptidomics | MHC-bound peptide profiling | Requires high cell input; low-abundance peptides missed |
