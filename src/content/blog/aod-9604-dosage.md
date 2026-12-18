@@ -1,130 +1,121 @@
 ---
-title: "AOD-9604: Identity, Purity, and the Dosage Question"
+title: "AOD-9604 Dosage: Why Preclinical Dose Tables Do Not Transfer"
 slug: "aod-9604-dosage"
-description: "AOD-9604's 16-residue sequence, disulfide variants, HPLC and LC-MS acceptance criteria, and the certificate fields that define a batch."
+description: "Why AOD-9604 dose tables from animal studies do not transfer to human use, and what laboratory buyers should verify instead: identity, disulfide status, net peptide content, and batch records."
 author: "POC Tech Team"
-updated: "2026-11-30"
+updated: "2026-12-18"
 ---
-**AOD-9604 is a synthetic 16-residue fragment corresponding to the C-terminal region 176–191 of human growth hormone, and no regulator has approved it as a medicine.** That single sentence settles most of what a buyer needs to know about the word "dosage": there is no approved dose to quote, no label to copy, and no human safety database that would make a milligram figure meaningful. What can be answered is narrower and more useful — whether the vial contains the declared sequence, whether the two cysteine residues are in the expected oxidation state, what the counterion and water content are, and whether the certificate behind the batch reports methods capable of distinguishing those things.
 
-This guide treats AOD-9604 as an analytical and procurement subject. It does not provide human dosing, administration instructions, or a judgment about whether the compound works. The [research-use boundary](/research-use-disclaimer/) applies to every batch discussed here, and the practical question for a laboratory buyer is whether the documentation is strong enough to justify putting the material into an experiment.
+AOD-9604 dosage searches usually land on a table of milligram or microgram amounts copied from rodent papers, or on reseller pages that have turned those papers into human-use instructions. That format answers the wrong question for a laboratory buyer. AOD-9604 is a 16-residue synthetic fragment of human growth hormone, Tyr-Leu-Arg-Ile-Val-Gln-Cys-Arg-Ser-Val-Glu-Gly-Ser-Cys-Gly-Phe, with a Cys7-Cys15 disulfide bond and an average mass of about 1,815.1 Da (PubChem CID 71300630). The metabolic studies cited here are preclinical. They do not define a human dose, a human schedule, or a transferable exposure range for a research vial.
 
-## What AOD-9604 Is, and What the Name Does Not Tell You
+This page treats the dosage query as a documentation question. It separates chemical facts, published preclinical observations, desk arithmetic, and sourcing judgement, then explains what a laboratory can verify before an experiment. AOD-9604 research material is for laboratory research use only and is not for human or veterinary use.
 
-AOD-9604 corresponds to the growth hormone sequence from tyrosine-176 through phenylalanine-191. The 16 residues are YLRIVQCRSVEGSCGF. The fragment contains two cysteines at positions 6 and 14 of the peptide, which in the native hormone participate in a disulfide pair. In a synthetic batch, those cysteines can be free thiols, an intramolecular disulfide, or a mixture of both, and the three states do not have the same mass or the same retention time.
+## What a "Dosage" Would Require
 
-That is the first thing a trade name hides. "AOD-9604" identifies a sequence region, not a single chemical entity with one fixed mass. A certificate that lists a molecular weight without stating the disulfide state has left the most consequential structural question unanswered. The same applies to the N-terminus and C-terminus: a free acid and an amide differ by 1 Da, and an acetylated N-terminus adds 42 Da. None of those differences is visible in a purity percentage.
+A dose is not a property printed on a vial. It is an exposure claim tied to species, route, formulation, schedule, measured concentration, and endpoint. A label that states 10 mg gives the total powder fill, not the amount of intact peptide, the amount that reaches a tissue, or a human amount that can be read across from an animal study.
 
-The correct reference point is the declared sequence plus the declared modifications. The [AOD-9604 catalog listing](/catalog/aod-9604/) states the sequence and vial format for the material sold here. From those, a theoretical mass can be calculated and compared with the measured value. Buyers who skip that step end up comparing a vendor's number with another vendor's number, neither of which is tied to a structure.
+Moving from a preclinical result to a human dose would require pharmacokinetic data, absorption and clearance, protein binding, metabolism, target engagement, safety margins, and formulation-specific bioavailability. For AOD-9604, those parameters are not packaged into a single number that a supplier can copy into a dosage table. A catalog page cannot supply the missing clinical work, and a laboratory buyer should not treat an animal mg/kg value as a human milligram figure.
 
-## Why Dosage Is a Documentation Question Before It Is a Pharmacology Question
+The literature does provide useful boundaries. Ng and colleagues (2000) studied a synthetic AOD9604 analogue in obese Zucker rats and reported changes in body-weight gain and adipose-tissue lipolytic activity. Heffernan and colleagues (2001) studied AOD9604 in obese mice and beta-3 adrenergic receptor knockout mice. In that work, chronic effects on body weight and lipolysis depended on the beta-3 receptor, while an acute experiment still reported changes in energy expenditure and fat oxidation in knockout animals. Those findings support a research interest in fragment biology and adrenergic pathways. They do not establish a human dosing schedule, an injection route, an oral schedule, or a cycle length.
 
-Searches for AOD-9604 dosage usually assume that somewhere there is a standard figure waiting to be looked up. For an unapproved research chemical, that assumption fails at the first step. There is no approved product, no prescribing information, and no regulatory acceptance of a human dose. Published animal work reports exposure on a body-weight basis in mice, and those figures are study-specific: they depend on route, vehicle, frequency, and the endpoint being measured. They are not a schedule that can be carried across species or across studies.
+## Why Preclinical Dose Tables Do Not Transfer
 
-What a buyer can verify is the batch. Four questions cover most of the risk:
+Preclinical tables compress a study into a number and omit the conditions that give the number meaning. Four omissions matter most for AOD-9604.
 
-- Is the measured mass consistent with the declared sequence and disulfide state?
-- Is the purity number generated by a method that could resolve the likely impurities?
-- Is the counterion identified, and does the water content account for part of the mass?
-- Is the endotoxin result numeric, with a method and a limit stated?
+**Species and receptor context.** Mice, rats, and humans differ in beta-adrenergic receptor distribution, adipose-tissue biology, metabolic rate, and clearance. A response measured in obese rodents is a model-specific observation. The 2001 knockout work showed that even within one species, the chronic response depended on a receptor pathway, with different acute findings. A table cannot carry that mechanistic nuance.
 
-Those are answerable from documents. "What dose should I use" is not, and a supplier who answers it confidently is describing a product they should not be selling for human use.
+**Route and formulation.** An amount given in an animal study is linked to how the material was delivered and how it was formulated. A vial of lyophilized powder is not a delivery system. Salt form, water content, pH, buffer, and aggregation can change what is available in a cell or tissue assay. Copying an animal amount while changing the formulation changes the experiment.
 
-## The Preclinical Record: What the Animal Data Can and Cannot Support
+**Measured material versus label mass.** A 10 mg fill is a mass of powder. It can contain water, counter-ion, residual salts, and peptide-related impurities. If the active peptide is 70% of the fill in one lot and 90% in another, the two vials do not contain the same amount of AOD-9604 even when both labels say 10 mg. The calculation is straightforward; the certificate values needed to perform it are often missing.
 
-The AOD-9604 literature is small and mostly rodent-based. Ng and colleagues described the metabolic behavior of the synthetic fragment in 2000, and Heffernan and colleagues published two follow-up studies in 2001 using obese mouse models. The endpoints in that work were metabolic: fat oxidation, lipid handling, and body-weight change in animals. The studies were designed to test a mechanistic hypothesis about the lipolytic domain of growth hormone, not to establish a human dose range.
+**Endpoints and study design.** Body weight integrates food intake, water balance, lean mass, and adipose tissue. A change in body weight is not a direct measure of lipolysis. A laboratory studying AOD-9604 should measure a defined endpoint, such as glycerol or free-fatty-acid release in an adipocyte assay, and should record the exact preparation and concentration used in that assay. That is an experimental design choice, not a human dose.
 
-Two limits follow. First, mouse exposure expressed per kilogram does not scale to humans by body weight alone; clearance, protein binding, and subcutaneous absorption differ. Second, the commercial material sold today is not necessarily the material used in those studies. Purity, counterion, and disulfide state can differ between an academic preparation and a bulk lot. A study result attaches to a characterized batch, not to a name.
+The useful conclusion is narrow. Literature-based statements about AOD-9604 describe effects in specific preclinical models. An editorial judgement about a catalog lot must stop at the material and its documentation. There is no defensible arithmetic path from "a rodent study reported an effect" to "a human should receive this many milligrams." A page that presents such a path is manufacturing precision that the underlying data do not contain.
 
-That is why this page does not convert the animal figures into a human number. Doing so would create a false precision that the underlying data cannot support, and it would cross the research-use boundary the site operates under.
+## What a Laboratory Buyer Should Verify
 
-## Purity by RP-HPLC: Method Parameters That Change the Number
+A buyer cannot verify a human dose from a research vial, but a buyer can verify whether the vial contains the material the experiment names. For AOD-9604, six fields carry most of the weight.
 
-Reversed-phase HPLC is the standard purity method for a peptide of this size. The peptide backbone absorbs at 214 nm, so a UV detector sees the target and most related impurities without requiring an aromatic residue. The number printed on the certificate is area percent: target peak area divided by total integrated area, multiplied by 100.
+**1. Full-sequence identity.** The sequence is 16 residues, not a generic growth-hormone fragment. A single intact mass near 1,815 Da is compatible with more than one sequence, including truncated or rearranged material. Ask for MS/MS coverage across the full chain, with the N-terminal tyrosine, the C-terminal phenylalanine, and the two cysteines accounted for. The matching [AOD-9604 catalog listing](/catalog/aod-9604/) describes the research material, but the lot-specific spectrum is the evidence.
 
-That number is only comparable when the method is comparable. A shallow gradient resolves closely eluting deletion sequences; a steep gradient compresses them into the main peak and flatters the result. The table below lists the parameters worth requiring in a method description.
+**2. Disulfide status.** The Cys7-Cys15 bond constrains the peptide loop. Chemical calculation: the oxidized disulfide form is about 2.02 Da lighter than the reduced dithiol, because two hydrogen atoms are lost on oxidation. That small difference is easy to miss on a low-resolution intact mass. The batch record should state whether the lot is the cyclic oxidized form, the reduced form, or a mixture, and should show the evidence used to decide.
 
-| Parameter | Defensible setting for AOD-9604 | Why it matters |
-|---|---|---|
-| Column | C18, 4.6 × 250 mm, 5 µm, 300 Å | Pore size gives the peptide access to the stationary phase |
-| Detection | 214 nm, 4 nm bandwidth | Backbone amide absorbance; near-universal peptide response |
-| Mobile phase | 0.1% TFA in water / 0.1% TFA in acetonitrile | Ion pairing and peak shape |
-| Gradient | 5–65% acetonitrile over 30 min | Resolves hydrophobic variants instead of merging them |
-| Flow and temperature | 1.0 mL/min at 35 °C | Retention reproducibility |
-| Sample load | 10 µL of a 1 mg/mL solution | Signal inside the detector's linear range |
-| System suitability | Resolution ≥ 2.0; tailing ≤ 2.0; RSD ≤ 2.0% | Evidence the run was controlled |
-| Reporting threshold | Peaks above 0.05% integrated | Prevents a purity figure from hiding small impurities |
+**3. Purity with a method.** A purity percentage means little without the chromatographic method. Ask for the column, mobile phase, gradient, wavelength, integration rules, and the impurity table. A reversed-phase method at 214 nm should resolve the main peak from deletion and truncation variants. The ICH Q2(R2) framework and the USP general chapters provide the validation and compendial vocabulary for these questions; they do not turn a research vial into a medicine.
 
-A certificate that reports 98.5% purity but omits the column, gradient, wavelength, and reporting threshold has given a conclusion without the conditions that produced it. The [HPLC versus LC-MS comparison](/blog/hplc-vs-lc-ms-peptides/) sets out how the two methods divide that work. The same percentage from a 10-minute steep gradient and a 30-minute shallow gradient are not the same measurement. Buyers comparing suppliers should compare methods first, then numbers.
+**4. Net peptide content.** Reconcile fill mass, water by Karl Fischer, counter-ion or residual salts, and peptide content. A certificate that reports "98% pure" and leaves water and counter-ion unaccounted for cannot tell the laboratory how much peptide is in the vial. The desk simulation below shows how large that gap can become under stated assumptions.
 
-## Identity by LC-MS: Mass, Disulfide State, and Adducts
+**5. Batch linkage and traceability.** The lot number on the report must match the lot number on the vial. The report should identify the material, the date, the specification, and the analytical methods. A generic certificate without a lot identifier does not connect to the container in hand.
 
-Mass spectrometry answers the question HPLC cannot: what is inside the peak. For a peptide just above 1.8 kDa, electrospray ionization typically produces charge states from +2 to +4. Deconvolution converts that envelope into a neutral mass, which is then compared with the theoretical value for the declared structure.
+**6. Storage and stability.** Lyophilized AOD-9604 should be protected from light and moisture and stored under the supplier's stated conditions. A reduced peptide can oxidize in solution over time, so handling records and solution age belong in the experimental record. These are material-control steps, not administration instructions.
 
-Three details decide whether the comparison means anything. The first is mass accuracy. A unit-resolution instrument reporting a nominal mass can confirm that the material is in the right size range; it cannot distinguish a disulfide-containing peptide from a reduced form that differs by 2 Da. A high-resolution instrument reporting within 5 ppm at this mass is working to about 0.009 Da, which is enough to see the difference.
+None of these checks answers "what is the human dose?" They answer a more useful laboratory question: does this lot contain a defined, quantified amount of the intended molecule? If the answer is no, a dose table cannot rescue the experiment.
 
-The second is adduct handling. Sodium adducts appear at approximately +21.98 Da and potassium at +37.96 Da. A report that does not annotate them can make a clean sample look like it carries a modification. The third is the disulfide state itself. If the certificate states a mass consistent with the oxidized form but the chromatogram shows two peaks, the batch is likely a mixture, and the purity figure is averaging two structures.
+This is a desk calculation from stated assumptions. It is not a measurement, a clinical finding, or dosing advice.
 
-For sequence-level confirmation, MS/MS fragmentation is stronger than a single mass, and the [molecular weight verification guide](/blog/peptide-molecular-weight-verification-steps/) walks through the calculation. Backbone cleavage produces b and y ions, and a readable ladder confirms residue order rather than composition. This is not routinely performed on every commercial batch, but it is the right request for a first lot from a new supplier or for any batch intended for a long study.
+## Desk Simulation: Net-Peptide Cost Across Two Hypothetical Lots
 
-## Counterions, Water, and Mass Balance
+### Assumptions
 
-A peptide certificate can report 98% purity by area and still describe a powder that is only 80% peptide by mass. The gap is counterion and water. Trifluoroacetic acid is the usual ion-pairing agent in purification, and it remains associated with basic residues after lyophilization. Acetate is common when the peptide is exchanged for a different salt. Both contribute mass that the HPLC area percentage does not see.
+All values below are author assumptions for arithmetic only. They are not catalog prices, test results, or claims about any lot. Both hypothetical lots are 10.0 mg powder fills of AOD-9604. Water and counter-ion/residual salt percentages are treated as mass fractions of the filled powder. HPLC purity is treated as the active-peptide share of the dry, non-salt fraction, assuming equal detector response on a mass basis. Overfill, weighing error, and assay uncertainty are omitted.
 
-Water content is measured by Karl Fischer titration, described in USP &lt;921&gt;. A lyophilized powder can hold several percent moisture depending on the cycle and the vial. For a 10 mg vial, a 5% water content means 0.5 mg of the stated mass is water, which matters when a laboratory is preparing a stock solution by mass.
+### Parameters
 
-Counterion identity and content are measured by ion chromatography or titration. If the certificate says "TFA salt" without a content figure, the buyer cannot calculate peptide mass from vial mass. The practical fix is to request three numbers together: peptide content by assay, counterion content, and water content. If they do not sum to a plausible mass balance, the certificate is incomplete rather than merely imprecise.
+| Parameter | Lot A | Lot B | Basis |
+| --- | ---: | ---: | --- |
+| Hypothetical fill | 10.0 mg | 10.0 mg | Author assumption |
+| Hypothetical invoice price | $105 | $120 | Author assumption |
+| Water fraction | 8.0% | 3.0% | Author assumption |
+| Counter-ion and residual salts | 18.0% | 8.0% | Author assumption |
+| HPLC purity of dry non-salt fraction | 96.0% | 98.5% | Author assumption |
 
-## Reading an AOD-9604 Certificate
+### Calculation
 
-A batch certificate for this peptide should let an independent reviewer reconstruct what was measured. The [COA reading guide](/blog/how-to-read-a-peptide-coa-a-researchers-guide-to-hplc-and-ms-reports/) covers the report structure field by field, and the [authentication checklist](/blog/coa-verified-peptides-supplier-how-to-authenticate-research-purity-in-2026/) covers supplier-side verification. The fields below are the minimum set worth requiring; a supplier who cannot provide them is not necessarily selling bad material, but the buyer has no way to tell.
+The model uses two formulas:
 
-| Field | What good looks like | Common gap |
-|---|---|---|
-| Lot number | Same identifier on vial, certificate, and invoice | Certificate not linked to the vial in hand |
-| Sequence | Full one-letter sequence with terminal groups | Trade name only |
-| Disulfide state | Free thiol, oxidized, or specified mixture | Molecular weight with no redox annotation |
-| Theoretical mass | Calculated from the declared structure | No calculation shown |
-| Measured mass | Deconvoluted value with ppm error | "Mass confirmed" with no spectrum |
-| HPLC method | Column, gradient, wavelength, flow, temperature | Purity percentage alone |
-| Purity | Area% with reporting threshold | No threshold stated |
-| Impurity profile | Individual peaks above threshold | Only the main peak reported |
-| Counterion | Identity and content | Salt named, content absent |
-| Water | Karl Fischer result | Not reported |
-| Endotoxin | Method, limit, and numeric result | "Low" or "tested" |
-| Appearance | Color and form of the lyophilized cake | Photograph only |
+`Net peptide (mg) = fill (mg) × [1 − water fraction − counter-ion fraction] × purity fraction`
 
-The appearance field is worth keeping because it is cheap and it catches gross problems: a collapsed cake, discoloration, or a melt-back indicates a lyophilization cycle that did not go as intended. It does not prove identity, and a photograph is not a substitute for a chromatogram.
+`Net-peptide cost ($/mg) = invoice price ($/vial) ÷ net peptide (mg/vial)`
 
-## Batch Risk: What to Test on a First Order Versus a Reorder
+Lot A: `10.0 × (1 − 0.08 − 0.18) × 0.96 = 7.104 mg` of net peptide. Cost: `$105 ÷ 7.104 = $14.78/mg`.
 
-Not every purchase needs a full panel. The useful rule is to match testing to the consequence of being wrong, and to the amount of history the buyer has with the supplier.
+Lot B: `10.0 × (1 − 0.03 − 0.08) × 0.985 = 8.7665 mg` of net peptide. Cost: `$120 ÷ 8.7665 = $13.69/mg`.
 
-| Scenario | Minimum panel | Add | Reason |
-|---|---|---|---|
-| First order from a new supplier | HPLC-UV, MS1, water, counterion | MS/MS and endotoxin | No batch history to rely on |
-| Reorder, same lot documentation | HPLC-UV, MS1 | Water | Confirms nothing changed |
-| New lot from an established supplier | HPLC-UV, MS1, endotoxin | MS/MS if the method changed | Lot-to-lot drift is the main risk |
-| Material for a long study | Full panel plus retention sample | Stability timepoint | Reproducibility across months |
-| Disputed or anomalous result | Full panel | Orthogonal method such as NMR | Resolves ambiguity one method cannot |
+The mass balance closes in each case. Lot A is 0.800 mg water + 1.800 mg counter-ion/residual salts + 0.296 mg peptide-related impurity + 7.104 mg net peptide = 10.000 mg. Lot B is 0.300 mg water + 0.800 mg counter-ion/residual salts + 0.1335 mg peptide-related impurity + 8.7665 mg net peptide = 10.000 mg.
 
-A retention sample is the cheapest form of insurance, and the [characterization reporting checklist](/blog/peptide-characterization-reporting-checklist/) lists the data package that should accompany it. Keeping 10–20 mg of the same lot, stored under the same conditions, lets a laboratory re-test later if a result looks anomalous. Without it, the only available comparison is a certificate from a batch that may no longer exist.
+### Result
+
+Lot B costs $15 more per vial, but it contains 1.6625 mg more net peptide. Its net-peptide cost is $13.69/mg against $14.78/mg for Lot A, about 7.4% lower. At Lot A's cost per milligram, Lot B would break even at an invoice price of `8.7665 × $14.78 = $129.57`. An invoice price of $120 sits below that break-even point.
+
+The result is an arithmetic comparison of two hypothetical compositions, not a recommendation to buy either lot. It demonstrates that a lower invoice price for a fixed label fill can still carry a higher cost per milligram of peptide.
+
+### Sensitivity
+
+The comparison changes with water, counter-ion, and purity. If Lot B were less favorable (5.0% water, 10.0% counter-ion, 97.0% purity), its net peptide would be `10.0 × (1 − 0.05 − 0.10) × 0.97 = 8.245 mg`, and its cost would be `$120 ÷ 8.245 = $14.55/mg`. That still comes in below Lot A's baseline of $14.78/mg. If Lot B were more favorable (2.0% water, 6.0% counter-ion, 99.0% purity), it would contain `10.0 × (1 − 0.02 − 0.06) × 0.99 = 9.108 mg` and cost `$120 ÷ 9.108 = $13.18/mg`.
+
+Each added percentage point of water or counter-ion removes 0.1 mg from the dry non-salt mass of a 10 mg fill. For Lot B, raising water from 3.0% to 4.0% at fixed price and purity lowers net peptide from 8.7665 mg to 8.668 mg and raises net-peptide cost from $13.69/mg to $13.84/mg. That is a $0.15/mg swing from one percentage point.
+
+### Limits
+
+This is a desk model, not an analytical measurement. HPLC area percentage is not automatically a mass fraction; UV response factors for the peptide and its impurities may differ. Water and counter-ion values are hypothetical, and real methods have their own uncertainty. The model omits fill-mass variance, overfill, sampling error, oxidation during storage, and the possibility that the main HPLC peak is the wrong sequence or the reduced form. Net-peptide cost is a procurement metric only after identity, disulfide status, purity, and net content are established; it is not a measure of biological activity or a basis for human use.
 
 ## The Author's Take
 
-**Position.** AOD-9604 certificates should be rejected as incomplete when they report a purity percentage without stating the disulfide state and the theoretical mass. For a 16-residue fragment with two cysteines, those two fields define what the purity number is measuring.
+**Position.** When comparing AOD-9604 offers, I would put identity and disulfide status first, net-peptide content second, and invoice price per vial last. I would not publish or rely on a human dosage range derived from rodent papers.
 
-**Reasoning.** The commercial risk in this category is not that the peptide is difficult to synthesize. It is that a trade name compresses several distinct chemical entities into one label. A reduced peptide, an oxidized peptide, and a mixture can all be sold as AOD-9604, and a 98% area percentage can describe any of them. Buyers who compare suppliers on purity alone are comparing numbers that may refer to different structures. Asking for the sequence, the redox state, and the mass calculation costs nothing and removes most of that ambiguity.
+**Reasoning.** The preclinical literature is useful for framing a metabolic experiment, but it is model-bound. A vial can match a sequence and still fail on disulfide state, water content, or counter-ion load. The simulation shows how those material properties change the real cost of peptide and how much guesswork sits inside a label that reports only fill mass and a rounded purity figure. It also shows why a price comparison without chemical composition is incomplete.
 
-**Disclosure.** Peptides of China sells research peptides. This article describes analytical methods and sourcing judgment; it is not an effects claim, a dosing guide, or medical advice. AOD-9604 is supplied for laboratory research use only, and buyers who need independent confirmation should arrange third-party testing after receipt.
+**Disclosure.** POC Tech Team writes for Peptides of China, which sells AOD-9604 research material. The hypothetical lots, prices, and fractions above are author assumptions, not tests of catalog inventory. This is an analytical and sourcing judgement, not medical advice. AOD-9604 is supplied for laboratory research only and is not for human or veterinary use.
 
 ## Sources
 
-- Ng, F. M., Sun, J., Sharma, L., Libinaka, R., Jiang, W. J., & Gianello, R. (2000). Metabolic studies of a synthetic lipolytic domain (AOD9604) of human growth hormone. *Hormone Research*, 53(6), 274–278. [doi:10.1159/000053183](https://doi.org/10.1159/000053183)
-- Heffernan, M., Summers, R. J., Thorburn, A., Ogru, E., Gianello, R., Jiang, W. J., & Ng, F. M. (2001). The effects of human GH and its lipolytic fragment (AOD9604) on lipid metabolism following chronic treatment in obese mice and beta(3)-AR knock-out mice. *Endocrinology*, 142(12), 5182–5189. [doi:10.1210/endo.142.12.8522](https://doi.org/10.1210/endo.142.12.8522)
-- Heffernan, M. A., Thorburn, A. W., Fam, B., Summers, R., Conway-Campbell, B., & Waters, M. J. (2001). Increase of fat oxidation and weight loss in obese mice caused by chronic treatment with human growth hormone or a modified C-terminal fragment. *International Journal of Obesity*, 25(10), 1442–1449. [doi:10.1038/sj.ijo.0801740](https://doi.org/10.1038/sj.ijo.0801740)
-- Vanhee, C., Moens, G., Deconinck, E., & De Beer, J. O. (2014). Identification and characterization of peptide drugs in unknown pharmaceutical preparations seized by the Belgian authorities: case report on AOD9604. *Drug Testing and Analysis*, 6(9), 958–963. [doi:10.1002/dta.1687](https://doi.org/10.1002/dta.1687)
-- United States Pharmacopeia. General Chapter &lt;621&gt; Chromatography. [usp.org/usp-nf](https://www.usp.org/usp-nf)
-- United States Pharmacopeia. General Chapter &lt;921&gt; Water Determination. [usp.org/usp-nf](https://www.usp.org/usp-nf)
-- United States Pharmacopeia. General Chapter &lt;85&gt; Bacterial Endotoxins Test. [usp.org/usp-nf](https://www.usp.org/usp-nf)
-- ICH. Q6B Specifications: Test Procedures and Acceptance Criteria for Biotechnological/Biological Products. [database.ich.org](https://database.ich.org/sites/default/files/Q6B%20Guideline.pdf)
+- National Center for Biotechnology Information. PubChem Compound Summary for CID 71300630, AOD-9604. [https://pubchem.ncbi.nlm.nih.gov/compound/71300630](https://pubchem.ncbi.nlm.nih.gov/compound/71300630)
+- Ng FM, Sun J, Sharma L, et al. Metabolic studies of a synthetic lipolytic domain (AOD9604) of human growth hormone. *Hormone Research*. 2000. [https://doi.org/10.1159/000053183](https://doi.org/10.1159/000053183)
+- Heffernan M, Summers RJ, Thorburn A, et al. The effects of human GH and its lipolytic fragment (AOD9604) on lipid metabolism following chronic treatment in obese mice and beta-3-AR knock-out mice. *Endocrinology*. 2001. [https://doi.org/10.1210/endo.142.12.8522](https://doi.org/10.1210/endo.142.12.8522)
+- International Council for Harmonisation. ICH Q2(R2) Validation of Analytical Procedures. [https://www.ich.org/page/quality-guidelines](https://www.ich.org/page/quality-guidelines)
+- United States Pharmacopeia. USP general chapters. [https://www.usp.org/chemical-medicines](https://www.usp.org/chemical-medicines)
+
+## Research Material
+
+The matching catalog entry is [AOD-9604 research material](/catalog/aod-9604/). For adjacent analytical reading, see [how to read a peptide certificate of analysis](/blog/how-to-read-a-peptide-coa-a-researchers-guide-to-hplc-and-ms-reports/) and [peptide molecular weight verification](/blog/peptide-molecular-weight-verification-steps/).
+
+For laboratory research use only. Not for human or veterinary use.

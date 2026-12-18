@@ -1,132 +1,126 @@
 ---
-title: "Semax Dosage in Research: Why mg Ranges Do Not Transfer"
+title: "Semax Dosage: Why mg-per-Day Tables Do Not Transfer"
 slug: "semax-dosage-mg-per-day"
-description: "Why a single daily milligram figure for Semax does not transfer across studies, and how labs calculate stock concentrations correctly."
+description: "Why Semax mg-per-day tables do not transfer to human use or laboratory experiments, and how to verify free-acid identity, methionine oxidation, purity, and net peptide content."
 author: "POC Tech Team"
-updated: "2026-12-04"
+updated: "2026-12-18"
 ---
-There is no single "mg per day" figure for Semax that transfers from one study to another, and this page will not invent one. The published literature reports exposure in different units, on different species and models, with different endpoints and different analytical methods. A number copied from one paper into another setting is not a dose; it is an unverified assumption wearing the clothes of a protocol.
 
-What a laboratory can do is calculate concentrations correctly, account for peptide content and salt form, and state the basis of every number. That is the useful version of the "Semax dosage" question. This page covers the unit conversions, the certificate fields, and the common arithmetic errors that make a nominal milligram figure misleading. It does not provide human dosing, administration, or clinical guidance.
+Semax mg-per-day searches usually lead to preclinical neuroscience papers or supplier pages that turn those papers into human-use tables. Neither source produces a transferable mg-per-day number for a laboratory reagent. Semax is a seven-residue synthetic analogue of the ACTH(4-7) core, Met-Glu-His-Phe-Pro-Gly-Pro, with a free-acid C-terminus in the catalog material and an average mass near 813.9 Da (PubChem CID 9811102). Its N-terminal methionine oxidizes readily, adding about 16 Da and creating a modified species that a simple purity area can miss.
 
-## The short answer
+This page explains why mg-per-day tables do not transfer from preclinical work to human use or to a laboratory experiment, what a buyer should verify instead, and how methionine oxidation changes the arithmetic behind a purity claim. No human dosing, schedule, cycle length, or administration instruction is provided. Semax research material is for laboratory research use only and is not for human or veterinary use.
 
-Semax is a seven-residue peptide with the sequence Met-Glu-His-Phe-Pro-Gly-Pro. A milligram of lyophilized powder is not a milligram of peptide, because the powder contains water, counterions, and residual solvents. A milligram-per-kilogram figure from an animal study is not a human milligram figure. A milligram-per-milliliter stock is not a molar concentration until the molecular weight and peptide content are applied.
+## Why a mg-per-Day Number Cannot Answer the Research Question
 
-The only defensible approach is to report the basis: mass of powder, purity, water content, counterion, net peptide content, molecular weight, volume, and final molarity. If a supplier or a protocol cannot state those fields, the number is not reproducible.
+A milligram-per-day figure is a scheduled exposure claim. It assumes a species, a route, a formulation, a frequency, and an endpoint. Take away those conditions and the number stops describing an experiment. A research vial does not carry those conditions. It carries a fill mass and, if the supplier documents it well, an identity and a net content.
 
-## What published Semax studies actually report
+The preclinical literature on Semax is useful, but it is structured around model systems. Shadrina and colleagues (2001) reported rapid induction of neurotrophin mRNAs in rat glial cell cultures. Dolotov and colleagues (2006) examined Semax and BDNF/TrkB expression in the rat hippocampus. Filippenkov and colleagues (2020) examined transcriptome changes after cerebral ischemia-reperfusion in rats. These are literature-based findings about neurotrophic signalling and ischemia models. They identify biological questions that a laboratory can test. They do not establish a human milligram amount, a human schedule, or an administration protocol for a research chemical.
 
-The Semax literature is mostly preclinical and molecular. Studies have reported changes in neurotrophin expression in rat brain, effects in cell and tissue models, and stability of the peptide in biological media. Those are research findings at the level of the model used. They are not human dose recommendations.
+No conversion factor fixes that gap. Animal models differ from humans in absorption, distribution, metabolism, clearance, blood-brain barrier transport, receptor context, and disease state. A supplier page that turns one paper into a human mg-per-day figure has removed the variables that made the paper interpretable.
 
-A 2003 study reported that the heptapeptide stimulated BDNF expression in different areas of the rat brain in vivo. A 2007 study examined neurotrophin gene expression in rat brain after Semax administration. A 2013 study examined the stability of acetylated Semax in various biological media. A 2004 clinical report discussed Semax in the context of optic-nerve disease. Each paper has its own model, endpoint, and reporting conventions.
+For a laboratory experiment, the relevant quantity is not a daily amount. It is the concentration of Semax in the assay, the vehicle, the exposure time, the cell or tissue model, and the measured endpoint. Those variables belong in the methods section of the study. They are selected for the question being asked and validated with pilot work.
 
-The practical point is not that one paper is better than another. It is that "Semax dosage" is not a single variable across this literature. The route, the vehicle, the species, the exposure time, and the analytical endpoint all change the meaning of the number.
+## What "mg per Day" Confuses: Fill Mass, Peptide Content, and Assay Concentration
 
-## mg, mg/kg, and molarity are different units
+Three quantities get collapsed into the word dosage.
 
-A milligram is a mass. A milligram per kilogram is a mass normalized to body weight. A molar concentration is a number of molecules per volume. Converting between them requires the molecular weight and, for a salt, the peptide content.
+Fill mass is the total powder in the container, including water, counter-ion, residual solvents, and peptide-related impurities.
 
-| Unit | What it expresses | What is needed to convert |
-|---|---|---|
-| mg | Mass of powder or peptide | Purity and peptide content to get peptide mass |
-| mg/kg | Mass per body weight | Species, body weight, and route context; not directly transferable |
-| mg/mL | Mass concentration | Molecular weight to convert to molarity |
-| mM or µM | Molar concentration | Molecular weight and peptide content |
-| mol | Amount of substance | Mass divided by molecular weight |
+Net peptide content is the mass of the intended sequence after water, counter-ion, and impurities are excluded; it depends on the analytical methods and purity definition. A certificate that reports 98% by HPLC area and omits water and counter-ion content does not tell a laboratory how many milligrams of peptide the vial contains. The ICH Q2(R2) framework gives a common structure for validating those methods; it does not convert a research reagent into a medicine.
 
-For Semax free peptide, the calculated molecular weight is approximately 813.9 Da. A 1 mg/mL solution of the free peptide is therefore about 1.23 mM, assuming complete dissolution and no salt correction. A 100 µM solution requires about 81.4 µg/mL of free peptide. Those are laboratory stock calculations, not dosing figures.
+Assay concentration is how much peptide is in the well, what vehicle carries it, and how long the cells are exposed. Micromolar or nanomolar assay concentrations are not human daily amounts.
 
-The N-acetyl and C-terminal amide modifications change the mass. The acetyl group adds about 42 Da, and the amide replacement removes about 1 Da, so the doubly modified analogue is roughly 41 Da heavier than the free peptide. A concentration calculated with the wrong molecular weight will be off by several percent before any analytical error is considered.
+Terminal chemistry adds another layer. Semax in the catalog is the free-acid form, ending in Pro-OH. The related N-acetyl Semax amidate has an acetyl group on the N-terminus and an amide at the C-terminus. Chemical calculation: replacing the C-terminal hydroxyl with an amide changes the mass by about −0.98 Da, and adding the N-terminal acetyl group adds about 42.04 Da, for a net difference of about 41.05 Da. The product page rounds that to about 41 Da. The two molecules should not be substituted without checking which form a study used and which form the certificate describes.
 
-## Peptide content: why 5 mg is not 5 mg of peptide
+## What a Laboratory Buyer Should Verify
 
-Lyophilized peptide powder is not pure peptide. It contains water, counterions, and residual solvents from synthesis and purification. A certificate that reports 98% HPLC purity is reporting an area percentage, not a mass fraction.
+A buyer cannot verify a human mg-per-day amount from a research vial. A buyer can verify whether the vial contains the intended seven-residue peptide in a quantified amount. For Semax, five fields carry most of the weight.
 
-A realistic mass balance for a research peptide looks like this: 98% HPLC area purity, 5% water by Karl Fischer, and an acetate counterion that contributes several percent of the mass. The net peptide content can land between 70% and 85%. That means a 5 mg vial may contain 3.5 to 4.3 mg of peptide, not 5 mg.
+**1. Sequence and terminal form.** Confirm Met-Glu-His-Phe-Pro-Gly-Pro and confirm that the C-terminus is the free acid, not an amide. Ask for an intact mass with an isotope envelope and, where sequence identity is in question, MS/MS coverage. A single rounded molecular weight copied onto a certificate does not prove the sequence or the terminal chemistry. The matching [Semax catalog listing](/catalog/semax/) describes the research material, but the lot-specific spectrum is the evidence.
 
-If a protocol calls for a mass concentration, the calculation should use net peptide content, not nominal fill. If it calls for a molar concentration, the calculation should use the peptide mass and the molecular weight. The difference between those two approaches is one of the most common sources of irreproducible results.
+**2. Methionine oxidation.** Semax has one methionine, at the N-terminus. Oxidation to methionine sulfoxide adds one oxygen atom. The exact mass change is 15.9949 Da, commonly rounded to 16 Da; the average-mass change is about 15.999 Da. The batch record should report the oxidation result and show the deconvoluted mass spectrum or a chromatographic method that resolves the sulfoxide. A certificate that reports only a purity percentage does not answer this question.
 
-The [COA reading guide](/blog/how-to-read-a-peptide-coa-a-researchers-guide-to-hplc-and-ms-reports/) explains how purity, water, counterion, and net content fit together. The [molecular weight verification guide](/blog/peptide-molecular-weight-verification-steps/) covers the identity side. The [Semax catalog listing](/catalog/semax/) and the [N-acetyl Semax amidate listing](/catalog/na-semax-amidate/) show the batch fields available for each form.
+**3. Purity with a method.** Ask for the column, mobile phase, gradient, wavelength, integration rules, and the impurity table. Reversed-phase HPLC at 214 nm is common for peptides because the peptide bond absorbs there, but the method must resolve the parent from deletion sequences, oxidised forms, and other related substances. A purity figure without a method and a chromatogram is a number without a basis.
 
-## Reconstitution math for laboratory stock solutions
+**4. Water, counter-ion, and net content.** Reconcile the fill mass with water by Karl Fischer, counter-ion or residual salts, and a peptide content assay. For cell work, endotoxin and sterility data may also matter, depending on the assay. Those attributes answer separate questions from purity; a clean chromatogram does not establish that a preparation is sterile or free of endotoxin.
 
-The calculation is straightforward once the basis is defined. For a stock solution:
+**5. Batch linkage and storage.** The lot number on the certificate must match the lot number on the vial. Store the lyophilized powder under the supplier's stated conditions, protected from light and moisture. Allow the vial to equilibrate before opening so condensation does not introduce water. Solution age and handling belong in the experimental record because oxidation can continue after reconstitution.
 
-- mass of peptide (mg) = nominal fill (mg) × purity fraction × net peptide fraction
-- concentration (mg/mL) = mass of peptide (mg) ÷ volume of diluent (mL)
-- molarity (M) = concentration (g/L) ÷ molecular weight (g/mol)
+These checks cannot produce a human mg-per-day figure. They can prevent a laboratory from treating an oxidised, misidentified, or under-quantified lot as if it were the peptide named in the study.
 
-A worked example: a 5 mg vial with 98% HPLC purity and 80% net peptide content contains about 3.92 mg of peptide. Dissolved in 2.00 mL of diluent, the concentration is 1.96 mg/mL. For a peptide with a molecular weight of 813.9 Da, that is about 2.41 mM.
+This is a desk calculation from stated assumptions. It is not a measurement, a clinical finding, or dosing advice.
 
-Two practical points follow. First, the diluent volume is the final volume, not the volume added, if the powder contributes a significant volume. For most lyophilized peptides the difference is small, but it should be stated. Second, the stock should be mixed gently and inspected for undissolved particles before it is used. A cloudy stock is not a concentration; it is a suspension.
+## Desk Simulation: Methionine Oxidation and the Limits of a Purity Area
 
-The [peptide solubility troubleshooting guide](/blog/peptide-solubility-troubleshooting/) covers pH, buffer, and counterion effects that can change the achievable concentration.
+### Assumptions
 
-## Purity correction in practice
+All values below are author assumptions for arithmetic only. The model describes a hypothetical Semax lot in the free-acid form. The average molecular mass is taken as 813.94 Da, rounded from the same formula for which PubChem lists 813.9. One methionine at the N-terminus is assumed, and its oxidation is treated as addition of one oxygen atom. The exact oxygen mass is 15.994915 Da; the average oxygen mass used for average molecular weight is 15.9994 Da.
 
-Purity correction is not optional when the study compares concentrations across batches. A 95% pure batch and a 98% pure batch at the same nominal mass contain different amounts of peptide. If the assay readout is concentration-dependent, that difference can look like a biological effect.
+The hypothetical HPLC report lists a 98.0% main peak and 2.0% other impurity area. The model assumes that oxidised Semax co-elutes with the main peak and makes up 4.0% of the combined main-peak area, with an equal response per mole at the detection wavelength. That co-elution share is an illustrative condition, not a prediction for every method. Water, counter-ion, and non-chromophoric material are outside the area calculation because they do not contribute to the peptide peak area.
 
-There are three common errors. The first is using the nominal fill as the peptide mass. The second is using HPLC purity as if it were a mass fraction. The third is ignoring the counterion. Each error inflates the calculated peptide amount, and the inflation is not constant across batches.
+### Parameters
 
-A simple correction worksheet prevents most of them. Record the nominal fill, the purity result, the water result, the counterion result, the net peptide content, the molecular weight, the final volume, and the calculated molarity. If a field is missing, write "not tested" rather than assuming a value. A missing field is a documented uncertainty; an assumed value is a hidden one.
+| Parameter | Hypothetical value | Basis |
+| --- | ---: | --- |
+| Semax free-acid average mass | 813.94 Da | Technical average mass; PubChem lists 813.9 |
+| Methionine residues | 1 | Sequence Met-Glu-His-Phe-Pro-Gly-Pro |
+| Oxygen addition, exact mass | +15.994915 Da | Calculation |
+| Oxygen addition, average mass | +15.9994 Da | Calculation |
+| Reported HPLC main peak | 98.0% area | Author assumption |
+| Oxidised share of main peak | 4.0% | Author assumption |
+| Other impurity peaks | 2.0% area | Author assumption |
 
-## Stability after reconstitution
+### Calculation
 
-A lyophilized peptide and a reconstituted peptide are different materials for stability purposes. The lyophilized form has low water activity and usually requires cold storage. The reconstituted form is an aqueous solution where hydrolysis, oxidation, aggregation, and microbial growth can proceed.
+Average oxidised mass: `813.94 + 15.9994 = 829.9394 Da`, rounded to 829.94 Da. The relative mass increase is `15.9994 ÷ 813.94 = 0.01966`, or 1.97%.
 
-A laboratory handling note should state the diluent, the final concentration, the storage temperature, the maximum time in use, and the freeze–thaw policy. Aliquoting before freezing reduces repeated freeze–thaw cycles. A recovery check after one freeze–thaw cycle is a useful validation step for a new formulation.
+On the singly protonated average-mass scale, the parent appears near m/z 814.95 and the oxidised form near m/z 830.95, a difference of about 16 Th. On an exact-mass instrument, the expected shift is 15.9949 Da for a single oxygen addition.
 
-Those are handling controls, not stability claims. A supplier's stability data for a lyophilized batch does not establish the stability of a reconstituted solution. The [Semax half-life review](/blog/semax-half-life/) discusses the difference between plasma stability, tissue stability, and formulation stability, and the [analogue comparison](/blog/semax-vs-n-acetyl-semax-amidate-what-the-evidence-shows/) covers the terminal-modification question.
+For the chromatographic area, the reported 98.0% main peak is decomposed as follows. If 4.0% of that peak is oxidised: oxidised fraction of total area = `98.0% × 0.040 = 3.92%`; unoxidised parent fraction = `98.0% × 0.960 = 94.08%`; other impurities = 2.00%. The sum is `94.08% + 3.92% + 2.00% = 100.00%`.
 
-## What a Semax certificate should contain
+Within the combined main peak, the parent-to-oxidised ratio is `96:4 = 24:1`, or one oxidised molecule for every 24 parent molecules under equal response. If the 4.0% share is molar, the corresponding mass fraction of oxidised peptide within that peak is `(0.040 × 829.94) ÷ [(0.960 × 813.94) + (0.040 × 829.94)] = 4.08%`. The small difference between 4.0% molar and 4.08% mass comes from the added oxygen.
 
-A certificate for Semax should identify the molecule and the batch, and it should report the measurements that affect concentration calculations.
+### Result
 
-| Certificate field | Why it matters for a laboratory |
-|---|---|
-| Sequence and terminal modifications | Distinguishes Semax from N-acetyl Semax amidate and other analogues |
-| Molecular weight or formula | Required for molarity calculations |
-| Salt form | Changes peptide mass per milligram of powder |
-| HPLC method and purity result | Defines the purity basis and the integration threshold |
-| Mass spectrometry result | Confirms composition; does not confirm sequence order alone |
-| Water content | Part of the net peptide content calculation |
-| Counterion content | Part of the net peptide content calculation |
-| Net peptide content | Converts nominal fill to peptide mass |
-| Endotoxin result, if applicable | Relevant to selected preclinical protocols |
-| Batch number and analysis date | Links the certificate to the vial |
+Under the stated assumptions, a certificate reporting "98.0% purity" can describe a lot in which 94.08% of the integrated area is unoxidised parent, 3.92% is oxidised Semax, and 2.00% is other impurity. The oxidised material is counted inside the main peak rather than reported as a separate impurity. The result is a 24:1 parent-to-oxidised ratio inside that peak, not a 98:1 ratio.
 
-A certificate that reports only "purity 99%" is not enough to calculate a concentration. It is a marketing number until the method and the mass balance are attached.
+The mass shift explains why a spectrum can expose what the area table hides. Adding one oxygen moves the average mass from 813.94 to 829.94 Da and shifts the singly protonated average m/z from about 814.95 to 830.95. A certificate that reports only a rounded molecular weight and a single purity number leaves the reader unable to tell whether the 98.0% peak is one species or a co-eluting mixture.
 
-## A calculation checklist for the lab
+### Sensitivity
 
-1. Confirm the exact sequence and terminal modifications.
-2. Confirm the salt form and the molecular weight used for the calculation.
-3. Record the nominal fill and the batch number.
-4. Apply the purity result, the water content, and the counterion result to estimate net peptide content.
-5. Decide whether the protocol needs mass concentration or molar concentration.
-6. Calculate the final volume, not just the volume added.
-7. Record the diluent, the mixing method, and the appearance of the solution.
-8. Label the stock with the concentration basis, the date, and the operator.
-9. Retain a sample for a third-party retest if the batch is new.
+The table holds the reported main peak at 98.0% and the other impurities at 2.0%, then varies the oxidised share inside the main peak.
 
-The checklist is deliberately explicit because the alternative is a number without a basis. A concentration that cannot be reconstructed from the notebook is not a measurement.
+| Oxidised share of main peak | Parent fraction | Oxidised fraction | Other impurities |
+| ---: | ---: | ---: | ---: |
+| 1.0% | 97.02% | 0.98% | 2.00% |
+| 4.0% | 94.08% | 3.92% | 2.00% |
+| 8.0% | 90.16% | 7.84% | 2.00% |
+| 12.0% | 86.24% | 11.76% | 2.00% |
+
+The reported peak value matters as well. At a fixed 4.0% oxidised share, a 96.0% main peak yields 92.16% parent, 3.84% oxidised, and 4.00% other impurities. A 99.0% main peak yields 95.04% parent, 3.96% oxidised, and 1.00% other impurities. A higher purity number does not by itself reduce the oxidised share; the oxidation result has to be reported.
+
+### Limits
+
+This is a hypothetical calculation, not a measurement of a real lot. Co-elution depends on the column, mobile phase, gradient, pH, temperature, and detector wavelength; some methods resolve methionine sulfoxide from the parent. If a method resolves the two forms and reports each peak separately, the 98.0% main peak is more informative, but the certificate still needs to show the chromatogram and the oxidation field. Area percentage is not automatically mass percentage or mole percentage, and UV response factors can differ. Water, counter-ion, and residual solvents are outside the area calculation. A +16 Da shift is consistent with oxidation of the single methionine, but definitive assignment requires the spectrum, the method, and ideally a reference standard. None of this establishes a human dose or a treatment schedule.
 
 ## The Author's Take
 
-**Position.** I would remove the phrase "Semax dosage" from a laboratory protocol entirely and replace it with "nominal concentration, basis, and route of administration in the cited model." The first phrase invites a number that travels badly. The second forces the writer to state what the number means.
+**Position.** For Semax, I would ask for the methionine oxidation result and the deconvoluted spectrum before treating a 98% area figure as a measure of the unoxidised heptapeptide. I would treat the free-acid versus amidated identity as a separate check.
 
-**Reasoning.** The published Semax literature is mostly preclinical, and the papers differ in species, model, endpoint, and analytical method. Even if two papers use the same milligram figure, they may not be measuring the same exposure. The concentration calculation is the part the laboratory controls, and it depends on peptide content, salt form, and molecular weight. A supplier that provides those fields makes the calculation possible; one that does not makes it guesswork.
+**Reasoning.** The single N-terminal methionine is a defined chemical liability. A 16 Da mass shift is easy to see with mass spectrometry and easy to hide inside a chromatographic main peak if the method does not resolve the sulfoxide. The simulation shows how a 98.0% area can correspond to 94.08% unoxidised parent under one plausible co-elution assumption. The preclinical literature makes Semax worth studying; it does not create a human mg-per-day schedule.
 
-**Disclosure.** POC Tech Team is the editorial and technical team of Peptides of China, a supplier of research materials. This article is a laboratory-methods and sourcing judgement, not medical advice. It does not provide human dosing, administration, or clinical guidance, and all materials discussed are for laboratory research only.
+**Disclosure.** POC Tech Team writes for Peptides of China, which sells Semax research material. The oxidation share, peak areas, and masses above are author assumptions and calculations, not tests of a catalog lot. This is an analytical and sourcing judgement, not medical advice. Semax is supplied for laboratory research only and is not for human or veterinary use.
 
 ## Sources
 
-1. Shevchenko KV, Nagaev IY, Andreeva LA, et al. Stability of Semax acetyl to proteolysis in various biological media. *Doklady Biological Sciences*. 2013;449:110–112. https://pubmed.ncbi.nlm.nih.gov/23652441/
-2. Dolotov OV, Seredenina TS, Levitskaya NG, et al. The heptapeptide SEMAX stimulates BDNF expression in different areas of the rat brain in vivo. *Doklady Biological Sciences*. 2003;391:292–295. https://pubmed.ncbi.nlm.nih.gov/14556513/
-3. Agapova TY, Agniullin YV, Shadrina MI, et al. Neurotrophin gene expression in rat brain under the action of Semax, an analogue of ACTH4–10. *Neuroscience Letters*. 2007;417(2):201–205. https://doi.org/10.1016/j.neulet.2007.02.042
-4. Sheremet NL, Gundorova RA, Kashnikova OA, et al. An experimental substantiation for using the Semax neuroprotector in the treatment of optic-nerve diseases. *Vestnik Oftalmologii*. 2004;120(6):25–27. https://pubmed.ncbi.nlm.nih.gov/15678666/
-5. International Council for Harmonisation. ICH Q6B: Specifications — test procedures and acceptance criteria for biotechnological/biological products. https://database.ich.org/sites/default/files/Q6B%20Guideline.pdf
-6. U.S. Food and Drug Administration. Pyrogen and endotoxins testing: questions and answers. https://www.fda.gov/regulatory-information/search-fda-guidance-documents/pyrogen-and-endotoxins-testing-questions-and-answers
-7. U.S. Pharmacopeia. USP–NF general chapters, including <85> Bacterial Endotoxins Test. https://www.usp.org/usp-nf
-8. U.S. Code of Federal Regulations. 21 CFR 211.94: Drug product containers and closures. https://www.ecfr.gov/current/title-21/chapter-I/subchapter-C/part-211/subpart-E/section-211.94
+- National Center for Biotechnology Information. PubChem Compound Summary for CID 9811102, Semax. [https://pubchem.ncbi.nlm.nih.gov/compound/9811102](https://pubchem.ncbi.nlm.nih.gov/compound/9811102)
+- Shadrina MI, et al. Rapid induction of neurotrophin mRNAs in rat glial cell cultures by Semax, an adrenocorticotropic hormone analog. *Neuroscience Letters*. 2001. [https://pubmed.ncbi.nlm.nih.gov/11457573/](https://pubmed.ncbi.nlm.nih.gov/11457573/)
+- Dolotov OV, et al. Semax, an analog of ACTH(4-10) with cognitive effects, regulates BDNF and trkB expression in the rat hippocampus. *Brain Research*. 2006. [https://pubmed.ncbi.nlm.nih.gov/16996037/](https://pubmed.ncbi.nlm.nih.gov/16996037/)
+- Filippenkov IB, et al. Novel insights into the protective properties of ACTH(4-7)PGP (Semax) peptide at the transcriptome level following cerebral ischaemia-reperfusion in rats. *Genes*. 2020. [https://pubmed.ncbi.nlm.nih.gov/32580520/](https://pubmed.ncbi.nlm.nih.gov/32580520/)
+- International Council for Harmonisation. ICH Q2(R2) Validation of Analytical Procedures. [https://www.ich.org/page/quality-guidelines](https://www.ich.org/page/quality-guidelines)
+
+## Research Material
+
+The matching catalog entry is [Semax research material](/catalog/semax/). For adjacent reading, see [Semax versus N-acetyl Semax amidate](/blog/semax-vs-n-acetyl-semax-amidate-what-the-evidence-shows/) and [HPLC versus LC-MS for peptides](/blog/hplc-vs-lc-ms-peptides/).
+
+For laboratory research use only. Not for human or veterinary use.

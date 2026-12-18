@@ -1,178 +1,128 @@
 ---
-title: "TB-500 Daily vs Pulsed Schedules: What Animal Studies Used"
+title: "TB-500 Daily vs Pulsed Dosing: Schedules Do Not Transfer"
 slug: "tb-500-daily-vs-pulsed-dosing"
-description: "TB-500 schedule comparisons traced to the animal literature, with identity checks for a 43-residue peptide and COA fields research buyers can verify."
+description: "Why TB-500 daily versus pulsed dosing schedules from animal studies do not define human use, and how to audit a research vial for sequence, acetylation, oxidation, purity, and net content."
 author: "POC Tech Team"
-updated: "2026-11-20"
+updated: "2026-12-18"
 ---
 
-There is no human trial that compares daily and pulsed TB-500 schedules. The comparison comes from preclinical studies that used different species, different injury models, different routes, and different endpoints. None of those studies was designed to rank the two approaches against each other, and none of them establishes a human protocol.
+TB-500 daily versus pulsed dosing is a common search because preclinical papers and online discussions describe different timing patterns, and readers try to rank one against the other. For a laboratory buyer, that question arrives too late. Before a schedule can mean anything, the vial has to contain the intended molecule and the amount of that molecule has to be known. TB-500 is a catalogue name for synthetic thymosin beta-4: a 43-amino-acid polypeptide with an acetylated N-terminus, one methionine at position 6, and an average mass near 4,963 Da (PubChem CID 16132341). Some suppliers use the same name for shorter fragments, so the name alone does not settle identity.
 
-The more practical problem sits one step earlier. "TB-500" is not a single defined molecule in the research market. Some suppliers sell the full 43-residue thymosin β4 sequence; others sell a truncated actin-binding fragment; some do not state which. A schedule comparison is meaningless until the vial's sequence and mass are known.
+This page does not provide a daily or pulsed dosing schedule, an injection frequency, a cycle length, or any human-use instruction. It explains why timing patterns from animal work do not transfer, then shows how a laboratory buyer can audit a hypothetical 10 mg fill for sequence, terminal chemistry, oxidation, purity, and net peptide content. TB-500 research material is for laboratory research use only and is not for human or veterinary use.
 
-This page covers the published animal work, explains why the daily-versus-pulsed framing overstates what the data can support, and sets out the identity checks that should come before any protocol design.
+## Why the Daily-versus-Pulsed Question Does Not Transfer
 
-## What TB-500 Is, and Why the Label Is Ambiguous
+A timing pattern is a protocol variable, not a molecular property. In an animal study, the pattern is chosen alongside the species, injury or disease model, route, formulation, tissue target, endpoint, and observation window. "Daily" and "pulsed" only have meaning inside that design. Changing the model or the route can reverse which pattern looks better without changing the peptide at all.
 
-Thymosin β4 is a 43-amino-acid protein with a molecular mass of about 4,963 Da. It is N-terminally acetylated in its native form, binds actin monomers, and is released by platelets at wound sites. It is not a classical hormone and does not act through a single G-protein-coupled receptor.
+Literature-based statement: Goldstein and colleagues (2005) reviewed thymosin beta-4 as a major actin-sequestering molecule and described its study in dermal and corneal wound models and other tissue-injury settings. That review supports using thymosin beta-4 as a tool in cytoskeletal and repair research. It does not supply a human schedule, and it does not establish that one timing pattern is superior for human use. Those are different claims.
 
-TB-500 is a commercial name for synthetic material related to thymosin β4. The ambiguity is in the word "related." Some listings describe the full-length 43-residue sequence. Others describe a short fragment containing the actin-binding motif, sometimes identified as residues 17–23 or 17–24. The fragment is roughly one-sixth the mass of the full protein and has different solubility, different aggregation behavior, and a different analytical signature.
+The comparison problem is structural. If one paper uses one timing pattern and another paper uses a different pattern, the difference between their results is not attributable to timing alone. The studies may differ in species, injury severity, route, formulation, purity, and endpoint. A reader who extracts two schedules and sets them side by side has removed the context that made each result interpretable. For a research reagent, that extraction produces false precision.
 
-The catalog itself shows the split: Peptides of China lists both a TB-500 product and a separate TB-500 fragment 17–24 entry. That is the honest way to handle the ambiguity. A listing that says only "TB-500" and gives no sequence leaves the buyer to guess which molecule will arrive.
+An in-vivo schedule also differs from an in-vitro exposure. A cell-culture experiment has a nominal concentration, vehicle, exposure duration, and readout, not a daily or pulsed human regimen. Those variables belong in the methods, not a catalog page.
 
-The practical consequence is that two researchers can compare notes about "TB-500" and be describing different compounds. Any discussion of schedule, stability, or effect inherits that confusion.
+## What the Preclinical Record Does and Does Not Establish
 
-## Why the Schedule Question Exists
+Thymosin beta-4 binds G-actin in a 1:1 complex and helps maintain the monomer pool available for cytoskeletal remodelling. That biochemistry is the basis for much of the research interest in the full 43-residue sequence. Preclinical work has explored cardiac injury, dermal and corneal repair, skeletal muscle, and cell-migration models. The literature is useful for identifying mechanisms and selecting assays. It is not a source of universal human timing.
 
-Thymosin β4 has a short plasma residence time. In the phase I study by Ruff et al., the pharmacokinetic profile was dose-proportional, and the apparent half-life increased with dose — a pattern consistent with saturable tissue distribution or binding rather than simple first-order elimination.
+The same caution applies to the name. The full 43-residue, N-terminally acetylated polypeptide differs from a short fragment in mass, actin-binding behaviour, and handling. The 1995 study by Huff and colleagues compared thymosin beta-4 sulfoxide and N-terminally truncated forms with the parent in actin-interaction experiments. The lesson for a buyer is direct: chemical modifications and truncations belong on the batch record because they describe a different material, not because a label can absorb them into a generic "TB-500" identity.
 
-At the same time, the biological effects in animal models persist well beyond the period when the peptide is detectable in plasma. That mismatch is the origin of the pulsed-schedule argument: if the effect outlasts the plasma concentration, continuous exposure may not be necessary.
+For a laboratory, the practical question is not whether daily or pulsed is "better." The practical questions are: what sequence is in the vial, is the N-terminus acetylated, how much methionine sulfoxide is present, what counter-ion is carried, and how much full-length peptide does the fill actually contain? Those are answerable from batch documentation. The timing question is not answerable from a catalog listing, and it should not be answered as human guidance.
 
-The argument is plausible. It is not the same as demonstrated superiority. A plausible pharmacokinetic rationale can support a study design; it cannot substitute for a head-to-head comparison.
+## What the Batch Record Should Establish
 
-There is a second strand to the argument that deserves scrutiny. Thymosin β4 is not a receptor ligand in the classical sense, so the familiar language of "receptor desensitization" does not map onto it cleanly. The protein sequesters actin monomers and interacts with other intracellular partners. Whether repeated exposure produces tolerance is a question about pathway adaptation, not about receptor downregulation, and the published animal work does not settle it.
+The full-sequence and terminal-chemistry fields come first. Ask the supplier to state the 43-residue sequence, the N-terminal acetylation state, and the theoretical mass used for comparison. A deconvoluted mass spectrum should show an observed value close to the stated theoretical value with an isotope envelope suitable for the instrument. A single rounded molecular weight copied from a catalog is not a measurement of the lot.
 
-## What the Animal Studies Actually Tested
+Chemical calculation: the N-terminal acetyl group adds approximately 42.04 Da, so the des-acetyl peptide is about 42 Da lighter than the acetylated sequence. On a 4,963 Da average-mass basis, that is a 0.85% difference and yields a nominal mass near 4,921 Da. The shift is large enough to detect with a suitable mass measurement, but a certificate that never shows the observed spectrum cannot demonstrate that the acetyl group is present.
 
-The table below summarizes the studies most often cited in TB-500 discussions. Read the "schedule" column as a description of what the investigators did, not as a recommendation.
+The single methionine at position 6 is the main oxidation site. Adding one oxygen atom produces methionine sulfoxide and increases the mass by 15.995 Da, or about 16 Da. A nominal mass near 4,979 Da is therefore an expected oxidation signal on the same average-mass scale. Oxidation can occur during synthesis, purification, or storage, and an oxidized species can co-elute with the parent under some chromatographic conditions. The batch record should report the oxidation result and show how the method resolved it.
 
-| Study | Model | Administration | Schedule pattern | Main endpoint reported |
-| --- | --- | --- | --- | --- |
-| Malinda 1999 | Rat full-thickness dermal wound | Topical or intraperitoneal | Repeated dosing over the healing period | Reepithelialization +42% at day 4, +61% at day 7; wound contraction +11% |
-| Ruff 2010 | Healthy human volunteers, phase I | Intravenous | Single dose, then daily for 14 days | Safety, tolerability, dose-proportional pharmacokinetics |
-| Treadwell 2012 | Animal wound models plus two phase 2 trials | Various | Various | Faster dermal healing in animal models; accelerated healing in trial participants who healed |
-| Evans 2013 | Zebrafish and mouse cardiac injury | Local or systemic, depending on model | Not a TB-500 schedule | Thymosin β4-sulfoxide reduced macrophage infiltration and scarring |
-| Biçer 2026 | Rat Achilles tendon transection and repair | Intraperitoneal | Daily for four weeks | Higher maximum load to failure; lower Bonar and Movin scores; no additive effect with BPC-157 |
+Counter-ion and water are the third set of fields. The catalogue material is described as Thymosin Beta-4 Acetate. The acetate content is a real fraction of the powder mass and should be stated or measured, not inferred from the product name. Water and residual solvents are also part of the fill. Without those values, a purity percentage cannot be converted into milligrams of peptide.
 
-Three observations follow from the table.
+Finally, the chromatographic method should be named. Reversed-phase HPLC at 214 nm can report the area percentage of the main peak, but the result depends on the column, gradient, pH, temperature, and integration rules. A method that does not resolve des-acetyl or oxidized forms can label a co-eluting mixture as a single main peak. The ICH Q2(R2) validation framework and the USP general chapters give laboratories a common language for method suitability and impurity control; they do not make a research reagent into a medicine.
 
-First, the models are not comparable. A dermal wound, a myocardial injury, and a tendon transection heal through different processes on different timelines. A schedule that fits one says little about another.
+The matching [TB-500 catalog listing](/catalog/tb-500/) is the starting point for specifications. The lot-specific spectrum and certificate are the evidence for the container in hand.
 
-Second, the endpoints are not comparable. Reepithelialization percentage, load to failure, histology scores, and macrophage counts measure different things. Ranking schedules across those endpoints is not a statistical exercise; it is an analogy.
+This is a desk calculation from stated assumptions. It is not a measurement, a clinical finding, or dosing advice.
 
-Third, only one study in the table is a human trial, and it was a safety and pharmacokinetic study, not an efficacy comparison. The Ruff study establishes that single and repeated intravenous administration was tolerated in healthy volunteers and that exposure was dose-proportional. It does not compare daily with pulsed dosing, and it does not establish a therapeutic schedule.
+## Desk Simulation: Net-Content Audit of a Hypothetical 10 mg TB-500 Fill
 
-The Biçer study is the most recent and the most specific about its animal protocol: 32 male Sprague-Dawley rats, four groups of eight, standardized Achilles transection and repair, four weeks of daily intraperitoneal administration, and biomechanical testing at four weeks. The TB-500 group showed a statistically significant advantage in maximum load to failure and lower histological degeneration scores. The combination of TB-500 with BPC-157 did not outperform either agent alone.
+### Assumptions
 
-That last finding is worth pausing on. Combination use is common in the market, and this study found no additive benefit in its model. One study is not definitive, but it is a data point against assuming synergy.
+The lot below is hypothetical and is not a test of any catalog product. It is a 10.0 mg powder fill of full-length TB-500. Water and counter-ion/residual salt percentages are treated as mass fractions of the filled powder. The 97.0% HPLC figure is treated as the share of the dry, non-salt fraction present as the full-length, N-acetylated, reduced peptide, with equal detector response assumed. The base case assumes no co-eluting variants; the sensitivity section tests that assumption. Overfill, weighing uncertainty, and fill-mass variance are omitted.
 
-## What the Comparison Does and Does Not Show
+### Parameters
 
-The animal literature supports a modest statement: intermittent and daily schedules have both produced measurable effects in preclinical models, and no study has directly compared them with sufficient power to rank one above the other.
+| Parameter | Hypothetical value | Basis |
+| --- | ---: | --- |
+| Label fill | 10.0 mg | Author assumption |
+| Water content | 5.0% w/w | Author assumption |
+| Counter-ion and residual salts | 11.0% w/w | Author assumption, acetate plus residual salts |
+| HPLC purity of dry non-salt fraction | 97.0% | Author assumption |
+| Full-length acetylated peptide mass | about 4,963 Da | PubChem CID 16132341 |
+| Des-acetyl mass shift | about −42.04 Da | Calculation from acetyl group |
+| Methionine oxidation mass shift | +15.995 Da | Calculation from added oxygen |
 
-It does not support the stronger claims that appear on vendor pages:
+### Calculation
 
-- that pulsed dosing is "more biologically aligned" in a way that has been demonstrated;
-- that daily dosing is inferior for tissue repair;
-- that either schedule produces a given outcome in humans;
-- that a schedule validated in one species transfers to another;
-- that a schedule validated in one injury model transfers to a different tissue.
+The net-content formulas are:
 
-The honest summary is that the schedule question is unresolved, and that the published studies were designed to test whether thymosin β4-related material affects healing at all, not to optimize administration frequency.
+`Dry non-salt mass (mg) = fill (mg) × [1 − water fraction − counter-ion fraction]`
 
-## The Translation Problem
+`Net target peptide (mg) = dry non-salt mass (mg) × purity fraction`
 
-Animal schedules do not translate directly to humans for four reasons.
+Dry non-salt mass: `10.0 × (1 − 0.05 − 0.11) = 8.40 mg`.
 
-**Route.** Intraperitoneal administration in a rodent produces a different exposure profile from subcutaneous or intravenous administration. The peritoneal cavity has a large absorptive surface and drains into the portal circulation, so first-pass hepatic exposure differs.
+Net target peptide: `8.40 × 0.97 = 8.148 mg`.
 
-**Scale.** Dose is usually expressed per kilogram of body weight. Metabolic rate scales with body surface area rather than mass, so a milligram-per-kilogram dose in a rat does not correspond to the same milligram-per-kilogram dose in a human. Allometric scaling gives an estimate, not a guarantee.
+Peptide-related impurity: `8.40 × 0.03 = 0.252 mg`.
 
-**Formulation.** A saline solution of a 43-residue protein behaves differently from a lyophilized powder reconstituted at high concentration. Aggregation, adsorption to tubing, and stability over the dosing period all change the delivered dose.
+Mass balance: `0.500 mg water + 1.100 mg counter-ion/residual salts + 0.252 mg peptide-related impurity + 8.148 mg target peptide = 10.000 mg`. The target peptide is 81.48% of the fill.
 
-**Endpoint timing.** A four-week biomechanical endpoint in a rat is not a four-week endpoint in a human. Tendon healing phases differ in duration, and the measurement itself — load to failure in a small tendon — has no direct human equivalent.
+Under the same composition, a fill containing 10.0 mg of target peptide would require `10.0 ÷ 0.8148 = 12.273 mg` of powder.
 
-None of this means animal data are useless. They are the right basis for generating hypotheses and for designing early-phase studies. They are the wrong basis for a self-directed schedule.
+The identity checks are separate from the mass balance. On the stated average-mass basis, des-acetylation gives `4,963 − 42.04 = 4,921 Da` (about 0.85% lower), and one methionine oxidation gives `4,963 + 16.00 = 4,979 Da` (about 0.32% higher). Those are expected shifts for an audit calculation, not measurements of a real lot.
 
-## Identity Testing and Certificate Review
+### Result
 
-The analytical package for TB-500 depends on which molecule the supplier is selling. For the full-length protein, the key measurements are mass, sequence coverage, N-terminal modification, and aggregation. For a short fragment, mass and sequence are simpler, but the risk of confusing one fragment with another is higher.
+Under the stated assumptions, the hypothetical 10.0 mg fill contains 8.148 mg of full-length peptide, or 81.48% of the label fill. The remaining 1.852 mg is water, counter-ion/residual salts, and peptide-related impurities. A certificate that reports only "10 mg fill" and "97% purity" does not tell a laboratory which of those numbers describes the active material.
 
-| Attribute | Method | What it establishes | What it can miss |
-| --- | --- | --- | --- |
-| Identity | LC-MS with deconvolution, or MALDI-TOF | Mass near 4,963 Da for full-length; lower mass for a fragment | Sequence variants with similar mass |
-| N-terminal status | Mass shift of +42 Da, or peptide mapping | Acetylation of the N-terminus | Incomplete acetylation |
-| Sequence | Peptide mapping with LC-MS/MS after digestion | Coverage of the sequence | Poorly ionized or poorly recovered regions |
-| Purity | RP-HPLC-UV at 214 nm | Main-peak area percentage | Low-abundance impurities |
-| Aggregation | Size-exclusion chromatography | Soluble aggregates and oligomers | Insoluble particles |
-| Counterion | Ion chromatography | Acetate or trifluoroacetate content | Counterions outside the method |
-| Water | Karl Fischer | Moisture content | Residual solvents |
-| Endotoxin | LAL per USP <85> | Endotoxin burden | Non-endotoxin pyrogens |
+If 2.0 percentage points of the reported 97.0% main peak were actually co-eluting oxidized or des-acetylated forms, the intact target share would fall to 95.0% of the dry non-salt fraction. Net intact peptide would then be `8.40 × 0.95 = 7.980 mg`, or 79.80% of the fill. That is a reduction of 0.168 mg, about 2.1% of the base-case intact peptide, without any change in the headline fill or purity numbers.
 
-The N-terminal acetylation check is specific to this molecule and easy to omit. Native thymosin β4 is acetylated; a synthetic batch may be partially or fully unacetylated. The mass difference is 42 Da, which is small enough to be missed if the reported mass is rounded to the nearest hundred. A certificate that reports "4,963 Da" without stating whether the observed mass matches the acetylated theoretical value has not resolved the question.
+### Sensitivity
 
-The identity line is equally important in the other direction. A certificate reporting a mass near 4,963 Da is describing the full-length protein. A mass near 850 Da is describing a fragment. Both can be legitimate products; they are not interchangeable. The buyer should confirm which one the listing intended before comparing prices or planning work.
+The table below shows how water, counter-ion content, purity, and co-elution move the result. Co-eluting variants are subtracted from the reported purity as percentage points of the dry non-salt fraction.
 
-| Field | What to look for | Why it matters |
-| --- | --- | --- |
-| Sequence declaration | Full-length 43 residues or a named fragment | Ends the ambiguity |
-| Calculated mass | 4,963 Da for full-length; fragment mass if applicable | Matches the declared sequence |
-| Observed mass | Deconvoluted value with method | Confirms identity |
-| N-terminal modification | Acetylated or not, with evidence | Affects activity and stability |
-| Purity | HPLC method, 214 nm, chromatogram | Reproducible purity |
-| Net peptide content | Amino acid analysis or nitrogen, % by weight | Converts weight to peptide mass |
-| Aggregation | SEC result | Handling and formulation risk |
-| Endotoxin | Method and limit | Cell-work compatibility |
-| Storage and retest | Temperature and date | Defines usable window |
+| Scenario | Water | Counter-ion | Reported purity | Co-eluting variants | Net target | Share of fill | Fill for 10.0 mg net |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Low | 7.0% | 14.0% | 95.0% | 2.0 pp | 7.347 mg | 73.47% | 13.611 mg |
+| Base | 5.0% | 11.0% | 97.0% | 0.0 pp | 8.148 mg | 81.48% | 12.273 mg |
+| Co-elution | 5.0% | 11.0% | 97.0% | 2.0 pp | 7.980 mg | 79.80% | 12.531 mg |
+| High | 3.0% | 8.0% | 99.0% | 0.0 pp | 8.811 mg | 88.11% | 11.349 mg |
 
-A certificate that states "TB-500, purity 99%" and nothing else has answered none of the identity questions. For a molecule with two common forms and a modification that shifts mass by 42 Da, that is not a minor omission.
+For example, the low case is `10.0 × (1 − 0.07 − 0.14) × (0.95 − 0.02) = 7.347 mg`. The high case is `10.0 × (1 − 0.03 − 0.08) × 0.99 = 8.811 mg`. Across these illustrative cases, the powder needed to provide 10.0 mg of net target peptide ranges from 11.349 mg to 13.611 mg. The point is not that one of these values is correct; the point is that label fill and net peptide are different quantities.
 
-The [molecular weight verification guide](/blog/peptide-molecular-weight-verification-steps/) explains deconvolution and mass accuracy. The [COA authentication guide](/blog/coa-verified-peptides-supplier-how-to-authenticate-research-purity-in-2026/) covers document cross-checks, and the [endotoxin explainer](/blog/endotoxin-testing-peptide-manufacturing/) covers the microbiological testing.
+### Limits
 
-## Supplier Verification Questions
-
-1. **Is this the full-length 43-residue sequence or a fragment?**
-2. **What is the calculated mass, and what is the observed mass after deconvolution?**
-3. **Is the N-terminus acetylated, and how was that confirmed?**
-4. **Which HPLC method was used, and can you provide the chromatogram?**
-5. **What is the net peptide content, and how was it measured?**
-6. **Is aggregation measured, and by which method?**
-7. **What are the endotoxin and bioburden results?**
-8. **Who manufactures the batch, and what is the retest date?**
-
-The [supplier GMP assessment guide](/blog/how-to-assess-peptide-supplier-gmp-compliance-in-2026/) covers the site-level questions, and the [lyophilization and reconstitution guide](/blog/peptide-lyophilization-reconstitution-guide-for-researchers/) covers handling after receipt. The [TB-500 catalog listing](/catalog/tb-500/) states which sequence the current batch carries, and the [FAQ](/faq/) covers ordering and documentation requests.
-
-## FAQ
-
-### Is TB-500 the same as thymosin β4?
-
-TB-500 is a commercial name for synthetic material related to thymosin β4. Some suppliers sell the full 43-residue protein; others sell a truncated fragment. The sequence and mass on the certificate determine which one a buyer has.
-
-### Is there a human trial comparing daily and pulsed TB-500?
-
-No. The comparison comes from preclinical studies with different models, routes, and endpoints. No head-to-head human trial establishes a superior schedule.
-
-### What did the phase I study show?
-
-Ruff et al. reported that single and repeated intravenous administration of synthetic thymosin β4 was tolerated in healthy volunteers, with dose-proportional pharmacokinetics. It was a safety and pharmacokinetic study, not an efficacy comparison.
-
-### Why does the schedule debate exist?
-
-Because the peptide clears from plasma faster than the biological effects observed in animal models persist. That mismatch suggests continuous exposure may not be required, but it does not prove that intermittent dosing is superior.
-
-### Can animal doses be converted to human doses?
-
-Not directly. Route, metabolic scaling, formulation, and endpoint timing all differ. Allometric scaling gives an estimate for study design, not a human schedule.
-
-### What should a TB-500 certificate of analysis include?
-
-A declared sequence, calculated and observed mass, N-terminal acetylation status, HPLC method and purity, net peptide content, aggregation data, endotoxin result, storage condition, and retest date.
+This simulation is not a laboratory measurement and does not use real batch data. HPLC area percentage is not automatically a mass percentage; response factors for the parent, des-acetyl peptide, sulfoxide, and other impurities may differ. The model assumes that the main peak is the intended full-length sequence, which only MS/MS or peptide mapping can support. Counter-ion composition may include acetate and other residual ions, and water content varies with handling. Fill mass, overfill, sampling error, and instability during storage are outside the model. Net content says nothing about sterility, endotoxin, or biological activity. It also provides no basis for a human or veterinary schedule.
 
 ## The Author's Take
 
-**Position.** The daily-versus-pulsed debate is downstream of a more basic problem: much of the market does not define which TB-500 molecule it is selling. Schedule comparisons are noise until sequence and mass are settled.
+**Position.** I would not answer a TB-500 daily-versus-pulsed question with a timing table. I would answer it by asking for the sequence, acetylation state, oxidation result, counter-ion, and net peptide content first. If those fields are missing, the schedule question has no defined subject.
 
-**Reasoning.** The animal literature is consistent in showing that thymosin β4-related material can affect wound and tendon healing in specific models. It is not consistent in a way that ranks schedules, because no study was built to do that. The Ruff phase I work establishes tolerability and dose-proportional exposure, not superiority of any frequency. Meanwhile, the commercial name covers at least two molecules with a five-fold mass difference, and the acetylation status adds another 42 Da of ambiguity. A buyer who compares two suppliers on price without comparing their sequences is not comparing the same product. On the analytical side, deconvoluted mass, N-terminal acetylation, peptide mapping, and aggregation are the four fields that actually characterize this material.
+**Reasoning.** The full 43-residue protein, a short fragment, a des-acetyl sequence, and a partly oxidized lot are different research materials. A 10 mg fill can contain substantially less than 10 mg of the intended peptide once water, counter-ion, and impurities are counted. The hypothetical audit shows that a 97% purity number can coexist with an 81.48% net target content, and that a co-eluting modification can lower intact peptide again without changing the label. Animal schedules do not remove those uncertainties, and they do not convert a research reagent into human-use guidance.
 
-**Disclosure.** Peptides of China sells research-use peptides, including TB-500 and a TB-500 fragment. This is a procurement and evidence-reading judgement, not a claim of efficacy or a dosing recommendation. Nothing here is medical advice, and all material is supplied for laboratory research only, not for human or veterinary use.
+**Disclosure.** POC Tech Team writes for Peptides of China, which sells TB-500 research material. The fill, water, counter-ion, purity, and co-elution values are author assumptions, not actual test data. This is a sourcing and analytical judgement, not medical advice. TB-500 is supplied for laboratory research only and is not for human or veterinary use.
 
 ## Sources
 
-1. Malinda KM, Sidhu GS, Mani H, Banaudha K, Maheshwari RK, Goldstein AL, Kleinman HK. Thymosin beta4 accelerates wound healing. *Journal of Investigative Dermatology*. 1999;113(3):364–368. PMID 10469335. https://pubmed.ncbi.nlm.nih.gov/10469335/
-2. Ruff D, Crockford D, Girardi G, Zhang Y. A randomized, placebo-controlled, single and multiple dose study of intravenous thymosin beta4 in healthy volunteers. *Annals of the New York Academy of Sciences*. 2010;1194:223–229. PMID 20536472. https://pubmed.ncbi.nlm.nih.gov/20536472/
-3. Treadwell T, Kleinman HK, Crockford D, Hardy MA, Guarnera GT, Goldstein AL. The regenerative peptide thymosin β4 accelerates the rate of dermal healing in preclinical animal models and in patients. *Annals of the New York Academy of Sciences*. 2012;1270:37–44. PMID 23050815. https://pubmed.ncbi.nlm.nih.gov/23050815/
-4. Evans MA, Smart N, Dubé KN, Bollini S, Clark JE, Evans HG, Taams LS, Richardson R, Lévesque M, Martin P, Mills K, Riegler J, Price AN, Lythgoe MF, Riley PR. Thymosin β4-sulfoxide attenuates inflammatory cell infiltration and promotes cardiac wound healing. *Nature Communications*. 2013;4:2081. PMID 23820300. https://pubmed.ncbi.nlm.nih.gov/23820300/
-5. Biçer O, Adanir O, Güleryüz Y, Balci EC, Dinçel YM, Yenigün MY, Aydin C, Bayrak BY. Effects of BPC-157 and TB-500 on Achilles tendon healing in rats: a histopathological and biomechanical study. *Joint Diseases and Related Surgery*. 2026;37(3):822–837. PMID 42542926. https://pubmed.ncbi.nlm.nih.gov/42542926/
-6. Philp D, Kleinman HK. Animal studies with thymosin beta, a multifunctional tissue repair and regeneration peptide. *Annals of the New York Academy of Sciences*. 2010;1194:81–86. PMID 20536453. https://pubmed.ncbi.nlm.nih.gov/20536453/
-7. Goldstein AL, Kleinman HK. Advances in the basic and clinical applications of thymosin β4. *Expert Opinion on Biological Therapy*. 2015;15 Suppl 1:S139–S145. PMID 26096726. https://pubmed.ncbi.nlm.nih.gov/26096726/
-8. International Council for Harmonisation. ICH Q2(R2): Validation of Analytical Procedures. 2023. https://www.ich.org/page/quality-guidelines
+- National Center for Biotechnology Information. PubChem Compound Summary for CID 16132341, Thymosin Beta-4. [https://pubchem.ncbi.nlm.nih.gov/compound/16132341](https://pubchem.ncbi.nlm.nih.gov/compound/16132341)
+- Huff T, Zerzawy D, Hannappel E. Interactions of beta-thymosins, thymosin beta4-sulfoxide, and N-terminally truncated thymosin beta4 with actin studied by equilibrium centrifugation, chemical cross-linking and viscometry. *European Journal of Biochemistry*. 1995. [https://doi.org/10.1111/j.1432-1033.1995.0650h.x](https://doi.org/10.1111/j.1432-1033.1995.0650h.x)
+- Goldstein AL, Hannappel E, Kleinman HK. Thymosin beta4: actin-sequestering protein moonlights to repair injured tissues. *Trends in Molecular Medicine*. 2005. [https://doi.org/10.1016/j.molmed.2005.07.004](https://doi.org/10.1016/j.molmed.2005.07.004)
+- International Council for Harmonisation. ICH Q2(R2) Validation of Analytical Procedures. [https://www.ich.org/page/quality-guidelines](https://www.ich.org/page/quality-guidelines)
+- United States Pharmacopeia. USP general chapters. [https://www.usp.org/chemical-medicines](https://www.usp.org/chemical-medicines)
+
+## Research Material
+
+The matching catalog entry is [TB-500 research material](/catalog/tb-500/). For adjacent analytical reading, see [how to read a peptide certificate of analysis](/blog/how-to-read-a-peptide-coa-a-researchers-guide-to-hplc-and-ms-reports/) and [HPLC versus LC-MS for peptides](/blog/hplc-vs-lc-ms-peptides/).
+
+For laboratory research use only. Not for human or veterinary use.
